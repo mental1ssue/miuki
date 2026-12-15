@@ -1,0 +1,47 @@
+Initialized native services in: C:\Users\atsuki\.gradle\native
+Initialized jansi services in: C:\Users\atsuki\.gradle\native
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.21.10002-hotspot, JAVA_VERSION=17.0.21.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.21.1+2, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.21.1+2, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+The client will now receive all logging from the daemon (pid: 15928). The daemon log file: C:\Users\atsuki\.gradle\daemon\8.8\daemon-15928.out.log
+Starting 2nd build in daemon [uptime: 2 mins 50.605 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 16 worker leases.
+Now considering [C:\Users\atsuki\Desktop\miuki\client] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/0.6.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-0.6.0.pom]
+Found locally available resource with matching checksum: [https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/0.6.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-0.6.0.pom, C:\Users\atsuki\.gradle\caches\modules-2\files-2.1\org.gradle.toolchains.foojay-resolver-convention\org.gradle.toolchains.foojay-resolver-convention.gradle.plugin\0.6.0\3de8f6c5a05ae7d960449e1f23b62b7502dfc568\org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-0.6.0.pom]
+Resource missing. [HTTP HEAD: https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver-convention/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin/0.6.0/org.gradle.toolchains.foojay-resolver-convention.gradle.plugin-0.6.0.jar]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/org/gradle/toolchains/foojay-resolver/0.6.0/foojay-resolver-0.6.0.pom]
+Cached resource https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/0.6.0/foojay-resolver-0.6.0.pom is up-to-date (lastModified: Mon Jul 10 15:17:58 MSK 2023).
+Cached resource https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/0.6.0/foojay-resolver-0.6.0.module is up-to-date (lastModified: Mon Jul 10 15:17:58 MSK 2023).
+Cached resource https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.9.1/gson-2.9.1.pom is up-to-date (lastModified: Mon Aug 01 00:26:22 MSK 2022).
+Cached resource https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.9.1/gson-parent-2.9.1.pom is up-to-date (lastModified: Mon Aug 01 00:26:09 MSK 2022).
+Cached resource https://repo.maven.apache.org/maven2/org/sonatype/oss/oss-parent/9/oss-parent-9.pom is up-to-date (lastModified: Mon Jan 27 23:15:21 MSK 2014).
+Cached resource https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.9.1/gson-2.9.1.jar is up-to-date (lastModified: Mon Aug 01 00:26:21 MSK 2022).
+Cached resource https://plugins.gradle.org/m2/org/gradle/toolchains/foojay-resolver/0.6.0/foojay-resolver-0.6.0.jar is up-to-date (lastModified: Mon Jul 10 15:17:58 MSK 2023).
+Transforming foojay-resolver-0.6.0.jar (org.gradle.toolchains:foojay-resolver:0.6.0) with InstrumentationAnalysisTransform
+Transforming gson-2.9.1.jar (com.google.code.gson:gson:2.9.1) with InstrumentationAnalysisTransform
+Transforming foojay-resolver-0.6.0.jar (org.gradle.toolchains:foojay-resolver:0.6.0) with InstrumentationAnalysisTransform
+Transforming foojay-resolver-0.6.0.jar (org.gradle.toolchains:foojay-resolver:0.6.0) with MergeInstrumentationAnalysisTransform
+Transforming gson-2.9.1.jar (com.google.code.gson:gson:2.9.1) with InstrumentationAnalysisTransform
+Transforming gson-2.9.1.jar (com.google.code.gson:gson:2.9.1) with MergeInstrumentationAnalysisTransform
+Transforming foojay-resolver-0.6.0.jar (org.gradle.toolchains:foojay-resolver:0.6.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming gson-2.9.1.jar (com.google.code.gson:gson:2.9.1) with ExternalDependencyInstrumentingArtifactTransform
+Settings evaluated using settings file 'C:\Users\atsuki\Desktop\miuki\client\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\atsuki\Desktop\miuki\client\build.gradle.kts'.
+Included projects: [root project 'miuki']
+
+> Configure project :
+Evaluating root project 'miuki' using build file 'C:\Users\atsuki\Desktop\miuki\client\build.gradle.kts'.
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom]
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom]
+Resource missing. [HTTP HEAD: https://oss.sonatype.org/content/repositories/snapshots/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom]
+Resource missing. [HTTP HEAD: https://maven.architectury.dev/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom]
+Resource missing. [HTTP HEAD: https://maven.fabricmc.net/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom]
+Resource missing. [HTTP HEAD: https://maven.minecraftforge.net/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom]
+Resource missing. [HTTP GET: https://repo.essential.gg/repository/maven-releases/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom.sha1]
+Downloading https://repo.essential.gg/repository/maven-releases/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.pom to C:\Users\atsuki\.gradle\.tmp\gradle_download5314962494857055675bin
+Downloading https://repo.essential.gg/repository/maven-releases/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.jar to C:\Users\atsuki\.gradle\.tmp\gradle_download1711404101816093998bin
+Downloading https://repo.essential.gg/repository/maven-releases/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.jar to C:\Users\atsuki\.gradle\.tmp\gradle_download17843900419299271345bin
+Downloading https://repo.essential.gg/repository/maven-releases/gg/essential/architectury-loom/0.10.0.5/architectury-loom-0.10.0.5.jar to C:\Users\atsuki\.gradle\.tmp\gradle_download7350410940640187450bin
+Terminate batch job (Y/N)? 

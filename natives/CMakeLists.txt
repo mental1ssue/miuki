@@ -63,7 +63,7 @@ set_property(SOURCE "${LOADER_RC}" APPEND PROPERTY OBJECT_DEPENDS "${PAYLOAD_DLL
 add_executable(miuki_injector WIN32 loader/gui.cpp loader/inject.cpp loader/target.cpp "${LOADER_RC}")
 add_dependencies(miuki_injector miuki_payload)
 target_include_directories(miuki_injector PRIVATE loader)
-target_link_libraries(miuki_injector PRIVATE psapi gdiplus ole32 dwmapi shell32 user32 gdi32)
+target_link_libraries(miuki_injector PRIVATE psapi gdiplus ole32 dwmapi shell32 user32 gdi32 winmm)
 target_compile_definitions(miuki_injector PRIVATE UNICODE _UNICODE)
 
 if(MSVC)

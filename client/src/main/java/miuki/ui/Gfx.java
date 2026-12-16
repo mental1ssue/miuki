@@ -154,6 +154,26 @@ public final class Gfx {
         roundRectGradient(x, y, w, h, r, argb, argb);
     }
 
+    /** cos/sin of the four corner arcs for a given segment count; computed once per count. */
+    private static final Map<Integer, float[]> TRIG = new HashMap<Integer, float[]>();
+
+    private static float[] trig(int seg) {
+        float[] t = TRIG.get(seg);
+        if (t == null) {
+            t = new float[4 * (seg + 1) * 2];
+            int k = 0;
+            for (int c = 0; c < 4; c++) {
+                for (int i = 0; i <= seg; i++) {
+                    double a = Math.PI + c * Math.PI / 2.0 + i * (Math.PI / 2.0) / seg;
+                    t[k++] = (float) Math.cos(a);
+                    t[k++] = (float) Math.sin(a);
+                }
+            }
+            TRIG.put(seg, t);
+        }
+        return t;
+    }
+
     public static void roundRectGradient(float x, float y, float w, float h, float r, int top, int bottom) {
         r = Math.max(0f, Math.min(r, Math.min(w, h) / 2f));
         if (r < 0.5f) {
@@ -161,37 +181,45 @@ public final class Gfx {
             return;
         }
         int seg = Math.max(4, (int) (r * 1.6f));
+        float[] t = trig(seg);
+        boolean flat = top == bottom;
+        float[] cx = {x + r, x + w - r, x + w - r, x + r};
+        float[] cy = {y + r, y + r, y + h - r, y + h - r};
         GL11.glBegin(GL11.GL_TRIANGLE_FAN);
-        color(lerpArgb(top, bottom, 0.5f));
+        color(flat ? top : lerpArgb(top, bottom, 0.5f));
         GL11.glVertex2f(x + w / 2f, y + h / 2f);
-        // corners, clockwise starting at top-left
-        float[][] centers = {{x + r, y + r}, {x + w - r, y + r}, {x + w - r, y + h - r}, {x + r, y + h - r}};
+        int k = 0;
         for (int c = 0; c < 4; c++) {
             for (int i = 0; i <= seg; i++) {
-                double a = Math.PI + c * Math.PI / 2.0 + i * (Math.PI / 2.0) / seg;
-                float px = centers[c][0] + (float) Math.cos(a) * r;
-                float py = centers[c][1] + (float) Math.sin(a) * r;
-                color(lerpArgb(top, bottom, (py - y) / h));
+                float px = cx[c] + t[k++] * r;
+                float py = cy[c] + t[k++] * r;
+                if (!flat) {
+                    color(lerpArgb(top, bottom, (py - y) / h));
+                }
                 GL11.glVertex2f(px, py);
             }
         }
-        color(lerpArgb(top, bottom, (centers[0][1] - r - y) / h));
-        GL11.glVertex2f(centers[0][0] - r, centers[0][1]);
+        if (!flat) {
+            color(lerpArgb(top, bottom, r / h));
+        }
+        GL11.glVertex2f(x, y + r);
         GL11.glEnd();
     }
 
     public static void roundOutline(float x, float y, float w, float h, float r, float width, int argb) {
         r = Math.max(0f, Math.min(r, Math.min(w, h) / 2f));
         int seg = Math.max(4, (int) (r * 1.6f));
+        float[] t = trig(seg);
+        float[] cx = {x + r, x + w - r, x + w - r, x + r};
+        float[] cy = {y + r, y + r, y + h - r, y + h - r};
         GL11.glEnable(GL11.GL_LINE_SMOOTH);
         GL11.glLineWidth(width * scale);
         color(argb);
         GL11.glBegin(GL11.GL_LINE_LOOP);
-        float[][] centers = {{x + r, y + r}, {x + w - r, y + r}, {x + w - r, y + h - r}, {x + r, y + h - r}};
+        int k = 0;
         for (int c = 0; c < 4; c++) {
             for (int i = 0; i <= seg; i++) {
-                double a = Math.PI + c * Math.PI / 2.0 + i * (Math.PI / 2.0) / seg;
-                GL11.glVertex2f(centers[c][0] + (float) Math.cos(a) * r, centers[c][1] + (float) Math.sin(a) * r);
+                GL11.glVertex2f(cx[c] + t[k++] * r, cy[c] + t[k++] * r);
             }
         }
         GL11.glEnd();
@@ -212,7 +240,7 @@ public final class Gfx {
 
     /** Soft shadow made of a few growing translucent rounded rectangles. */
     public static void shadow(float x, float y, float w, float h, float r, float spread, int rgb, float alpha) {
-        int layers = 6;
+        int layers = 4;
         for (int i = layers; i >= 1; i--) {
             float grow = spread * i / layers;
             float a = alpha * (1f - i / (float) (layers + 1)) * 0.22f;
@@ -268,6 +296,45 @@ public final class Gfx {
         float s = size / 2f;
         line(cx - s, cy - s, cx + s, cy + s, width, argb);
         line(cx - s, cy + s, cx + s, cy - s, width, argb);
+    }
+
+    /** Open or closed polyline through x0,y0,x1,y1,... */
+    public static void polyline(float[] xy, boolean loop, float width, int argb) {
+        GL11.glEnable(GL11.GL_LINE_SMOOTH);
+        GL11.glLineWidth(width * scale);
+        color(argb);
+        GL11.glBegin(loop ? GL11.GL_LINE_LOOP : GL11.GL_LINE_STRIP);
+        for (int i = 0; i + 1 < xy.length; i += 2) {
+            GL11.glVertex2f(xy[i], xy[i + 1]);
+        }
+        GL11.glEnd();
+        GL11.glDisable(GL11.GL_LINE_SMOOTH);
+    }
+
+    public static void ring(float cx, float cy, float r, float width, int argb) {
+        int seg = Math.max(14, (int) (r * 4f));
+        float[] pts = new float[seg * 2];
+        for (int i = 0; i < seg; i++) {
+            double a = i * Math.PI * 2.0 / seg;
+            pts[i * 2] = cx + (float) Math.cos(a) * r;
+            pts[i * 2 + 1] = cy + (float) Math.sin(a) * r;
+        }
+        polyline(pts, true, width, argb);
+    }
+
+    /** Filled triangle. rotDeg 0 points down, -90 points right, 90 points left, 180 points up. */
+    public static void triangle(float cx, float cy, float size, float rotDeg, int argb) {
+        double a = Math.toRadians(rotDeg);
+        float cs = (float) Math.cos(a);
+        float sn = (float) Math.sin(a);
+        float[] px = {-size, size, 0f};
+        float[] py = {-size * 0.55f, -size * 0.55f, size * 0.75f};
+        color(argb);
+        GL11.glBegin(GL11.GL_TRIANGLES);
+        for (int i = 0; i < 3; i++) {
+            GL11.glVertex2f(cx + px[i] * cs - py[i] * sn, cy + px[i] * sn + py[i] * cs);
+        }
+        GL11.glEnd();
     }
 
     public static int lerpArgb(int a, int b, float t) {
@@ -388,6 +455,14 @@ public final class Gfx {
             fontBroken = true;
             miuki.inject.Log.swallowed(t);
             return null;
+        }
+    }
+
+    /** Builds both font atlases now (needs the GL context), so opening the menu never stalls on it. */
+    public static void warmUp() {
+        if (!fontBroken) {
+            atlas(0);
+            atlas(1);
         }
     }
 

@@ -10,6 +10,7 @@ import miuki.ui.Theme;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiIngameMenu;
 import net.minecraft.client.gui.GuiMainMenu;
+import org.lwjgl.input.Keyboard;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -23,12 +24,21 @@ public final class Miuki {
     public static EspModule esp;
     private static boolean openGuiOnTick;
     private static long startedAt;
+    /** When the menu was last closed; used so the key press that closes it cannot reopen it. */
+    public static volatile long guiClosedAt;
+    private static boolean guiKeyWasDown;
 
     public Miuki() {
         modules.clear();
         esp = new EspModule();
         Collections.addAll(modules, esp);
         Config.load();
+        // build the font atlases now, on the game thread, so the first open of the menu does not hitch
+        try {
+            Gfx.warmUp();
+        } catch (Throwable t) {
+            Log.swallowed(t);
+        }
         startedAt = System.currentTimeMillis();
         // the menu appears as soon as the injector is done
         openGuiOnTick = true;
@@ -58,6 +68,21 @@ public final class Miuki {
         }
     }
 
+    /**
+     * Opens the menu on a fresh press of the GUI key. Runs every rendered frame and every tick, so a
+     * short tap is never missed (key events alone are only handled once per 50 ms tick, and the
+     * KeyBinding hook is not reached for every key event on every launcher).
+     */
+    private static void pollGuiKey() {
+        Minecraft mc = Minecraft.getMinecraft();
+        boolean down = Theme.guiKey > 0 && Keyboard.isKeyDown(Theme.guiKey);
+        boolean fresh = down && !guiKeyWasDown;
+        guiKeyWasDown = down;
+        if (fresh && mc.currentScreen == null && System.currentTimeMillis() - guiClosedAt > 350L) {
+            openGui();
+        }
+    }
+
     // ----------------------------------------------------------------- events
 
     public static void onTick() {
@@ -69,6 +94,7 @@ public final class Miuki {
             openGuiOnTick = false;
             openGui();
         }
+        pollGuiKey();
         for (Module m : modules) {
             if (m.isEnabled()) {
                 m.onTick();
@@ -83,7 +109,10 @@ public final class Miuki {
             return;
         }
         if (key == Theme.guiKey) {
-            openGui();
+            // the press that just closed the menu is still being dispatched: do not bounce it back open
+            if (System.currentTimeMillis() - guiClosedAt > 350L) {
+                openGui();
+            }
             return;
         }
         for (Module m : modules) {
@@ -112,6 +141,7 @@ public final class Miuki {
 
     public static void onRender2D() {
         Minecraft mc = Minecraft.getMinecraft();
+        pollGuiKey();
         for (Module m : modules) {
             if (m.isEnabled()) {
                 m.onRender2D();

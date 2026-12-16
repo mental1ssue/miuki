@@ -12,9 +12,9 @@ public final class Theme {
     public static float saturation = DEF_SAT;
     public static float vibrance = DEF_VIB;
     public static float opacity = 0.94f;
-    public static float radius = 8f;
+    public static float radius = 6f;
     public static boolean rainbow = false;
-    public static boolean glow = true;
+    public static boolean glow = false;
     public static boolean dim = true;
     public static boolean watermark = true;
     public static boolean saveOnClose = true;
@@ -63,15 +63,25 @@ public final class Theme {
         return (r << 16) | (g << 8) | bl;
     }
 
-    /** Panel background: near black with a trace of the accent. */
+    /** Panel background: neutral near black with a trace of the accent. */
     public static int panel() {
-        return mix(0x15161B, accent(), 0.035f);
+        return mix(0x1B1B1D, accent(), 0.02f);
     }
 
     public static int panelLight() {
-        return mix(0x1E2026, accent(), 0.05f);
+        return mix(0x2C2C2F, accent(), 0.03f);
     }
 
-    public static final int TEXT = 0xECEDF1;
-    public static final int TEXT_DIM = 0x8C909B;
+    // neutral palette of the dropdown-style menu
+    public static final int HEADER = 0x252527;
+    public static final int LIST_BG = 0x1D1D1F;
+    public static final int INSET = 0x161618;
+    public static final int ROW_HOVER = 0x38383B;
+    public static final int CIRCLE = 0x39393C;
+    public static final int CIRCLE_HOVER = 0x47474B;
+    public static final int ICON = 0xD4D4D8;
+    public static final int TRACK = 0x3A3A3E;
+
+    public static final int TEXT = 0xE6E6EA;
+    public static final int TEXT_DIM = 0xA2A2A9;
 }

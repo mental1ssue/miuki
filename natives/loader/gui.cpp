@@ -15,8 +15,11 @@ using std::min;
 #include <dwmapi.h>
 #include <gdiplus.h>
 
+#include <timeapi.h>
+
 #include <atomic>
 #include <cmath>
+#include <map>
 #include <mutex>
 #include <string>
 #include <thread>
@@ -68,7 +71,21 @@ ULONG_PTR g_gdiToken = 0;
 PrivateFontCollection *g_fonts = nullptr;
 const FontFamily *g_family = nullptr;
 FontFamily *g_fallback = nullptr;
-Bitmap *g_backbuffer = nullptr;
+// Back buffer: a DIB section that GDI+ draws into and BitBlt copies to the window. This is much
+// cheaper than Graphics(dc).DrawImage(bitmap) every frame.
+HDC g_memDC = nullptr;
+HBITMAP g_dib = nullptr;
+HBITMAP g_oldBmp = nullptr;
+void *g_bits = nullptr;
+int g_bw = 0, g_bh = 0;
+Bitmap *g_gfxBitmap = nullptr;
+
+// Cached sprites / fonts so the per-frame work is small.
+Bitmap *g_blobA = nullptr;
+Bitmap *g_blobB = nullptr;
+std::map<int, Font *> g_fontCache;
+bool g_moving = false;   // the window is being dragged: do not repaint, DWM just moves the surface
+bool g_layered = false;  // WS_EX_LAYERED is only added when the closing fade starts
 
 float S(float v) { return v * g_scale; }
 
@@ -138,10 +155,21 @@ Color mixColor(const Color &a, const Color &b, float t) {
                  (BYTE)(a.GetG() + (b.GetG() - a.GetG()) * t), (BYTE)(a.GetB() + (b.GetB() - a.GetB()) * t));
 }
 
+const Font &cachedFont(float px, bool bold) {
+    int key = (int)std::lround(px * 10.f) * 2 + (bold ? 1 : 0);
+    auto it = g_fontCache.find(key);
+    if (it != g_fontCache.end()) {
+        return *it->second;
+    }
+    Font *f = new Font(g_family, px, bold ? FontStyleBold : FontStyleRegular, UnitPixel);
+    g_fontCache[key] = f;
+    return *f;
+}
+
 void drawText(Graphics &g, const std::wstring &text, float x, float y, float size, const Color &color,
               bool bold = false, StringAlignment align = StringAlignmentNear,
               float boxWidth = 0.f) {
-    Font font(g_family, S(size), bold ? FontStyleBold : FontStyleRegular, UnitPixel);
+    const Font &font = cachedFont(S(size), bold);
     SolidBrush brush(color);
     StringFormat format;
     format.SetAlignment(align);
@@ -150,29 +178,50 @@ void drawText(Graphics &g, const std::wstring &text, float x, float y, float siz
     g.DrawString(text.c_str(), -1, &font, box, &format, &brush);
 }
 
-void glowBlob(Graphics &g, float cx, float cy, float radius, const Color &color, int alpha) {
+// The soft background blobs are rendered once into a sprite; per frame it is only a blit.
+Bitmap *makeBlob(float radius, const Color &color, int alpha) {
+    int d = (int)std::ceil(radius * 2.f);
+    Bitmap *bmp = new Bitmap(d, d, PixelFormat32bppPARGB);
+    Graphics g(bmp);
+    g.SetSmoothingMode(SmoothingModeAntiAlias);
+    g.Clear(Color(0, 0, 0, 0));
     GraphicsPath path;
-    path.AddEllipse(cx - radius, cy - radius, radius * 2.f, radius * 2.f);
+    path.AddEllipse(0.f, 0.f, (REAL)d, (REAL)d);
     PathGradientBrush brush(&path);
     brush.SetCenterColor(withAlpha(color, alpha));
     Color edge = withAlpha(color, 0);
     INT count = 1;
     brush.SetSurroundColors(&edge, &count);
     g.FillPath(&brush, &path);
+    return bmp;
+}
+
+void drawBlob(Graphics &g, Bitmap *sprite, float cx, float cy) {
+    if (!sprite) {
+        return;
+    }
+    int w = (int)sprite->GetWidth(), h = (int)sprite->GetHeight();
+    g.DrawImage(sprite, (INT)std::lround(cx - w / 2.f), (INT)std::lround(cy - h / 2.f), w, h);
 }
 
 void paint(Graphics &g, int w, int h) {
     g.SetSmoothingMode(SmoothingModeAntiAlias);
     g.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
-    g.SetCompositingQuality(CompositingQualityHighQuality);
+    g.SetCompositingQuality(CompositingQualityHighSpeed);
+    g.SetInterpolationMode(InterpolationModeNearestNeighbor);
+    g.SetPixelOffsetMode(PixelOffsetModeHalf);
 
     // background
     SolidBrush bg(COL_BG);
     g.FillRectangle(&bg, 0, 0, w, h);
     g.SetClip(RectF(0, 0, (REAL)w, (REAL)h));
     float t = g_time;
-    glowBlob(g, S(60.f + 40.f * std::sin(t * 0.6f)), S(30.f + 20.f * std::cos(t * 0.5f)), S(210.f), COL_A, 70);
-    glowBlob(g, S(400.f + 30.f * std::cos(t * 0.45f)), S(260.f + 20.f * std::sin(t * 0.7f)), S(200.f), COL_B, 55);
+    if (!g_blobA) {
+        g_blobA = makeBlob(S(210.f), COL_A, 70);
+        g_blobB = makeBlob(S(200.f), COL_B, 55);
+    }
+    drawBlob(g, g_blobA, S(60.f + 40.f * std::sin(t * 0.6f)), S(30.f + 20.f * std::cos(t * 0.5f)));
+    drawBlob(g, g_blobB, S(400.f + 30.f * std::cos(t * 0.45f)), S(260.f + 20.f * std::sin(t * 0.7f)));
 
     // thin border
     Pen border(Color(30, 255, 255, 255), 1.f);
@@ -180,7 +229,7 @@ void paint(Graphics &g, int w, int h) {
 
     // title with gradient
     {
-        Font font(g_family, S(38.f), FontStyleBold, UnitPixel);
+        const Font &font = cachedFont(S(38.f), true);
         RectF titleBox(S(34.f), S(26.f), S(260.f), S(52.f));
         LinearGradientBrush grad(PointF(titleBox.X, titleBox.Y), PointF(titleBox.X + S(150.f), titleBox.Y + S(10.f)),
                                  COL_A, COL_B);
@@ -295,17 +344,62 @@ void paint(Graphics &g, int w, int h) {
     }
 }
 
-void render(HDC dc, int w, int h) {
-    if (!g_backbuffer || (int)g_backbuffer->GetWidth() != w || (int)g_backbuffer->GetHeight() != h) {
-        delete g_backbuffer;
-        g_backbuffer = new Bitmap(w, h, PixelFormat32bppPARGB);
+void ensureBackbuffer(HDC dc, int w, int h) {
+    if (g_dib && g_bw == w && g_bh == h) {
+        return;
     }
+    delete g_gfxBitmap;
+    g_gfxBitmap = nullptr;
+    if (g_dib) {
+        SelectObject(g_memDC, g_oldBmp);
+        DeleteObject(g_dib);
+        g_dib = nullptr;
+    }
+    if (!g_memDC) {
+        g_memDC = CreateCompatibleDC(dc);
+    }
+    BITMAPINFO bi = {};
+    bi.bmiHeader.biSize = sizeof(BITMAPINFOHEADER);
+    bi.bmiHeader.biWidth = w;
+    bi.bmiHeader.biHeight = -h;  // top-down
+    bi.bmiHeader.biPlanes = 1;
+    bi.bmiHeader.biBitCount = 32;
+    bi.bmiHeader.biCompression = BI_RGB;
+    g_dib = CreateDIBSection(g_memDC, &bi, DIB_RGB_COLORS, &g_bits, nullptr, 0);
+    g_oldBmp = (HBITMAP)SelectObject(g_memDC, g_dib);
+    g_gfxBitmap = new Bitmap(w, h, w * 4, PixelFormat32bppPARGB, (BYTE *)g_bits);
+    g_bw = w;
+    g_bh = h;
+}
+
+void render(HDC dc, int w, int h) {
+    ensureBackbuffer(dc, w, h);
     {
-        Graphics mem(g_backbuffer);
+        Graphics mem(g_gfxBitmap);
         paint(mem, w, h);
     }
-    Graphics screen(dc);
-    screen.DrawImage(g_backbuffer, 0, 0, w, h);
+    BitBlt(dc, 0, 0, w, h, g_memDC, 0, 0, SRCCOPY);
+}
+
+void freeCaches() {
+    delete g_gfxBitmap;
+    g_gfxBitmap = nullptr;
+    if (g_dib) {
+        SelectObject(g_memDC, g_oldBmp);
+        DeleteObject(g_dib);
+        g_dib = nullptr;
+    }
+    if (g_memDC) {
+        DeleteDC(g_memDC);
+        g_memDC = nullptr;
+    }
+    delete g_blobA;
+    delete g_blobB;
+    g_blobA = g_blobB = nullptr;
+    for (auto &kv : g_fontCache) {
+        delete kv.second;
+    }
+    g_fontCache.clear();
 }
 
 // ---- worker -----------------------------------------------------------------------------
@@ -459,22 +553,37 @@ void tick() {
                 DestroyWindow(g_hwnd);
                 return;
             }
-            SetLayeredWindowAttributes(g_hwnd, 0, (BYTE)(g_fade * 255.f), LWA_ALPHA);
+            if (!g_layered) {
+                SetWindowLongPtrW(g_hwnd, GWL_EXSTYLE, GetWindowLongPtrW(g_hwnd, GWL_EXSTYLE) | WS_EX_LAYERED);
+                g_layered = true;
+            }
+            SetLayeredWindowAttributes(g_hwnd, 0, (BYTE)(std::max(0.f, g_fade) * 255.f), LWA_ALPHA);
         }
     }
-    InvalidateRect(g_hwnd, nullptr, FALSE);
+    // While the user drags the window nothing is repainted: DWM moves the finished surface for free,
+    // which is what makes the drag smooth. Painting resumes when the move loop ends.
+    if (!g_moving) {
+        InvalidateRect(g_hwnd, nullptr, FALSE);
+    }
 }
 
 LRESULT CALLBACK proc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
     switch (msg) {
         case WM_CREATE:
-            SetTimer(hwnd, 1, 15, nullptr);
+            SetTimer(hwnd, 1, 16, nullptr);
             return 0;
         case WM_TIMER:
             tick();
             return 0;
         case WM_ERASEBKGND:
             return 1;
+        case WM_ENTERSIZEMOVE:
+            g_moving = true;
+            return 0;
+        case WM_EXITSIZEMOVE:
+            g_moving = false;
+            InvalidateRect(hwnd, nullptr, FALSE);
+            return 0;
         case WM_PAINT: {
             PAINTSTRUCT ps;
             HDC dc = BeginPaint(hwnd, &ps);
@@ -532,6 +641,7 @@ LRESULT CALLBACK proc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp) {
 
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
     SetProcessDPIAware();
+    timeBeginPeriod(1);  // WM_TIMER otherwise ticks at ~15.6 ms steps and the animation stutters
     HDC screen = GetDC(nullptr);
     g_scale = GetDeviceCaps(screen, LOGPIXELSX) / 96.f;
     ReleaseDC(nullptr, screen);
@@ -551,12 +661,11 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
     int w = (int)S((float)WIN_W), h = (int)S((float)WIN_H);
     int x = (GetSystemMetrics(SM_CXSCREEN) - w) / 2;
     int y = (GetSystemMetrics(SM_CYSCREEN) - h) / 2;
-    g_hwnd = CreateWindowExW(WS_EX_LAYERED | WS_EX_APPWINDOW, cls.lpszClassName, L"miuki", WS_POPUP, x, y, w, h,
+    g_hwnd = CreateWindowExW(WS_EX_APPWINDOW, cls.lpszClassName, L"miuki", WS_POPUP, x, y, w, h,
                              nullptr, nullptr, instance, nullptr);
     if (!g_hwnd) {
         return 1;
     }
-    SetLayeredWindowAttributes(g_hwnd, 0, 255, LWA_ALPHA);
     int corner = 2;  // DWMWCP_ROUND on Windows 11; ignored elsewhere
     DwmSetWindowAttribute(g_hwnd, 33, &corner, sizeof(corner));
     BOOL dark = TRUE;
@@ -569,7 +678,8 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int) {
         TranslateMessage(&msg);
         DispatchMessageW(&msg);
     }
-    delete g_backbuffer;
+    freeCaches();
     GdiplusShutdown(g_gdiToken);
+    timeEndPeriod(1);
     return 0;
 }

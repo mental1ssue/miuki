@@ -4,7 +4,7 @@ import miuki.inject.HookRegistry.Position;
 
 /**
  * The complete list of places miuki touches vanilla code. Deliberately short:
- * every hook here is one the ESP and the GUI genuinely need.
+ * every hook here is one a module or the GUI genuinely needs.
  */
 public final class Hooks {
     private static final String V = "()V";
@@ -14,6 +14,10 @@ public final class Hooks {
     private static final String GUI_SCREEN = "net.minecraft.client.gui.GuiScreen";
     private static final String GUI_INGAME_FORGE = "net.minecraftforge.client.GuiIngameForge";
     private static final String ENTITY_RENDERER = "net.minecraft.client.renderer.EntityRenderer";
+    private static final String PLAYER_SP = "net.minecraft.client.entity.EntityPlayerSP";
+    private static final String MOVEMENT_INPUT = "net.minecraft.util.MovementInput";
+    private static final String MOVEMENT_INPUT_OPTIONS = "net.minecraft.util.MovementInputFromOptions";
+    private static final String RENDER_MANAGER = "net.minecraft.client.renderer.entity.RenderManager";
 
     private Hooks() {
     }
@@ -45,5 +49,17 @@ public final class Hooks {
         HookRegistry.hook(ENTITY_RENDERER, "renderWorldPass", "(IFJ)V")
                 .at(Position.BEFORE_FIELD).calls("render3DPost")
                 .field(ENTITY_RENDERER, "renderHand", "Z").add();
+
+        // scaffold: movement packet (rotation + placement), movement input (sneak / jump / sprint)
+        HookRegistry.hook(PLAYER_SP, "onUpdateWalkingPlayer", V).at(Position.HEAD).calls("walkPre").optional().add();
+        HookRegistry.hook(PLAYER_SP, "onUpdateWalkingPlayer", V).at(Position.RETURN).calls("walkPost").optional().add();
+        HookRegistry.hook(MOVEMENT_INPUT_OPTIONS, "updatePlayerMoveState", V)
+                .at(Position.RETURN).calls("moveInput").namesFrom(MOVEMENT_INPUT).optional().add();
+
+        // scaffold: draw the local player with the rotation the server sees (visible in F5)
+        HookRegistry.hook(RENDER_MANAGER, "doRenderEntity", "(Lnet/minecraft/entity/Entity;DDDFFZ)Z")
+                .at(Position.HEAD).calls("renderEntityPre", "(Ljava/lang/Object;)V").args("0").optional().add();
+        HookRegistry.hook(RENDER_MANAGER, "doRenderEntity", "(Lnet/minecraft/entity/Entity;DDDFFZ)Z")
+                .at(Position.RETURN).calls("renderEntityPost").optional().add();
     }
 }

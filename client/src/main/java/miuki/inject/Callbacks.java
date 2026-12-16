@@ -27,7 +27,7 @@ public final class Callbacks {
 
     public static void keyState(int key, boolean pressed) {
         try {
-            if (pressed && Bootstrap.isStarted()) {
+            if (pressed && Bootstrap.isStarted() && !Miuki.internalKeys) {
                 Miuki.onKey(key);
             }
         } catch (Throwable swallowed) {
@@ -41,6 +41,59 @@ public final class Callbacks {
                 return;
             }
             Miuki.onScreenKey(org.lwjgl.input.Keyboard.getEventKey());
+        } catch (Throwable swallowed) {
+            Log.swallowed(swallowed);
+        }
+    }
+
+    public static void moveInput() {
+        try {
+            if (Bootstrap.isStarted() && Miuki.scaffold != null && Miuki.scaffold.isEnabled()) {
+                net.minecraft.client.entity.EntityPlayerSP player = net.minecraft.client.Minecraft.getMinecraft().thePlayer;
+                if (player != null && player.movementInput != null) {
+                    Miuki.onMoveInput(player.movementInput);
+                }
+            }
+        } catch (Throwable swallowed) {
+            Log.swallowed(swallowed);
+        }
+    }
+
+    public static void walkPre() {
+        try {
+            if (Bootstrap.isStarted()) {
+                Miuki.onWalkPre();
+            }
+        } catch (Throwable swallowed) {
+            Log.swallowed(swallowed);
+        }
+    }
+
+    public static void walkPost() {
+        try {
+            if (Bootstrap.isStarted()) {
+                Miuki.onWalkPost();
+            }
+        } catch (Throwable swallowed) {
+            Log.swallowed(swallowed);
+        }
+    }
+
+    public static void renderEntityPre(Object entity) {
+        try {
+            if (Bootstrap.isStarted()) {
+                Miuki.onRenderEntityPre(entity);
+            }
+        } catch (Throwable swallowed) {
+            Log.swallowed(swallowed);
+        }
+    }
+
+    public static void renderEntityPost() {
+        try {
+            if (Bootstrap.isStarted()) {
+                Miuki.onRenderEntityPost();
+            }
         } catch (Throwable swallowed) {
             Log.swallowed(swallowed);
         }

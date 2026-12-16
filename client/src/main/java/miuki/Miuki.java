@@ -4,6 +4,8 @@ import miuki.config.Config;
 import miuki.inject.Log;
 import miuki.module.EspModule;
 import miuki.module.Module;
+import miuki.module.ScaffoldModule;
+import net.minecraft.util.MovementInput;
 import miuki.ui.ClickGui;
 import miuki.ui.Gfx;
 import miuki.ui.Theme;
@@ -22,6 +24,9 @@ public final class Miuki {
     public static final String VERSION = "1.0";
     public static final List<Module> modules = new ArrayList<Module>();
     public static EspModule esp;
+    public static ScaffoldModule scaffold;
+    /** Set while the client itself changes a key binding state, so key hooks ignore it. */
+    public static volatile boolean internalKeys;
     private static boolean openGuiOnTick;
     private static long startedAt;
     /** When the menu was last closed; used so the key press that closes it cannot reopen it. */
@@ -31,7 +36,8 @@ public final class Miuki {
     public Miuki() {
         modules.clear();
         esp = new EspModule();
-        Collections.addAll(modules, esp);
+        scaffold = new ScaffoldModule();
+        Collections.addAll(modules, esp, scaffold);
         Config.load();
         // build the font atlases now, on the game thread, so the first open of the menu does not hitch
         try {
@@ -128,6 +134,38 @@ public final class Miuki {
         if (key == Theme.guiKey && (mc.currentScreen instanceof GuiMainMenu
                 || mc.currentScreen instanceof GuiIngameMenu)) {
             openGui();
+        }
+    }
+
+    // ------------------------------------------------------------ scaffold hooks
+
+    public static void onMoveInput(MovementInput input) {
+        if (scaffold != null && scaffold.isEnabled()) {
+            scaffold.onMoveInput(input);
+        }
+    }
+
+    public static void onWalkPre() {
+        if (scaffold != null && scaffold.isEnabled()) {
+            scaffold.onWalkPre();
+        }
+    }
+
+    public static void onWalkPost() {
+        if (scaffold != null && scaffold.isEnabled()) {
+            scaffold.onWalkPost();
+        }
+    }
+
+    public static void onRenderEntityPre(Object entity) {
+        if (scaffold != null) {
+            scaffold.onRenderEntityPre(entity);
+        }
+    }
+
+    public static void onRenderEntityPost() {
+        if (scaffold != null) {
+            scaffold.onRenderEntityPost();
         }
     }
 

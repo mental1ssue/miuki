@@ -395,6 +395,11 @@ public final class ScaffoldModule extends Module {
         return mc().theWorld.getCollidingBoundingBoxes(p, box).isEmpty();
     }
 
+    /** True while scaffold is building with "Stop Sprinting", so the Sprint module has to stay out. */
+    public boolean blocksSprint() {
+        return isEnabled() && running && mode.index != TELLY && stopSprint.value;
+    }
+
     /** Called right after the game read the keys into the movement input. */
     public void onMoveInput(MovementInput in) {
         running = false;

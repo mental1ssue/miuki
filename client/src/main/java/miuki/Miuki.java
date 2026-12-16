@@ -4,7 +4,11 @@ import miuki.config.Config;
 import miuki.inject.Log;
 import miuki.module.EspModule;
 import miuki.module.Module;
+import miuki.module.NametagsModule;
+import miuki.module.Projection;
 import miuki.module.ScaffoldModule;
+import miuki.module.SprintModule;
+import miuki.module.TracersModule;
 import net.minecraft.util.MovementInput;
 import miuki.ui.ClickGui;
 import miuki.ui.Gfx;
@@ -25,6 +29,9 @@ public final class Miuki {
     public static final List<Module> modules = new ArrayList<Module>();
     public static EspModule esp;
     public static ScaffoldModule scaffold;
+    public static NametagsModule nametags;
+    public static TracersModule tracers;
+    public static SprintModule sprint;
     /** Set while the client itself changes a key binding state, so key hooks ignore it. */
     public static volatile boolean internalKeys;
     private static boolean openGuiOnTick;
@@ -37,7 +44,10 @@ public final class Miuki {
         modules.clear();
         esp = new EspModule();
         scaffold = new ScaffoldModule();
-        Collections.addAll(modules, esp, scaffold);
+        nametags = new NametagsModule();
+        tracers = new TracersModule();
+        sprint = new SprintModule();
+        Collections.addAll(modules, esp, scaffold, nametags, tracers, sprint);
         Config.load();
         // build the font atlases now, on the game thread, so the first open of the menu does not hitch
         try {
@@ -170,6 +180,10 @@ public final class Miuki {
     }
 
     public static void onRender3D(float partialTicks) {
+        // the 2D modules (nametags, tracers) project world points with this frame's matrices
+        if (nametags.isEnabled() || tracers.isEnabled()) {
+            Projection.capture(partialTicks);
+        }
         for (Module m : modules) {
             if (m.isEnabled()) {
                 m.onRender3D(partialTicks);
@@ -185,6 +199,7 @@ public final class Miuki {
                 m.onRender2D();
             }
         }
+        Projection.invalidate();
         if (Theme.watermark && !(mc.currentScreen instanceof ClickGui)) {
             Gfx.fade = 1f;
             Gfx.begin2D();

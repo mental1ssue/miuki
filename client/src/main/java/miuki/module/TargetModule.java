@@ -17,10 +17,16 @@ public abstract class TargetModule extends Module {
     public final Setting.Bool mobs = add(new Setting.Bool("Mobs", false));
     public final Setting.Bool animals = add(new Setting.Bool("Animals", false));
     public final Setting.Bool invisibles = add(new Setting.Bool("Invisibles", true));
-    public final Setting.Num range = add(new Setting.Num("Range", 96, 8, 256, 1, "m"));
+    public final Setting.Num range;
 
     protected TargetModule(String name, String description, boolean enabled) {
+        this(name, description, enabled, 96, 8, 256, 1);
+    }
+
+    protected TargetModule(String name, String description, boolean enabled,
+                           double def, double min, double max, double step) {
         super(name, description, enabled);
+        range = add(new Setting.Num("Range", def, min, max, step, "m"));
     }
 
     protected boolean accepts(Entity e) {

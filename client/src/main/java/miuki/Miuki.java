@@ -3,6 +3,8 @@ package miuki;
 import miuki.config.Config;
 import miuki.inject.Log;
 import miuki.module.EspModule;
+import miuki.module.FastPlaceModule;
+import miuki.module.SilentAuraModule;
 import miuki.module.Module;
 import miuki.module.NametagsModule;
 import miuki.module.Projection;
@@ -32,6 +34,8 @@ public final class Miuki {
     public static NametagsModule nametags;
     public static TracersModule tracers;
     public static SprintModule sprint;
+    public static SilentAuraModule silentAura;
+    public static FastPlaceModule fastPlace;
     /** Set while the client itself changes a key binding state, so key hooks ignore it. */
     public static volatile boolean internalKeys;
     private static boolean openGuiOnTick;
@@ -47,7 +51,9 @@ public final class Miuki {
         nametags = new NametagsModule();
         tracers = new TracersModule();
         sprint = new SprintModule();
-        Collections.addAll(modules, esp, scaffold, nametags, tracers, sprint);
+        silentAura = new SilentAuraModule();
+        fastPlace = new FastPlaceModule();
+        Collections.addAll(modules, esp, scaffold, nametags, tracers, sprint, silentAura, fastPlace);
         Config.load();
         // build the font atlases now, on the game thread, so the first open of the menu does not hitch
         try {
@@ -159,11 +165,17 @@ public final class Miuki {
         if (scaffold != null && scaffold.isEnabled()) {
             scaffold.onWalkPre();
         }
+        if (silentAura != null && silentAura.isEnabled()) {
+            silentAura.onWalkPre();
+        }
     }
 
     public static void onWalkPost() {
         if (scaffold != null && scaffold.isEnabled()) {
             scaffold.onWalkPost();
+        }
+        if (silentAura != null && silentAura.isEnabled()) {
+            silentAura.onWalkPost();
         }
     }
 
@@ -171,11 +183,17 @@ public final class Miuki {
         if (scaffold != null) {
             scaffold.onRenderEntityPre(entity);
         }
+        if (silentAura != null) {
+            silentAura.onRenderEntityPre(entity);
+        }
     }
 
     public static void onRenderEntityPost() {
         if (scaffold != null) {
             scaffold.onRenderEntityPost();
+        }
+        if (silentAura != null) {
+            silentAura.onRenderEntityPost();
         }
     }
 

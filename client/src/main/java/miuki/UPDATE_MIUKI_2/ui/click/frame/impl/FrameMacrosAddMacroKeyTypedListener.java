@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.Vape;
-import gg.vape.module.Macro;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiKeyTypedListener;
-import gg.vape.ui.click.frame.impl.FrameMacros;
-import gg.vape.ui.click.frame.impl.FrameMacrosAddMacroInputComponent;
-import gg.vape.ui.click.frame.impl.FrameMacrosEditor;
+import miuki.su.Vape;
+import miuki.su.module.Macro;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiKeyTypedListener;
+import miuki.su.ui.click.frame.impl.FrameMacros;
+import miuki.su.ui.click.frame.impl.FrameMacrosAddMacroInputComponent;
+import miuki.su.ui.click.frame.impl.FrameMacrosEditor;
 
 class FrameMacrosAddMacroKeyTypedListener
 implements GuiKeyTypedListener {

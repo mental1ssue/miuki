@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.IconTextActionRowComponent;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.IconTextActionRowComponent;
 import java.awt.Point;
 
 class IconTextActionRowForwardClickMouseListener

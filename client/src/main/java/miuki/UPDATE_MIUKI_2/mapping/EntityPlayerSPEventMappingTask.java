@@ -1,14 +1,14 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventMotion;
-import gg.vape.event.impl.EventPostLocalPlayerTick;
-import gg.vape.event.impl.EventPostMotion;
-import gg.vape.event.impl.EventPreLocalPlayerTick;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.event.impl.EventSetSprinting;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventMotion;
+import miuki.su.event.impl.EventPostLocalPlayerTick;
+import miuki.su.event.impl.EventPostMotion;
+import miuki.su.event.impl.EventPreLocalPlayerTick;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.event.impl.EventSetSprinting;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.wrapper.impl.ForgeVersion;
 import javassist.CannotCompileException;
 import javassist.CtBehavior;
 import javassist.CtClass;

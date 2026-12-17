@@ -1,10 +1,10 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.wrapper.impl.MatrixStack;
+import miuki.su.event.Event;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.wrapper.impl.MatrixStack;
 
 public abstract class EventRender3DBase
 extends Event {

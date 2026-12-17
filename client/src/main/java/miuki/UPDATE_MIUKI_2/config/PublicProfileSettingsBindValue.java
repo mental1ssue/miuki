@@ -1,9 +1,9 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonObject;
-import gg.vape.config.PublicProfileSettings;
-import gg.vape.input.BindSet;
-import gg.vape.value.BindValue;
+import miuki.su.config.PublicProfileSettings;
+import miuki.su.input.BindSet;
+import miuki.su.value.BindValue;
 
 public class PublicProfileSettingsBindValue
 extends BindValue {

@@ -1,8 +1,8 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.module.Mod;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.frame.Frame;
+import miuki.su.module.Mod;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.frame.Frame;
 
 public class HudModule
 extends Mod {

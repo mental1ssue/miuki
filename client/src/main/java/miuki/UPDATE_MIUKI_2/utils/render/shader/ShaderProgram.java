@@ -1,6 +1,6 @@
-package gg.vape.utils.render.shader;
+package miuki.su.utils.render.shader;
 
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.GuiComponent;
 import java.nio.IntBuffer;
 import org.lwjgl.BufferUtils;
 import org.lwjgl.opengl.GL11;
@@ -40,7 +40,7 @@ public class ShaderProgram {
         }
         GL20.glLinkProgram((int)this.programId);
         IntBuffer linkStatusBuffer = BufferUtils.createIntBuffer((int)1);
-        gg.vape.wrapper.impl.GL20.x(this.programId, 35714, linkStatusBuffer);
+        miuki.su.wrapper.impl.GL20.x(this.programId, 35714, linkStatusBuffer);
         this.linked = linkStatusBuffer.get(0) == 1;
     }
 
@@ -67,7 +67,7 @@ public class ShaderProgram {
         }
         GL20.glLinkProgram((int)this.programId);
         IntBuffer linkStatusBuffer = BufferUtils.createIntBuffer((int)1);
-        gg.vape.wrapper.impl.GL20.x(this.programId, 35714, linkStatusBuffer);
+        miuki.su.wrapper.impl.GL20.x(this.programId, 35714, linkStatusBuffer);
         this.linked = linkStatusBuffer.get(0) == 1;
     }
 

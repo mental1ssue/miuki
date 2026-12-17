@@ -1,6 +1,6 @@
-package gg.vape.utils.render.shader;
+package miuki.su.utils.render.shader;
 
-import gg.vape.utils.render.shader.CircleShaderProgram;
+import miuki.su.utils.render.shader.CircleShaderProgram;
 
 public class TexturedCircleShaderProgram
 extends CircleShaderProgram {

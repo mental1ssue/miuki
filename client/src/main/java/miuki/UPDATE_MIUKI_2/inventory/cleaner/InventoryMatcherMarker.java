@@ -1,4 +1,4 @@
-package gg.vape.inventory.cleaner;
+package miuki.su.inventory.cleaner;
 
 public class InventoryMatcherMarker {
     InventoryMatcherMarker() {

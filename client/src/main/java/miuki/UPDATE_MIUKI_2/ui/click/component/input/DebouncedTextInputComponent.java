@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.ClickCooldownState;
-import gg.vape.ui.click.component.TextInputComponentBase;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.ClickCooldownState;
+import miuki.su.ui.click.component.TextInputComponentBase;
 
 public class DebouncedTextInputComponent
 extends TextInputComponentBase {

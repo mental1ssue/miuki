@@ -1,13 +1,13 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.Minecraft;
 import java.nio.ByteBuffer;
 import java.util.function.Supplier;
 import org.lwjgl.opengl.GL11;

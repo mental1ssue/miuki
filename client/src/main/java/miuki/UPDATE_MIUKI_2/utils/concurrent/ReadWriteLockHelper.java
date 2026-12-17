@@ -1,4 +1,4 @@
-package gg.vape.utils.concurrent;
+package miuki.su.utils.concurrent;
 
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 

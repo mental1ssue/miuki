@@ -1,6 +1,6 @@
-package gg.vape.module.world.cheststeal;
+package miuki.su.module.world.cheststeal;
 
-import gg.vape.utils.RotationUtil;
+import miuki.su.utils.RotationUtil;
 import java.util.Comparator;
 
 public class ChestStealSlotDistanceComparator

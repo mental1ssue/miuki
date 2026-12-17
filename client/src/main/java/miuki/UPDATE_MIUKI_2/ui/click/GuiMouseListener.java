@@ -1,6 +1,6 @@
-package gg.vape.ui.click;
+package miuki.su.ui.click;
 
-import gg.vape.ui.click.MouseClickButton;
+import miuki.su.ui.click.MouseClickButton;
 import java.awt.Point;
 
 public interface GuiMouseListener {

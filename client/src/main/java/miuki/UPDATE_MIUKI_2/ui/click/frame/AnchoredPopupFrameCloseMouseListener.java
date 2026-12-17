@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.AnchoredPopupFrame;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.AnchoredPopupFrame;
 import java.awt.Point;
 
 class AnchoredPopupFrameCloseMouseListener

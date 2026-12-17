@@ -1,9 +1,9 @@
-package gg.vape.runtime;
+package miuki.su.runtime;
 
-import gg.vape.Vape;
-import gg.vape.reflect.Type;
-import gg.vape.ui.click.GuiScreenNativeCallbackBridge;
-import gg.vape.utils.Base64Util;
+import miuki.su.Vape;
+import miuki.su.reflect.Type;
+import miuki.su.ui.click.GuiScreenNativeCallbackBridge;
+import miuki.su.utils.Base64Util;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.nio.FloatBuffer;
@@ -223,7 +223,7 @@ public class NativeBridge {
 
     //MessageBox
     public static void mb(int messageCode) {
-        //can't understand why manthe would print error code instead of any meaningful text
+        //can't understand why Miuki would print error code instead of any meaningful text
     }
 
     //GetKeyState

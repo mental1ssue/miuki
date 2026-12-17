@@ -1,27 +1,27 @@
-package gg.vape.module.combat.wtap;
+package miuki.su.module.combat.wtap;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventClickMouse;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPlayerUseItem;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventRightClickMouse;
-import gg.vape.event.impl.EventSendClickBlockToController;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.combat.AttackPacketTimingTracker;
-import gg.vape.module.combat.HitSelect;
-import gg.vape.rotation.RotationManager;
-import gg.vape.unmap.ModeOption;
-import gg.vape.value.ModeValue;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.SPacketEntityVelocity;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventClickMouse;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPlayerUseItem;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventRightClickMouse;
+import miuki.su.event.impl.EventSendClickBlockToController;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.combat.AttackPacketTimingTracker;
+import miuki.su.module.combat.HitSelect;
+import miuki.su.rotation.RotationManager;
+import miuki.su.unmap.ModeOption;
+import miuki.su.value.ModeValue;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.SPacketEntityVelocity;
 
 public class WTapSprintResetMode
 extends SubModule<HitSelect> {

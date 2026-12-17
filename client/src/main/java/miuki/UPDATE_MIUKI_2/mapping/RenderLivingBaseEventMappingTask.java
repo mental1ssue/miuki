@@ -1,9 +1,9 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventBlockRenderColorOverride;
-import gg.vape.mapping.expr.EventBlockRenderColorOverrideExprEditor;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventBlockRenderColorOverride;
+import miuki.su.mapping.expr.EventBlockRenderColorOverrideExprEditor;
+import miuki.su.wrapper.impl.ForgeVersion;
 import javassist.CtBehavior;
 
 public class RenderLivingBaseEventMappingTask

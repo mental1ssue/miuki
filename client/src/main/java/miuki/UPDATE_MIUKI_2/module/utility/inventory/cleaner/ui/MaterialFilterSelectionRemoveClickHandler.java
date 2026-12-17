@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionList;
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRow;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionList;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRow;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
 import java.awt.Point;
 
 class MaterialFilterSelectionRemoveClickHandler

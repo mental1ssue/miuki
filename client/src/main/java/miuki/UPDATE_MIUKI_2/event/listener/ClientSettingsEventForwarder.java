@@ -1,13 +1,13 @@
-package gg.vape.event.listener;
+package miuki.su.event.listener;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.friend.ui.OnlinePlayerPreviewComponent;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.friend.ui.OnlinePlayerPreviewComponent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.utils.render.RenderUtils;
 
 public class ClientSettingsEventForwarder
 implements EventListener {

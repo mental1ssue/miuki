@@ -1,16 +1,16 @@
-package gg.vape.module.world.bedbreaker;
+package miuki.su.module.world.bedbreaker;
 
 import func.skidline.RectData;
-import gg.vape.module.render.entity.ProjectedEntityBounds;
-import gg.vape.module.world.bedbreaker.BedTargetRenderPosition;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.Vec3d;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtil;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderWorldLastEvent;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.module.render.entity.ProjectedEntityBounds;
+import miuki.su.module.world.bedbreaker.BedTargetRenderPosition;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.Vec3d;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtil;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderWorldLastEvent;
+import miuki.su.wrapper.impl.Vec3;
 import java.awt.Color;
 
 public class BedTargetRenderState {

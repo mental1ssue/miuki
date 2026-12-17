@@ -1,19 +1,19 @@
-package gg.vape.combat;
+package miuki.su.combat;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.event.impl.EventPreAttack;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.SPacketAnimation;
-import gg.vape.wrapper.impl.SPacketEntityStatus;
-import gg.vape.wrapper.impl.SPacketEntityVelocity;
-import gg.vape.wrapper.impl.UseEntityPacketBridge;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.event.impl.EventPreAttack;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.SPacketAnimation;
+import miuki.su.wrapper.impl.SPacketEntityStatus;
+import miuki.su.wrapper.impl.SPacketEntityVelocity;
+import miuki.su.wrapper.impl.UseEntityPacketBridge;
 import java.util.ArrayList;
 import java.util.List;
 

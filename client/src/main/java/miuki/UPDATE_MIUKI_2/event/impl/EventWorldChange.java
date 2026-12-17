@@ -1,8 +1,8 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.WorldClient;
 import org.jetbrains.annotations.Nullable;
 
 public class EventWorldChange

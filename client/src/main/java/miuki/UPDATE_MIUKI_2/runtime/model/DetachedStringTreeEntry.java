@@ -1,6 +1,6 @@
-package gg.vape.runtime.model;
+package miuki.su.runtime.model;
 
-import gg.vape.runtime.model.DetachedStringTreeNode;
+import miuki.su.runtime.model.DetachedStringTreeNode;
 
 class DetachedStringTreeEntry {
     String value;

@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.Vape;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.frame.impl.ModuleCategoryFrame;
-import gg.vape.ui.click.frame.impl.ModuleSearchFrameHeader;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.utils.StringUtils;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.frame.impl.ModuleCategoryFrame;
+import miuki.su.ui.click.frame.impl.ModuleSearchFrameHeader;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.utils.StringUtils;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class ModuleSearchFrame
 extends ModuleCategoryFrame {
@@ -49,8 +49,8 @@ extends ModuleCategoryFrame {
     public ModuleSearchFrame() {
         super(Category.NONE);
         this.setDisabledOverlayColor(ModuleSearchFrame.J.r);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.I2 = false;
         this.Rt = new ModuleSearchFrameHeader(this);
         this.Y(this.Rt);

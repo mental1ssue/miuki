@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.AbstractInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemCategory;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
-import gg.vape.module.utility.inventory.cleaner.InventoryMatcherListMode;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.AbstractInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemCategory;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
+import miuki.su.module.utility.inventory.cleaner.InventoryMatcherListMode;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 import java.util.List;
 

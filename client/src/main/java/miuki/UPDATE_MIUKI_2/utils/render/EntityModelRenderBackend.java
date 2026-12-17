@@ -1,7 +1,7 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.ResourceLocation;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.ResourceLocation;
 import java.awt.Color;
 
 public interface EntityModelRenderBackend {

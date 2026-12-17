@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.EnumActionResult;
+import miuki.su.wrapper.impl.EnumActionResult;
 
 public class EnumActionResultVariantB
 extends EnumActionResult {

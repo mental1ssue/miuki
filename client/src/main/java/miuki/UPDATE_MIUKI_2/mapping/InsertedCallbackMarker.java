@@ -1,4 +1,4 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
 public class InsertedCallbackMarker {
     private static String[] obfuscationTable;

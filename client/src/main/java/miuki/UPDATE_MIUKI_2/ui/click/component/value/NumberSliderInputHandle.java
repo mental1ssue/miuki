@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.value.NumberSliderComponent;
-import gg.vape.ui.click.component.value.SliderInputHandle;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.value.NumberSliderComponent;
+import miuki.su.ui.click.component.value.SliderInputHandle;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 public class NumberSliderInputHandle
 extends SliderInputHandle {

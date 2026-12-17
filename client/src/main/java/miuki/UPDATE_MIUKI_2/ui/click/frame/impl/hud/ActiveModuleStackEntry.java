@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.Mod;
-import gg.vape.module.ModuleDisplayInfo;
+import miuki.su.module.Mod;
+import miuki.su.module.ModuleDisplayInfo;
 
 public class ActiveModuleStackEntry {
     public final Mod module;

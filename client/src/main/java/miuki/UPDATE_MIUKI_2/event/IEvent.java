@@ -1,7 +1,7 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventBus;
-import gg.vape.event.EventListeners;
+import miuki.su.event.EventBus;
+import miuki.su.event.EventListeners;
 
 public interface IEvent {
     public EventListeners getListeners();

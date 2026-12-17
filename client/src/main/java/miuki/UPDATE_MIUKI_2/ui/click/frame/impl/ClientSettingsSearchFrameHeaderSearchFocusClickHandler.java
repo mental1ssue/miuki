@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
 
 class ClientSettingsSearchFrameHeaderSearchFocusClickHandler
 implements GuiClickListener {

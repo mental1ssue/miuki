@@ -1,4 +1,4 @@
-package gg.vape.runtime;
+package miuki.su.runtime;
 
 class ClassByteCursor {
     int offset;

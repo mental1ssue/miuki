@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.Profile;
-import gg.vape.ui.click.frame.impl.profile.ProfileCreateNameInputComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileCreatePanelComponent;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.frame.impl.profile.ProfileCreateNameInputComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileCreatePanelComponent;
 
 class ProfileCreateSubmitNameInputComponent
 extends ProfileCreateNameInputComponent {

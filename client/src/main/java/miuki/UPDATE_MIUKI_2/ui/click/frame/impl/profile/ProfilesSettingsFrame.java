@@ -1,24 +1,24 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.click.frame.SettingsSubpageFrame;
-import gg.vape.ui.click.frame.impl.profile.ProfileCreatePanelComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileListEntryComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfilesSettingsFrameState;
-import gg.vape.ui.click.frame.impl.profile.ProfilesShowActiveRowsClickHandler;
-import gg.vape.ui.click.frame.impl.profile.ProfilesShowAllRowsClickHandler;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.frame.SettingsSubpageFrame;
+import miuki.su.ui.click.frame.impl.profile.ProfileCreatePanelComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileListEntryComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfilesSettingsFrameState;
+import miuki.su.ui.click.frame.impl.profile.ProfilesShowActiveRowsClickHandler;
+import miuki.su.ui.click.frame.impl.profile.ProfilesShowAllRowsClickHandler;
+import miuki.su.ui.font.SmoothFontRenderer;
 
 public class ProfilesSettingsFrame
 extends SettingsSubpageFrame {
@@ -208,10 +208,10 @@ extends SettingsSubpageFrame {
         this.contentLayout.addChildren(this.createPanel);
         this.profileList = new PanelComponent(100.0, 125.0);
         this.contentLayout.addChildren(this.profileList);
-        this.contentLayout.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.contentLayout.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.profileList.t(125.0);
         this.profileList.o(110.0);
-        this.profileList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.profileList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.addChildren(this.contentLayout);
         this.doneButton.setVisible(false);
         this.doneButton.setExplicitWidth(20.0);

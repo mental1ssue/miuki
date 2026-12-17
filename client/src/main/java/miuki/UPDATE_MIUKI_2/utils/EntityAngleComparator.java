@@ -1,9 +1,9 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.utils.RotationUtil;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.utils.RotationUtil;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.Comparator;
 
 public class EntityAngleComparator

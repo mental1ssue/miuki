@@ -1,8 +1,8 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
-import gg.vape.module.macro.CommandMacro;
-import gg.vape.module.macro.MacroAction;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.macro.CommandMacro;
+import miuki.su.module.macro.MacroAction;
+import miuki.su.wrapper.impl.Minecraft;
 
 class CommandMacroAction
 implements MacroAction {

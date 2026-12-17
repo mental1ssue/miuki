@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesSidecarPanel;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesSidecarPanel;
 import java.awt.Point;
 
 class ClickGuiModulesSidecarPrimaryMouseListener

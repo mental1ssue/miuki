@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 import java.nio.charset.StandardCharsets;
 import org.lwjgl.opengl.GL20;
 

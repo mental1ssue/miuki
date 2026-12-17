@@ -1,18 +1,18 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.input.KeyBindingInputState;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Mod;
-import gg.vape.module.render.Animations;
-import gg.vape.utils.RandomUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerMacroBridge;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.input.KeyBindingInputState;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Mod;
+import miuki.su.module.render.Animations;
+import miuki.su.utils.RandomUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerMacroBridge;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class ItemMacroAction
 implements MacroAction {

@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MRegistry;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MRegistry;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.Optional;
 import java.util.stream.Stream;

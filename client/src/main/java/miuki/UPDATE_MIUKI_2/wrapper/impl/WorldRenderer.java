@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.mapping.mappings.MWorldRenderer;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.Vape;
+import miuki.su.mapping.mappings.MWorldRenderer;
+import miuki.su.wrapper.Wrapper;
 
 import java.nio.ByteBuffer;
 import java.nio.IntBuffer;

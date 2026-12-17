@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
 
 class AnchoredPopupContentActivityPanel
 extends PanelComponent {

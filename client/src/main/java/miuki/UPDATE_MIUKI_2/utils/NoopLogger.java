@@ -1,4 +1,4 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
 public class NoopLogger {
     private static final boolean ENABLED = false;

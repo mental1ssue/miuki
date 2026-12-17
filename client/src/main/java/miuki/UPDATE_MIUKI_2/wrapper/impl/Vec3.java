@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.utils.Vec3d;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.utils.Vec3d;
+import miuki.su.wrapper.Wrapper;
 
 public class Vec3
 extends Wrapper {

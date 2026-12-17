@@ -1,11 +1,11 @@
-package gg.vape.movement;
+package miuki.su.movement;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.impl.EventTickBase;
-import gg.vape.utils.SleepUtil;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.impl.EventTickBase;
+import miuki.su.utils.SleepUtil;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.ArrayList;
 
 public abstract class PlayerMovementTask {

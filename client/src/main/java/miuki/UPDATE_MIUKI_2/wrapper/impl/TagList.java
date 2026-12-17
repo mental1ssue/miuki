@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MNBTTagList;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MNBTTagList;
+import miuki.su.wrapper.Wrapper;
 
 public class TagList
 extends Wrapper {

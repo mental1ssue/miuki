@@ -1,6 +1,6 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.ValueDisplayNameMode;
+import miuki.su.value.ValueDisplayNameMode;
 
 public class ValueDisplayNameModeSwitchMap {
     public static final int[] T = new int[ValueDisplayNameMode.values().length];

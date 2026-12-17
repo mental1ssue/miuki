@@ -1,20 +1,20 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostAttack;
-import gg.vape.event.impl.EventPreAttack;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.event.impl.EventSetSprinting;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.blatant.Scaffold;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostAttack;
+import miuki.su.event.impl.EventPreAttack;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.event.impl.EventSetSprinting;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.blatant.Scaffold;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class KeepSprint
 extends Mod {

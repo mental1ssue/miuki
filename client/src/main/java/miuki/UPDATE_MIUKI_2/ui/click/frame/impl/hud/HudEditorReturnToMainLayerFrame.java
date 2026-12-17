@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.hud.HudEditorReturnToMainLayerHeaderComponent;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.hud.HudEditorReturnToMainLayerHeaderComponent;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class HudEditorReturnToMainLayerFrame
 extends Frame {
@@ -45,8 +45,8 @@ extends Frame {
     }
 
     public HudEditorReturnToMainLayerFrame() {
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.I2 = false;
         this.setVisible(true);
         this.header = new HudEditorReturnToMainLayerHeaderComponent(this);

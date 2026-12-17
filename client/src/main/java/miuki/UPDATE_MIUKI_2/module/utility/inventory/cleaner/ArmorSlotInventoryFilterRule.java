@@ -1,6 +1,6 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.SlotInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.SlotInventoryFilterRule;
 
 public class ArmorSlotInventoryFilterRule
 extends SlotInventoryFilterRule {

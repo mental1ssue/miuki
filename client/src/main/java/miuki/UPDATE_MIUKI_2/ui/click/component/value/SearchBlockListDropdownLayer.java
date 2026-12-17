@@ -1,14 +1,14 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.value.FloatingValueDropdownLayer;
-import gg.vape.ui.click.component.value.SearchBlockEditorComponent;
-import gg.vape.ui.click.component.value.SearchBlockListAddInputComponent;
-import gg.vape.ui.click.component.value.SearchBlockListComponent;
-import gg.vape.ui.click.component.value.SearchBlockListDropdownCloseHandler;
-import gg.vape.ui.click.component.value.SearchBlockRemoveHandler;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
-import gg.vape.ui.unmap.SearchBlock;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.value.FloatingValueDropdownLayer;
+import miuki.su.ui.click.component.value.SearchBlockEditorComponent;
+import miuki.su.ui.click.component.value.SearchBlockListAddInputComponent;
+import miuki.su.ui.click.component.value.SearchBlockListComponent;
+import miuki.su.ui.click.component.value.SearchBlockListDropdownCloseHandler;
+import miuki.su.ui.click.component.value.SearchBlockRemoveHandler;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
+import miuki.su.ui.unmap.SearchBlock;
 
 public class SearchBlockListDropdownLayer
 extends FloatingValueDropdownLayer<SearchBlockListComponent> {

@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.HotbarSlotRule;
-import gg.vape.module.utility.inventory.HotbarSlotRuleEditorComponent;
-import gg.vape.value.Value;
+import miuki.su.module.utility.inventory.HotbarSlotRule;
+import miuki.su.module.utility.inventory.HotbarSlotRuleEditorComponent;
+import miuki.su.value.Value;
 import java.util.ArrayList;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

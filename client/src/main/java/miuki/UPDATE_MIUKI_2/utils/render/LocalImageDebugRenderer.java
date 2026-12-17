@@ -1,8 +1,8 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.Vape;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 import java.io.FileInputStream;
 import java.io.IOException;

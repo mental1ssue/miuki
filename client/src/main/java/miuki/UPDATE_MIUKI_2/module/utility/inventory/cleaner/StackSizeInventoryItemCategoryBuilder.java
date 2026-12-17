@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemCategoryBuilder;
-import gg.vape.module.utility.inventory.cleaner.StackSizeInventoryItemCategory;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemCategoryBuilder;
+import miuki.su.module.utility.inventory.cleaner.StackSizeInventoryItemCategory;
 
 public class StackSizeInventoryItemCategoryBuilder
 extends InventoryItemCategoryBuilder<StackSizeInventoryItemCategoryBuilder> {

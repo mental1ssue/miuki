@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.value.RandomValue;
+import miuki.su.value.RandomValue;
 import java.util.Random;
 
 public class RandomUtil {

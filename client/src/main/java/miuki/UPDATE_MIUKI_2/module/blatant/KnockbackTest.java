@@ -1,10 +1,10 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class KnockbackTest
 extends Mod {

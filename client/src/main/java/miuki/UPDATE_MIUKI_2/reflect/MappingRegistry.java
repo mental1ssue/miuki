@@ -1,6 +1,6 @@
-package gg.vape.reflect;
+package miuki.su.reflect;
 
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.io.BufferedReader;
 import java.io.FileNotFoundException;
 import java.io.IOException;

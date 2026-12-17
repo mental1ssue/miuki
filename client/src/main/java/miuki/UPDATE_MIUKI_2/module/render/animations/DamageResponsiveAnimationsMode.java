@@ -1,21 +1,21 @@
-package gg.vape.module.render.animations;
+package miuki.su.module.render.animations;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventLivingUpdate;
-import gg.vape.event.impl.EventMouseButton;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventTickBase;
-import gg.vape.event.impl.SyntheticAttackRequestEvent;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Mod;
-import gg.vape.combat.AttackPacketTimingTracker;
-import gg.vape.module.render.Animations;
-import gg.vape.rotation.RotationManager;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventLivingUpdate;
+import miuki.su.event.impl.EventMouseButton;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventTickBase;
+import miuki.su.event.impl.SyntheticAttackRequestEvent;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Mod;
+import miuki.su.combat.AttackPacketTimingTracker;
+import miuki.su.module.render.Animations;
+import miuki.su.rotation.RotationManager;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
 
 public class DamageResponsiveAnimationsMode
 extends AnimationsMode {
@@ -24,7 +24,7 @@ extends AnimationsMode {
     private boolean useKeyPressed;
 
     private void triggerUseForTarget(EntityPlayerSP player) {
-        if (((Animations)this.getParent()).requiresMouseDown() && !gg.vape.config.ClientSettings.isUseItemButtonDown()) {
+        if (((Animations)this.getParent()).requiresMouseDown() && !miuki.su.config.ClientSettings.isUseItemButtonDown()) {
             return;
         }
         RayTraceResult rayTraceResult = RotationManager.INSTANCE.getExtendedReachRayTrace();
@@ -54,7 +54,7 @@ extends AnimationsMode {
             this.setUseKeyPressed(false);
             return;
         }
-        if (((Animations)this.getParent()).requiresMouseDown() && !gg.vape.config.ClientSettings.isUseItemButtonDown()) {
+        if (((Animations)this.getParent()).requiresMouseDown() && !miuki.su.config.ClientSettings.isUseItemButtonDown()) {
             return;
         }
         int playerHurtTime = event.getThePlayer().c$src$I$15a9iwo();
@@ -120,7 +120,7 @@ extends AnimationsMode {
         if (!event.getButtonState() || !((Animations)this.getParent()).isHoldingSword()) {
             return;
         }
-        if (buttonBinding == Minecraft.gameSettings().b$src$Lgg_vape_wrapper_impl_KeyBinding_$1yi3362().getKeyCode() && ((Animations)this.getParent()).requiresMouseDown() && gg.vape.config.ClientSettings.isAttackButtonDown()) {
+        if (buttonBinding == Minecraft.gameSettings().b$src$Lgg_vape_wrapper_impl_KeyBinding_$1yi3362().getKeyCode() && ((Animations)this.getParent()).requiresMouseDown() && miuki.su.config.ClientSettings.isAttackButtonDown()) {
             event.setCancelled(true);
             return;
         }

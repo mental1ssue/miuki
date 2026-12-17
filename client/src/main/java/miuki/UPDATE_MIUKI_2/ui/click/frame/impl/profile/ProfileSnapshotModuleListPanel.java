@@ -1,20 +1,20 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.ProfileModuleSnapshot;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotApplyBarComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotFrame;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotModuleRowComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotModuleSearchInputComponent;
-import gg.vape.value.ModuleNameSuggestionProvider;
-import gg.vape.utils.StringUtils;
+import miuki.su.config.ProfileModuleSnapshot;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotApplyBarComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotFrame;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotModuleRowComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotModuleSearchInputComponent;
+import miuki.su.value.ModuleNameSuggestionProvider;
+import miuki.su.utils.StringUtils;
 import java.util.ArrayList;
 
 public class ProfileSnapshotModuleListPanel
@@ -66,7 +66,7 @@ extends PanelComponent {
         this.applyBar = new ProfileSnapshotApplyBarComponent(null, 100.0, true);
         this.moduleList = new PanelComponent(108.0, 108.0);
         this.moduleRows = new ArrayList<>();
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.profileNameLabel = new TruncatedTextComponent("Profile Name", "...", 108.0, 1.2, ProfileSnapshotModuleListPanel.J.A, true);
         this.profileNameLabel.setHorizontalInset(0.0);
         this.profileNameLabel.setFontScale(1.2);
@@ -81,7 +81,7 @@ extends PanelComponent {
         panelComponent.h(this.searchInput, new Object[0]);
         panelComponent.h(new SpacerComponent(2.0, 0.0), new Object[0]);
         panelComponent.h(this.filterButton, new Object[0]);
-        this.moduleList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.moduleList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.moduleList.t(108.0);
         this.h(this.profileNameLabel, new Object[0]);
         this.h(new SpacerComponent(0.0, 5.0), new Object[0]);

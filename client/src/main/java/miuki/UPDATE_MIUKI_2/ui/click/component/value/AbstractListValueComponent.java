@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
 
 public abstract class AbstractListValueComponent
 extends InteractiveComponent {

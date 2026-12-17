@@ -1,17 +1,17 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.animation.ThemeColorAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.animation.ThemeColorAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

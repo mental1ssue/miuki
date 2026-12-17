@@ -1,12 +1,12 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.event.impl.EventPreEntityRendererMouseUpdate;
-import gg.vape.rotation.MouseRotationController;
-import gg.vape.rotation.RotationAngles;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.impl.EventPreEntityRendererMouseUpdate;
+import miuki.su.rotation.MouseRotationController;
+import miuki.su.rotation.RotationAngles;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class FixedRotationController
 extends MouseRotationController {

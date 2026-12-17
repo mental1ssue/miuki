@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.unmap.INamed;
+import miuki.su.unmap.INamed;
 import java.util.Arrays;
 import java.util.List;
-import gg.vape.module.utility.inventory.cleaner.DescribedOption;
+import miuki.su.module.utility.inventory.cleaner.DescribedOption;
 import org.jetbrains.annotations.Nullable;
 
 public enum InventoryItemMatcherGroup

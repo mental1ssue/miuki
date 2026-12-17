@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventLegacyXRayBlockRenderBase;
+import miuki.su.event.impl.EventLegacyXRayBlockRenderBase;
 
 public class EventLegacyXRayRenderFaceYPos
 extends EventLegacyXRayBlockRenderBase {

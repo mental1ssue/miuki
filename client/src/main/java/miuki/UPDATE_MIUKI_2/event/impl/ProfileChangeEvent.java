@@ -1,8 +1,8 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.config.Profile;
-import gg.vape.event.EventListeners;
-import gg.vape.event.IEvent;
+import miuki.su.config.Profile;
+import miuki.su.event.EventListeners;
+import miuki.su.event.IEvent;
 import org.jetbrains.annotations.Nullable;
 
 public class ProfileChangeEvent

@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsFriendRequestComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsRequestStatusComponent;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsFriendRequestComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsRequestStatusComponent;
+import miuki.su.utils.render.ImageRenderer;
 
 final class ClickGuiFriendsRequestRemoveComponent
 extends InteractiveComponent {

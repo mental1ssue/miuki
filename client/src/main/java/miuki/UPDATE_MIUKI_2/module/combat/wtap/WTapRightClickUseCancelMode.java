@@ -1,18 +1,18 @@
-package gg.vape.module.combat.wtap;
+package miuki.su.module.combat.wtap;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventClickMouse;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.combat.HitSelect;
-import gg.vape.rotation.RotationManager;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.GuiScreen;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventClickMouse;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.combat.HitSelect;
+import miuki.su.rotation.RotationManager;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.GuiScreen;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
 
 public class WTapRightClickUseCancelMode
 extends SubModule<HitSelect> {

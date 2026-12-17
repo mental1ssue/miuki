@@ -1,17 +1,17 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.value.ColorChannelSliderComponent;
-import gg.vape.ui.click.component.value.ColorChannelType;
-import gg.vape.ui.click.component.value.ColorPreviewSwatchComponent;
-import gg.vape.ui.click.component.value.ColorValueEditorToggleExpandedClickHandler;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.value.ColorValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.value.ColorChannelSliderComponent;
+import miuki.su.ui.click.component.value.ColorChannelType;
+import miuki.su.ui.click.component.value.ColorPreviewSwatchComponent;
+import miuki.su.ui.click.component.value.ColorValueEditorToggleExpandedClickHandler;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.value.ColorValue;
 import java.awt.Color;
 
 public class ColorValueEditorComponent

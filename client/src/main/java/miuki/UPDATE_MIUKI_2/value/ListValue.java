@@ -1,9 +1,9 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.common.collect.ImmutableList;
-import gg.vape.value.ListValueMutableBackingList;
-import gg.vape.value.ListValueSuggestionProvider;
-import gg.vape.value.Value;
+import miuki.su.value.ListValueMutableBackingList;
+import miuki.su.value.ListValueSuggestionProvider;
+import miuki.su.value.Value;
 import java.util.ArrayList;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

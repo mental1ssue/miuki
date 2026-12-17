@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MScoreObjective;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MScoreObjective;
+import miuki.su.wrapper.Wrapper;
 
 public class ScoreObjective
 extends Wrapper {

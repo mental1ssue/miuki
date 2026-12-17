@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.PrimitiveTopology;
+import miuki.su.utils.render.PrimitiveTopology;
 
 public class PrimitiveTopologySwitchMap {
     public static final int[] TOPOLOGY_SWITCH_MAP = new int[PrimitiveTopology.values().length];

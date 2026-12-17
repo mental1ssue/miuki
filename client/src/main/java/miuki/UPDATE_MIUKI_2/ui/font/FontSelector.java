@@ -1,13 +1,13 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.font.BaseFontOption;
-import gg.vape.ui.font.FontOption;
-import gg.vape.ui.font.FontOptionVariantA;
-import gg.vape.ui.font.FontOptionVariantB;
-import gg.vape.ui.font.FontOptionVariantC;
-import gg.vape.ui.font.IdentityFontOption;
-import gg.vape.ui.font.NotoFontOption;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.font.BaseFontOption;
+import miuki.su.ui.font.FontOption;
+import miuki.su.ui.font.FontOptionVariantA;
+import miuki.su.ui.font.FontOptionVariantB;
+import miuki.su.ui.font.FontOptionVariantC;
+import miuki.su.ui.font.IdentityFontOption;
+import miuki.su.ui.font.NotoFontOption;
 
 public class FontSelector {
     private FontOption r = j;

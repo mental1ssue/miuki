@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.utils.MutableFloatTriple;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.utils.MutableFloatTriple;
+import miuki.su.wrapper.Wrapper;
 
 public class CPacketPlayerBlockPlacement
 extends Wrapper {

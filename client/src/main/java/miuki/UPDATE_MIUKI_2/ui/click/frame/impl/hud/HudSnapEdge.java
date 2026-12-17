@@ -1,4 +1,4 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
 import com.google.common.collect.Sets;
 import func.skidline.RectData;

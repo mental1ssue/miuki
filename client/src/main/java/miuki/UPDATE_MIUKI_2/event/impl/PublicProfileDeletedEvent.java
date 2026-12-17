@@ -1,8 +1,8 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.config.PublicProfile;
-import gg.vape.event.EventListeners;
-import gg.vape.event.IEvent;
+import miuki.su.config.PublicProfile;
+import miuki.su.event.EventListeners;
+import miuki.su.event.IEvent;
 
 public class PublicProfileDeletedEvent
 implements IEvent {

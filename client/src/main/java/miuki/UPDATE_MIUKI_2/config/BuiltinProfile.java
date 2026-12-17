@@ -1,11 +1,11 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.Vape;
-import gg.vape.config.ModuleProfileMetadataCodec;
-import gg.vape.config.Profile;
-import gg.vape.manager.ModManager;
-import gg.vape.module.Mod;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.Vape;
+import miuki.su.config.ModuleProfileMetadataCodec;
+import miuki.su.config.Profile;
+import miuki.su.manager.ModManager;
+import miuki.su.module.Mod;
+import miuki.su.ui.click.component.GuiComponent;
 import java.util.ArrayList;
 
 public abstract class BuiltinProfile

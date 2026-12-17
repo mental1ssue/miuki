@@ -1,12 +1,12 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class NoClickDelayHudModule
 extends HudModule {

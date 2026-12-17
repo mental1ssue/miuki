@@ -1,6 +1,6 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.SharedInventoryFilterPreset;
+import miuki.su.module.utility.inventory.cleaner.SharedInventoryFilterPreset;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;

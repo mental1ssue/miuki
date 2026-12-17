@@ -1,6 +1,6 @@
-package gg.vape.module;
+package miuki.su.module;
 
-import gg.vape.module.MinecraftVersionComparisonOperator;
+import miuki.su.module.MinecraftVersionComparisonOperator;
 
 class MinecraftVersionComparisonOperatorSwitchMap {
     static final int[] operatorOrdinals = new int[MinecraftVersionComparisonOperator.values().length];

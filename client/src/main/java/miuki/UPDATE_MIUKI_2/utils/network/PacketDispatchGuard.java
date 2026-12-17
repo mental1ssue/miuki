@@ -1,19 +1,19 @@
-package gg.vape.utils.network;
+package miuki.su.utils.network;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.utils.concurrent.ReadWriteLockHelper;
-import gg.vape.utils.network.PacketDispatchMarkerRegistry;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.NetHandlerPlayClientImpl;
-import gg.vape.wrapper.impl.NetworkManager;
-import gg.vape.wrapper.impl.NetworkPacketHandle;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.PlayerControllerMP;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.utils.concurrent.ReadWriteLockHelper;
+import miuki.su.utils.network.PacketDispatchMarkerRegistry;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.NetHandlerPlayClientImpl;
+import miuki.su.wrapper.impl.NetworkManager;
+import miuki.su.wrapper.impl.NetworkPacketHandle;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.PlayerControllerMP;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 

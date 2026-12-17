@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MRenderHelper;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MRenderHelper;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.wrapper.Wrapper;
 
 public class RenderHelper
 extends Wrapper {

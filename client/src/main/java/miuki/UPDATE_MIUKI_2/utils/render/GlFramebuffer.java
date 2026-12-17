@@ -1,7 +1,7 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.wrapper.impl.GlStateManager;
+import miuki.su.Vape;
+import miuki.su.wrapper.impl.GlStateManager;
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
 import org.lwjgl.BufferUtils;
@@ -29,7 +29,7 @@ public class GlFramebuffer {
     public void clear() {
         this.bind(true);
         FloatBuffer previousClearColor = BufferUtils.createFloatBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.G(3106, previousClearColor);
+        miuki.su.wrapper.impl.GL11.G(3106, previousClearColor);
         GL11.glClearColor((float)this.clearColor[0], (float)this.clearColor[1], (float)this.clearColor[2], (float)this.clearColor[3]);
         int clearMask = 16384;
         if (this.depthAttachmentEnabled) {

@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class LabeledTextInputComponent

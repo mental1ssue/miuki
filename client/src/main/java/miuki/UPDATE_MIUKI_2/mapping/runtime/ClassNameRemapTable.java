@@ -1,6 +1,6 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.runtime.RuntimeNameMappingRegistry;
+import miuki.su.mapping.runtime.RuntimeNameMappingRegistry;
 import java.util.HashMap;
 
 public class ClassNameRemapTable {

@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.mlg.MLGImpactState;
-import gg.vape.wrapper.impl.Container;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Slot;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.mlg.MLGImpactState;
+import miuki.su.wrapper.impl.Container;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Slot;
 import java.util.function.Predicate;
 import org.jetbrains.annotations.Nullable;
 

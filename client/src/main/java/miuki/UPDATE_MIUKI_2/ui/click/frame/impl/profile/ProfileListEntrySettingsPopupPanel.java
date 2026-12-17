@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileGlyphIconPanel;
-import gg.vape.ui.click.frame.impl.profile.ProfileListEntryComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileGlyphIconPanel;
+import miuki.su.ui.click.frame.impl.profile.ProfileListEntryComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 class ProfileListEntrySettingsPopupPanel
 extends PanelComponent {

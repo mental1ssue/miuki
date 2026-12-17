@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.value.ListValueOptionsPanel;
-import gg.vape.value.OptionalLimitEntry;
-import gg.vape.value.OptionalLimitValue;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.value.ListValueOptionsPanel;
+import miuki.su.value.OptionalLimitEntry;
+import miuki.su.value.OptionalLimitValue;
 
 class RemoveOptionalLimitEntryHandler
 implements GuiClickListener {

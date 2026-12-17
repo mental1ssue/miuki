@@ -1,19 +1,19 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventRender3D;
-import gg.vape.event.impl.EventRenderTracers3D;
-import gg.vape.mapping.InsertedEventCallback;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.wrapper.impl.EntityRenderer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.Matrix4f;
-import gg.vape.wrapper.impl.MatrixStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderManager;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventRender3D;
+import miuki.su.event.impl.EventRenderTracers3D;
+import miuki.su.mapping.InsertedEventCallback;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.wrapper.impl.EntityRenderer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.Matrix4f;
+import miuki.su.wrapper.impl.MatrixStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderManager;
 import org.lwjgl.opengl.GL11;
 
 public class EventRender3DCallback

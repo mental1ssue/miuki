@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.gui;
+package miuki.su.ui.click.component.gui;
 
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class UnderlinedTextLabel

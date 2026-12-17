@@ -1,16 +1,16 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.config.ProfileModuleSnapshot;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.FrameScrollbarPlacement;
-import gg.vape.ui.click.frame.impl.profile.ProfileModuleSnapshotListStyle;
-import gg.vape.ui.click.frame.impl.profile.ProfileModuleSnapshotRowComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotApplyBarComponent;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.config.ProfileModuleSnapshot;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.FrameScrollbarPlacement;
+import miuki.su.ui.click.frame.impl.profile.ProfileModuleSnapshotListStyle;
+import miuki.su.ui.click.frame.impl.profile.ProfileModuleSnapshotRowComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotApplyBarComponent;
 
 public class ProfileModuleSnapshotListComponent
 extends FlowLayoutComponent {
@@ -28,10 +28,10 @@ extends FlowLayoutComponent {
         super(width);
         this.profile = profile;
         this.setShowDisabledOverlay(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.moduleList = new PanelComponent(width, listHeight);
-        this.moduleList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
-        this.moduleList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.moduleList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.moduleList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
         this.moduleList.t(this.moduleList.L());
         this.moduleList.setShowDisabledOverlay(false);
         this.moduleList.F(FrameScrollbarPlacement.OUTSIDE);

@@ -1,12 +1,12 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventPostRenderWorldPass;
-import gg.vape.event.impl.EventPreRenderWorldPass;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventPostRenderWorldPass;
+import miuki.su.event.impl.EventPreRenderWorldPass;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class RenderWorldPassEventMappingTask
 extends JavassistMappingTask {

@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MBlockHorizontal;
+import miuki.su.mapping.mappings.MBlockHorizontal;
 
 public class BlockHorizontal
 extends Block {

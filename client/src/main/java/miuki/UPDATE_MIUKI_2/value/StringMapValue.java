@@ -1,9 +1,9 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.utils.Base64Util;
-import gg.vape.value.Value;
+import miuki.su.utils.Base64Util;
+import miuki.su.value.Value;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;

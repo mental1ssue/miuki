@@ -1,20 +1,20 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.combat.AimAssist;
-import gg.vape.utils.RotationUtil;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.combat.AimAssist;
+import miuki.su.utils.RotationUtil;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class Strafe
 extends Mod {

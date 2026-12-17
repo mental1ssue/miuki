@@ -1,11 +1,11 @@
-package gg.vape.event.listener;
+package miuki.su.event.listener;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.notification.NotificationType;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.notification.NotificationType;
 import org.lwjgl.opengl.GL11;
 
 public class NotificationAlertEventListener

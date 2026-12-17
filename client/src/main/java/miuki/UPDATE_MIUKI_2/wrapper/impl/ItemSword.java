@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MItemSword;
+import miuki.su.mapping.mappings.MItemSword;
 
 public class ItemSword
 extends Item {

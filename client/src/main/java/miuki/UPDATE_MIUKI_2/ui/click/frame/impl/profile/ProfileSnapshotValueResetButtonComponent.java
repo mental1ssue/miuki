@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.AnimatedRingIconButtonComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotGuiBuilder;
-import gg.vape.value.ValueSnapshot;
+import miuki.su.ui.click.component.AnimatedRingIconButtonComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotGuiBuilder;
+import miuki.su.value.ValueSnapshot;
 import java.awt.Color;
 
 class ProfileSnapshotValueResetButtonComponent

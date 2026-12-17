@@ -1,11 +1,11 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.EnumFacing;
-import gg.vape.wrapper.impl.Vec3;
-import gg.vape.wrapper.impl.Vec3i;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.EnumFacing;
+import miuki.su.wrapper.impl.Vec3;
+import miuki.su.wrapper.impl.Vec3i;
 import java.util.Objects;
 
 public class BlockCoordinate {

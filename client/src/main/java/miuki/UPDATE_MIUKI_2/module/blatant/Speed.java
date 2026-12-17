@@ -1,20 +1,20 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventMove;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.blatant.speed.BhopSpeed;
-import gg.vape.module.blatant.speed.MineplexSpeed;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ModeValue;
-import gg.vape.value.SubModuleValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventMove;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.blatant.speed.BhopSpeed;
+import miuki.su.module.blatant.speed.MineplexSpeed;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ModeValue;
+import miuki.su.value.SubModuleValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PotionRegistry;
 
 public class Speed
 extends Mod {

@@ -1,18 +1,18 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.module.blatant.blockin.AbstractBlockInMovementController;
-import gg.vape.module.blatant.blockin.BlockPlacementGraph;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.PlayerSimulationUtil;
-import gg.vape.wrapper.impl.AttributeInstance;
-import gg.vape.wrapper.impl.AttributeModifier;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.MonsterAttributesBridge;
-import gg.vape.wrapper.impl.PotionRegistry;
-import gg.vape.wrapper.impl.World;
+import miuki.su.module.blatant.blockin.AbstractBlockInMovementController;
+import miuki.su.module.blatant.blockin.BlockPlacementGraph;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.PlayerSimulationUtil;
+import miuki.su.wrapper.impl.AttributeInstance;
+import miuki.su.wrapper.impl.AttributeModifier;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.MonsterAttributesBridge;
+import miuki.su.wrapper.impl.PotionRegistry;
+import miuki.su.wrapper.impl.World;
 
 public class BlockInLegacyMovementController189
 extends AbstractBlockInMovementController {

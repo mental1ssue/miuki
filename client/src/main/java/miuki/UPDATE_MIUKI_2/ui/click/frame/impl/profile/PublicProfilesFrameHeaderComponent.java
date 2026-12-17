@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
 
 class PublicProfilesFrameHeaderComponent
 extends PublicProfilesFrameHeaderActionComponent {

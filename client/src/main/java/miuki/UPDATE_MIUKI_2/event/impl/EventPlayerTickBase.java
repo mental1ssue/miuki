@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.EntityPlayer;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.EntityPlayer;
 
 public class EventPlayerTickBase
 extends Event {

@@ -1,6 +1,6 @@
-package gg.vape.reflect;
+package miuki.su.reflect;
 
-import gg.vape.reflect.MappingRegistry;
+import miuki.su.reflect.MappingRegistry;
 import java.io.IOException;
 import java.io.InputStream;
 import java.lang.reflect.Field;

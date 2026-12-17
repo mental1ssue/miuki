@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventThreadBoundTickBase;
+import miuki.su.event.impl.EventThreadBoundTickBase;
 
 public class EventThreadBoundPreTick
 extends EventThreadBoundTickBase {

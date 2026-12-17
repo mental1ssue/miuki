@@ -1,4 +1,4 @@
-package gg.vape.mapping.access;
+package miuki.su.mapping.access;
 
 public interface FieldAccessor {
     public Object n(Object var1);

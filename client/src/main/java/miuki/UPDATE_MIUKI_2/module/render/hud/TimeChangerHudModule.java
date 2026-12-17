@@ -1,14 +1,14 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventWorldTime;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventWorldTime;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.WorldClient;
 
 public class TimeChangerHudModule
 extends HudModule {

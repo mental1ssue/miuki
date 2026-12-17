@@ -1,10 +1,10 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.config.GlobalSettingsPayload;
-import gg.vape.config.SettingsDataType;
-import gg.vape.value.BooleanValue;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.config.GlobalSettingsPayload;
+import miuki.su.config.SettingsDataType;
+import miuki.su.value.BooleanValue;
 
 public class GlobalSettingsController {
     private boolean firstRun = false;

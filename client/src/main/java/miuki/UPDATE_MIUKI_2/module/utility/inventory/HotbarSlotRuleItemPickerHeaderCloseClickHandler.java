@@ -1,7 +1,7 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.ui.click.component.GuiClickListener;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.ui.click.component.GuiClickListener;
 
 class HotbarSlotRuleItemPickerHeaderCloseClickHandler
 implements GuiClickListener {

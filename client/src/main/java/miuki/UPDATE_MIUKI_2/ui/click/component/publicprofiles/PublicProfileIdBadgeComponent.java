@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.publicprofiles;
+package miuki.su.ui.click.component.publicprofiles;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 public class PublicProfileIdBadgeComponent
 extends GuiComponent {

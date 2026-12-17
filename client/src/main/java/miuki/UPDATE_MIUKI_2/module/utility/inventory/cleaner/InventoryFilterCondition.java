@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.wrapper.impl.ItemStack;
 import org.jetbrains.annotations.Nullable;
 
 public interface InventoryFilterCondition<T extends InventoryFilterCondition<?>>

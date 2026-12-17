@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
 
 public class SplitPanelComponent
 extends PanelComponent {
@@ -49,7 +49,7 @@ extends PanelComponent {
         super(width, height);
         this.leftPanel = leftPanel;
         this.rightPanel = rightPanel;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(WIDTH_WRAP_LAYOUT);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(WIDTH_WRAP_LAYOUT);
         this.addChildren(this.leftPanel, new SpacerComponent(10.0, 1.0), this.rightPanel);
     }
 

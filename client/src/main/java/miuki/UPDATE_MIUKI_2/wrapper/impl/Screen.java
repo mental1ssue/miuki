@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MScreen;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MScreen;
+import miuki.su.wrapper.Wrapper;
 
 public class Screen
 extends Wrapper {

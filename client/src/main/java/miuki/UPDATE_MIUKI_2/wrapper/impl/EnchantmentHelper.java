@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEnchantmentHelper;
-import gg.vape.utils.EnchantmentUtil;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MEnchantmentHelper;
+import miuki.su.utils.EnchantmentUtil;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.ArrayList;
 import java.util.HashMap;

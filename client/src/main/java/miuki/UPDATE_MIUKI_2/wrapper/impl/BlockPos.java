@@ -1,10 +1,10 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MBlockPos;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.datas.BlockCoordinate;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.utils.math.NumericMathUtil;
+import miuki.su.mapping.mappings.MBlockPos;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.datas.BlockCoordinate;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.utils.math.NumericMathUtil;
 
 import java.util.Objects;
 

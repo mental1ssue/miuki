@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.TextInputComponentBase;
 
 public class SmallTextInputComponent
 extends TextInputComponentBase {

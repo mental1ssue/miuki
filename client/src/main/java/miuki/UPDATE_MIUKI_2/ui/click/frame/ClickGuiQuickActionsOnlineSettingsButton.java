@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.frame.ClickGuiQuickActionsComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.frame.ClickGuiQuickActionsComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class ClickGuiQuickActionsOnlineSettingsButton

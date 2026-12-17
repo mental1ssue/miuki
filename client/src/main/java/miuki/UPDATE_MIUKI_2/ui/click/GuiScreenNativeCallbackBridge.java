@@ -1,10 +1,10 @@
-package gg.vape.ui.click;
+package miuki.su.ui.click;
 
-import gg.vape.Vape;
-import gg.vape.input.InputEventDispatcher;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.input.InputEventDispatcher;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class GuiScreenNativeCallbackBridge {
     private static boolean clickGuiRenderLogged;

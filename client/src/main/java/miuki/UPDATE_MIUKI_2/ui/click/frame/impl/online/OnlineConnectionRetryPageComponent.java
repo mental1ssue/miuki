@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.ui.click.component.gui.UnderlinedTextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineConnectionSettingsPageComponent;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.ui.click.component.gui.UnderlinedTextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineConnectionSettingsPageComponent;
 import java.awt.Color;
 
 public class OnlineConnectionRetryPageComponent

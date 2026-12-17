@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.BufferedOpenGlBackend;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.LegacyOpenGlBackend;
-import gg.vape.utils.render.OpenGlBackend;
+import miuki.su.utils.render.BufferedOpenGlBackend;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.LegacyOpenGlBackend;
+import miuki.su.utils.render.OpenGlBackend;
 
 public class OpenGlBackendHolder {
     public static OpenGlBackend backend = GuiRenderPrimitives.d() ? new BufferedOpenGlBackend() : new LegacyOpenGlBackend();

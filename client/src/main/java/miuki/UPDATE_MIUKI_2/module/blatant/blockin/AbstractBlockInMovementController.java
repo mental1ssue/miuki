@@ -1,9 +1,9 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.module.blatant.blockin.BlockInMovementController;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.World;
+import miuki.su.module.blatant.blockin.BlockInMovementController;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.World;
 
 public abstract class AbstractBlockInMovementController
 implements BlockInMovementController {

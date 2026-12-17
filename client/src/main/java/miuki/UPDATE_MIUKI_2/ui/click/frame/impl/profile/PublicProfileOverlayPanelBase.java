@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.InsetFilledSpacerComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SplitPanelComponent;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayCloseButton;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.ui.click.component.InsetFilledSpacerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SplitPanelComponent;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayCloseButton;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
 import java.awt.Color;
 import java.util.concurrent.CompletableFuture;
 import org.jetbrains.annotations.Nullable;
@@ -49,7 +49,7 @@ extends SplitPanelComponent {
     }
 
     public void n$src$V$s6msm2() {
-        this.getLeftPanel().l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.getLeftPanel().l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.getLeftPanel().setShowDisabledOverlay(false);
         this.getLeftPanel().removeMarkedChildren();
     }
@@ -59,7 +59,7 @@ extends SplitPanelComponent {
     }
 
     public void s$src$V$1l7a8uk() {
-        this.headerPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.headerPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.headerPanel.setShowDisabledOverlay(false);
         this.headerPanel.removeMarkedChildren();
     }
@@ -74,7 +74,7 @@ extends SplitPanelComponent {
     }
 
     public void b$src$V$s019hq() {
-        this.contentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.contentPanel.removeMarkedChildren();
     }
 
@@ -114,12 +114,12 @@ extends SplitPanelComponent {
         this.Y(d2 - 5.0);
         PanelComponent panelComponent = this.getRightPanel();
         this.getRightPanel().N(false);
-        this.getRightPanel().l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.getRightPanel().l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.getRightPanel().t(this.getRightPanel().L());
         this.h(panelComponent, new Object[0]);
         this.headerPanel = new PanelComponent(panelComponent.A(), 30.0);
         this.gb = this.headerPanel;
-        this.headerPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.headerPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.headerPanel.setShowDisabledOverlay(false);
         this.contentPanel = this.showHeader ? new PanelComponent(panelComponent.A() - 1.0, panelComponent.L() - this.headerPanel.L()) : new PanelComponent(panelComponent.A() - 1.0, panelComponent.L());
         this.gg = this.contentPanel;

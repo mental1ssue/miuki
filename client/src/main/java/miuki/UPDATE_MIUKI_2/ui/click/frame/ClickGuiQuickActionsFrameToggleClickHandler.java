@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.ClickGuiQuickActionsComponent;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionsFrame;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.ClickGuiQuickActionsComponent;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionsFrame;
 
 class ClickGuiQuickActionsFrameToggleClickHandler
 implements GuiClickListener {

@@ -1,4 +1,4 @@
-package gg.vape.module.combat.autoclicker;
+package miuki.su.module.combat.autoclicker;
 
 public class AutoClickerEntityPositionState {
     public int entityId;

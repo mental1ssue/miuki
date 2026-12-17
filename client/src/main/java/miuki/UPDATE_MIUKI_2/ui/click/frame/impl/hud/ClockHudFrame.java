@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.render.hud.ClockHudModule;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.module.render.hud.ClockHudModule;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;

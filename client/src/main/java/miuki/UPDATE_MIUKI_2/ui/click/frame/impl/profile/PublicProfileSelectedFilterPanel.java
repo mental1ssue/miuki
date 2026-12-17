@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileSearchFilterPanel;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileSearchFilterPanel;
 
 class PublicProfileSelectedFilterPanel
 extends PanelComponent {

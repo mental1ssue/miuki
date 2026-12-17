@@ -1,4 +1,4 @@
-package gg.vape.ui.click.text;
+package miuki.su.ui.click.text;
 
 public class TextLabelFitSpec {
     private double maxWidth;

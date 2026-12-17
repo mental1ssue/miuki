@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.MappedClasses;
+import miuki.su.mapping.MappedClasses;
 public class UseEntityPacketBridge
 extends Packet {
     private static final Vec3 EMPTY_HIT_LOCATION = new Vec3(null);

@@ -1,6 +1,6 @@
-package gg.vape.module.blatant.invwalk;
+package miuki.su.module.blatant.invwalk;
 
-import gg.vape.utils.render.RenderBatchShaderProgram;
+import miuki.su.utils.render.RenderBatchShaderProgram;
 
 public class InvWalkKeyLayout {
     public static RenderBatchShaderProgram blockEspShader;

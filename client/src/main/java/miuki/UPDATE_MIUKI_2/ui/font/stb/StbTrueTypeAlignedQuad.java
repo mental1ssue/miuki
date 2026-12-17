@@ -1,4 +1,4 @@
-package gg.vape.ui.font.stb;
+package miuki.su.ui.font.stb;
 
 public class StbTrueTypeAlignedQuad {
     public float K;

@@ -1,15 +1,15 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.EventKeyPress;
-import gg.vape.event.impl.EventMouseButton;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Macro;
-import gg.vape.module.macro.MacroAction;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.EventKeyPress;
+import miuki.su.event.impl.EventMouseButton;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Macro;
+import miuki.su.module.macro.MacroAction;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.List;
 
 public class MacroEventListener

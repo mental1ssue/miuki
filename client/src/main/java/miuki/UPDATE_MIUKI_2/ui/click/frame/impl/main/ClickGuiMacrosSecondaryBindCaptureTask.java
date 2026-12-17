@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.Vape;
-import gg.vape.input.BindCaptureTask;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
-import gg.vape.unmap.Bendable;
+import miuki.su.Vape;
+import miuki.su.input.BindCaptureTask;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
+import miuki.su.unmap.Bendable;
 
 class ClickGuiMacrosSecondaryBindCaptureTask
 extends BindCaptureTask {

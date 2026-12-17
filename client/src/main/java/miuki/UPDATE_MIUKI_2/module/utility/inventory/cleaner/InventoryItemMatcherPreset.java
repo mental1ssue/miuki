@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.AbstractInventoryFilterPreset;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherPresetBuilder;
+import miuki.su.module.utility.inventory.cleaner.AbstractInventoryFilterPreset;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherPresetBuilder;
 import java.util.List;
 import org.jetbrains.annotations.UnmodifiableView;
 

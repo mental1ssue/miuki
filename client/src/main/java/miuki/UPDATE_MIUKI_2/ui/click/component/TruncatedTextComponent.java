@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.text.SuffixTextTruncationIndexCache;
-import gg.vape.ui.click.text.TruncatedTextSpec;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.StringUtils;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.text.SuffixTextTruncationIndexCache;
+import miuki.su.ui.click.text.TruncatedTextSpec;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.StringUtils;
 import java.awt.Color;
 
 public class TruncatedTextComponent

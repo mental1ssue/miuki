@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.SleepUtil;
-import gg.vape.utils.render.RemoteImageTextureCache;
-import gg.vape.utils.render.RemoteImageTextureManager;
+import miuki.su.Vape;
+import miuki.su.utils.SleepUtil;
+import miuki.su.utils.render.RemoteImageTextureCache;
+import miuki.su.utils.render.RemoteImageTextureManager;
 
 class RemoteImageTextureCacheUpdateThread
 extends Thread {

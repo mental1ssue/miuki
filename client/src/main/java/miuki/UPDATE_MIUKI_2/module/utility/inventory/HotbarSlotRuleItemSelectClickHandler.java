@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRule;
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemListFrame;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.HotbarSlotRule;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemListFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.List;
 
 class HotbarSlotRuleItemSelectClickHandler

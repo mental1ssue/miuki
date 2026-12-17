@@ -1,8 +1,8 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.utils.Vec3d;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.utils.Vec3d;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class ProjectilePitchUtil {
     private static final double DEFAULT_PROJECTILE_SPEED = 1.5;

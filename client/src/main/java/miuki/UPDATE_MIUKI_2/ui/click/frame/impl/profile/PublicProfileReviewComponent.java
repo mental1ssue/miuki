@@ -1,32 +1,32 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.PublicProfile;
-import gg.vape.config.PublicProfileReview;
-import gg.vape.config.PublicProfileReviewDisplayType;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.ConfirmationDialogComponent;
-import gg.vape.ui.click.component.FilledSpacerComponent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.MirroredSpacerComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SkeletonPlaceholderComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.gui.WrappedTextComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileDateFormatUtil;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileReviewReplyComposerComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileReviewResponsePanel;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileUserAvatarComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.config.PublicProfile;
+import miuki.su.config.PublicProfileReview;
+import miuki.su.config.PublicProfileReviewDisplayType;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.ConfirmationDialogComponent;
+import miuki.su.ui.click.component.FilledSpacerComponent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.MirroredSpacerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SkeletonPlaceholderComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.gui.WrappedTextComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileDateFormatUtil;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileReviewReplyComposerComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileReviewResponsePanel;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileUserAvatarComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.util.Date;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.atomic.AtomicReference;
@@ -84,17 +84,17 @@ extends GuiComponent {
     }
 
     private void openResponsePanel() {
-        Vape.debugLog("parentFrame = " + this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa());
-        ClientSettings.getFrame(PublicProfilesFrame.class).y(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), new PublicProfileReviewResponsePanel(this.publicProfile, this.review));
+        Vape.debugLog("parentFrame = " + this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa());
+        ClientSettings.getFrame(PublicProfilesFrame.class).y(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), new PublicProfileReviewResponsePanel(this.publicProfile, this.review));
     }
 
     private void confirmDeleteReview(PublicProfileReview publicProfileReview) {
-        ConfirmationDialogComponent.showStandard(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to delete your review?", "Delete", "newtrash", () -> this.deleteReview(publicProfileReview));
+        ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to delete your review?", "Delete", "newtrash", () -> this.deleteReview(publicProfileReview));
     }
 
     private void createReplyComposer(Consumer consumer, AtomicReference atomicReference) {
         PanelComponent panelComponent = new PanelComponent(this.A(), 20.0);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.setShowDisabledOverlay(false);
         this.getClass();
         panelComponent.h(new SpacerComponent(5.0f * 2.0f, 0.0), new Object[0]);
@@ -127,7 +127,7 @@ extends GuiComponent {
         if (this.review == null) {
             this.contentPanel = new PanelComponent(d, this.C());
             this.contentPanel.setShowDisabledOverlay(false);
-            this.contentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+            this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
             this.contentPanel.h(new SkeletonPlaceholderComponent(d / 2.0, 10.0), new Object[0]);
             this.contentPanel.h(new SpacerComponent(0.0, 2.0), new Object[0]);
             this.contentPanel.h(new SkeletonPlaceholderComponent(d, 12.0), new Object[0]);
@@ -136,7 +136,7 @@ extends GuiComponent {
         }
         this.contentPanel = new PanelComponent(d, 10.0);
         this.contentPanel.setShowDisabledOverlay(false);
-        this.contentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.addChildren(this.contentPanel);
         PanelComponent panelComponent = new PanelComponent(this.contentPanel.A(), 10.0);
         panelComponent.setShowDisabledOverlay(false);
@@ -177,7 +177,7 @@ extends GuiComponent {
         panelComponent2.h(glyphIconComponent, new Object[0]);
         PanelComponent panelComponent3 = new PanelComponent(this.displayType == PublicProfileReviewDisplayType.SELF ? 20.0 : (this.displayType == PublicProfileReviewDisplayType.REPLY ? 20.0 : 5.0), panelComponent.L());
         panelComponent3.setShowDisabledOverlay(false);
-        panelComponent3.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent3.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.h(panelComponent3, "alignright");
         if (this.displayType == PublicProfileReviewDisplayType.SELF) {
             guiComponent = new TextLabel("delete", 0.75, false, 20.0, panelComponent3.L());
@@ -201,13 +201,13 @@ extends GuiComponent {
             this.addActivationListener(panelComponent3::setVisible);
         }
         guiComponent = new PanelComponent(this.contentPanel.A(), 20.0);
-        ((FrameComponent)guiComponent).l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        ((FrameComponent)guiComponent).l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         guiComponent.setShowDisabledOverlay(false);
         this.contentPanel.h(guiComponent, "wrap");
         double d4 = 15.0;
         ((FrameComponent)guiComponent).h(new SpacerComponent(15.0, 0.0), new Object[0]);
         PanelComponent panelComponent4 = new PanelComponent(this.contentPanel.A() - 15.0, 10.0);
-        panelComponent4.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent4.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent4.setShowDisabledOverlay(false);
         ((FrameComponent)guiComponent).h(panelComponent4, new Object[0]);
         WrappedTextComponent wrappedTextComponent = new WrappedTextComponent(this.review.getMessage(), 0.8, PublicProfileReviewComponent.J.h, true);
@@ -223,16 +223,16 @@ extends GuiComponent {
         panelComponent4.h(new SpacerComponent(5.0, 2.0), new Object[0]);
         if (this.review.getResponse() != null) {
             PanelComponent panelComponent5 = new PanelComponent(this.contentPanel.A() - 15.0, 15.0);
-            panelComponent5.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+            panelComponent5.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
             panelComponent5.setShowDisabledOverlay(false);
             panelComponent4.h(panelComponent5, "wrap");
             panelComponent5.h(new MirroredSpacerComponent(panelComponent5, 1.0, new FilledSpacerComponent(1.0, panelComponent5.L(), PublicProfileReviewComponent.J.h)), new Object[0]);
             PanelComponent panelComponent6 = new PanelComponent(panelComponent5.A() - 1.0, 50.0);
-            panelComponent6.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+            panelComponent6.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
             panelComponent6.setShowDisabledOverlay(false);
             panelComponent5.h(panelComponent6, new Object[0]);
             PanelComponent panelComponent7 = new PanelComponent(panelComponent6.A(), 6.0);
-            panelComponent7.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+            panelComponent7.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
             panelComponent7.setShowDisabledOverlay(false);
             panelComponent6.h(panelComponent7, new Object[0]);
             SimpleTextLabelComponent simpleTextLabelComponent3 = new SimpleTextLabelComponent("Response from owner", 0.8, PublicProfileReviewComponent.J.A, true);
@@ -248,7 +248,7 @@ extends GuiComponent {
             panelComponent7.h(simpleTextLabelComponent4, new Object[0]);
             panelComponent6.h(new SpacerComponent(0.0, 2.0), new Object[0]);
             PanelComponent panelComponent8 = new PanelComponent(panelComponent6.A(), 8.0);
-            panelComponent8.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+            panelComponent8.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
             panelComponent8.setShowDisabledOverlay(false);
             panelComponent6.h(panelComponent8, new Object[0]);
             panelComponent8.h(new SpacerComponent(5.0, 0.0), new Object[0]);

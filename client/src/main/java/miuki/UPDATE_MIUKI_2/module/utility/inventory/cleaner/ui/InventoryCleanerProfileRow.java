@@ -1,16 +1,16 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
-import gg.vape.module.utility.inventory.cleaner.SlotInventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerProfileRowClickHandler;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerSlotRulePreview;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
+import miuki.su.module.utility.inventory.cleaner.SlotInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerProfileRowClickHandler;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerSlotRulePreview;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 public class InventoryCleanerProfileRow
 extends GuiComponent {
@@ -50,7 +50,7 @@ extends GuiComponent {
 
     private void populateSlotPreviews() {
         this.slotPreviews.removeMarkedChildren();
-        this.slotPreviews.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(WIDTH_WRAP);
+        this.slotPreviews.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(WIDTH_WRAP);
         double spacing = 2.75;
         this.slotPreviews.h(new SpacerComponent(spacing, 0.0), new Object[0]);
         for (int i = 0; i < 9; ++i) {

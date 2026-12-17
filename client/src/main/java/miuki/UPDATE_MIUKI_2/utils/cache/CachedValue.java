@@ -1,4 +1,4 @@
-package gg.vape.utils.cache;
+package miuki.su.utils.cache;
 
 public class CachedValue<T> {
     private boolean cached = false;

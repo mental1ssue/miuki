@@ -1,7 +1,7 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.TextureAtlas;
+import miuki.su.Vape;
+import miuki.su.utils.render.TextureAtlas;
 import java.util.HashMap;
 import java.util.Map;
 

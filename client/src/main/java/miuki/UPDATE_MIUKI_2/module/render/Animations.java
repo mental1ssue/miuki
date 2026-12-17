@@ -1,20 +1,20 @@
-package gg.vape.module.render;
+package miuki.su.module.render;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.render.animations.AnimationsBlockingState;
-import gg.vape.module.render.animations.AnimationsMode;
-import gg.vape.module.render.animations.DamageResponsiveAnimationsMode;
-import gg.vape.module.render.animations.LegacyBlockingPacketBufferedAnimationsMode;
-import gg.vape.module.render.animations.SwordUseMouseGuardAnimationsMode;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.RotationUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.SubModuleValue;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.render.animations.AnimationsBlockingState;
+import miuki.su.module.render.animations.AnimationsMode;
+import miuki.su.module.render.animations.DamageResponsiveAnimationsMode;
+import miuki.su.module.render.animations.LegacyBlockingPacketBufferedAnimationsMode;
+import miuki.su.module.render.animations.SwordUseMouseGuardAnimationsMode;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.RotationUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.SubModuleValue;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class Animations
 extends Mod {

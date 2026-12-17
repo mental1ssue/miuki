@@ -1,7 +1,7 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.TimerUtil;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.TimerUtil;
 import java.util.Random;
 
 public class SilentAuraAimJitter {

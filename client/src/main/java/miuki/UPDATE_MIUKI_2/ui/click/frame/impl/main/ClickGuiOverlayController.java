@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayBackdropComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayLayer;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayPointPredicate;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSectionSwitchMap;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayBackdropComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayLayer;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayPointPredicate;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSectionSwitchMap;
 import java.util.Objects;
 import org.jetbrains.annotations.Nullable;
 

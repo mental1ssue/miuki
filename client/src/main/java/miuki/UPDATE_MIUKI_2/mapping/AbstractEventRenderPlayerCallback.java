@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.InsertedCallbackMarker;
-import gg.vape.mapping.MappedClasses;
+import miuki.su.mapping.InsertedCallbackMarker;
+import miuki.su.mapping.MappedClasses;
 
 public class AbstractEventRenderPlayerCallback
 extends InsertedCallbackMarker {

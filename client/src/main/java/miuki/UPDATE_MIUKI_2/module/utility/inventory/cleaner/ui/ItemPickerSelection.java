@@ -1,4 +1,4 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
 import org.jetbrains.annotations.Nullable;
 

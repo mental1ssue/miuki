@@ -1,8 +1,8 @@
-package gg.vape.module.control;
+package miuki.su.module.control;
 
-import gg.vape.input.MouseButtonInputLock;
-import gg.vape.input.MovementInputLock;
-import gg.vape.rotation.RotationControlClaim;
+import miuki.su.input.MouseButtonInputLock;
+import miuki.su.input.MovementInputLock;
+import miuki.su.rotation.RotationControlClaim;
 
 public class SharedModuleControlClaims {
     public static final PrimaryActionControlClaim primaryAction = new PrimaryActionControlClaim();

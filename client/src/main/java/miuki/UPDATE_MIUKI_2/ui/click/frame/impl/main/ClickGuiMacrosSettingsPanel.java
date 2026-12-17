@@ -1,23 +1,23 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.input.BindCaptureTask;
-import gg.vape.module.Macro;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.input.SmallTextInputComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.RandomRangeSliderComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosNameInput;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosPreviewComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosPrimaryBindCaptureTask;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSecondaryBindCaptureTask;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsControlPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsViewMode;
-import gg.vape.ui.theme.ThemeColors;
+import miuki.su.Vape;
+import miuki.su.input.BindCaptureTask;
+import miuki.su.module.Macro;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.input.SmallTextInputComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.RandomRangeSliderComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosNameInput;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosPreviewComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosPrimaryBindCaptureTask;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSecondaryBindCaptureTask;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsControlPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsViewMode;
+import miuki.su.ui.theme.ThemeColors;
 import java.awt.Color;
 
 public class ClickGuiMacrosSettingsPanel
@@ -201,7 +201,7 @@ extends PanelComponent {
         }
         this.actionButtonsSpacer.Y(0.0);
         this.H(true);
-        double d = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        double d = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         double d2 = this.L();
         double d3 = d2 - d;
         if (d3 < 0.0) {
@@ -258,7 +258,7 @@ extends PanelComponent {
         this.saveAction = runnable2;
         this.viewMode = bl ? ClickGuiMacrosSettingsViewMode.NAME_INPUT : ClickGuiMacrosSettingsViewMode.FULL_SETTINGS;
         this.setShowDisabledOverlay(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.buildContent();
         this.updateViewVisibility();
     }
@@ -308,7 +308,7 @@ extends PanelComponent {
     private void buildActionButtons() {
         double d = this.A() - 12.0;
         this.actionButtonsPanel = new PanelComponent(d, 14.0);
-        this.actionButtonsPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.actionButtonsPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.actionButtonsPanel.setShowDisabledOverlay(false);
         TextButton textButton = new TextButton("CANCEL", 0.625, this.theme.i, this.theme.i.brighter(), null, 2.0f, 1.0f, 35.5, 14.0);
         textButton.setUppercase(true);
@@ -356,7 +356,7 @@ extends PanelComponent {
         }
         this.settingsControlPanel = new ClickGuiMacrosSettingsControlPanel(this, d, 43.5);
         this.settingsControlPanel.setShowDisabledOverlay(false);
-        this.settingsControlPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.settingsControlPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.settingsControlPanel.h(new SpacerComponent(d, 12.0), new Object[0]);
         this.settingsControlPanel.h(this.nameInput, new Object[0]);
         this.controlPanelWrapper = new PaddedComponent(6.0, 0.0, 6.0, 0.0, this.settingsControlPanel);

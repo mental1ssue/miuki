@@ -1,4 +1,4 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
 public enum VertexAttributeType {
     Float(1, false, 5126),

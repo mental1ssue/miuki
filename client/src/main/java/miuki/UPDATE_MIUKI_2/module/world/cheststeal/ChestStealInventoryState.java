@@ -1,10 +1,10 @@
-package gg.vape.module.world.cheststeal;
+package miuki.su.module.world.cheststeal;
 
-import gg.vape.Vape;
-import gg.vape.mapping.mappings.MTextComponentTranslation;
-import gg.vape.unmap.TextComponentBase;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.TextComponent;
+import miuki.su.Vape;
+import miuki.su.mapping.mappings.MTextComponentTranslation;
+import miuki.su.unmap.TextComponentBase;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.TextComponent;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;
 

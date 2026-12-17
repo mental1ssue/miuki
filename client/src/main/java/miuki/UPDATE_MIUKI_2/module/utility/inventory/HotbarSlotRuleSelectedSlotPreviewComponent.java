@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ItemIconRenderer;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ItemIconRenderer;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class HotbarSlotRuleSelectedSlotPreviewComponent
 extends GuiComponent {

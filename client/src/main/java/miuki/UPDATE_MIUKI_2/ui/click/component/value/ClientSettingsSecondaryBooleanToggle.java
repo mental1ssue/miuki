@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.config.PublicProfileSettings;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.value.BooleanValue;
+import miuki.su.config.PublicProfileSettings;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.value.BooleanValue;
 import java.awt.Color;
 
 public final class ClientSettingsSecondaryBooleanToggle

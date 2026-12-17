@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.AutoHotbar;
-import gg.vape.wrapper.impl.ItemFood;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Slot;
+import miuki.su.module.utility.AutoHotbar;
+import miuki.su.wrapper.impl.ItemFood;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Slot;
 import java.util.Comparator;
 
 public class FoodSlotComparator

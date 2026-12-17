@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.frame.CloseableFrameHeaderComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.ToggleableFrameHeaderToggleClickHandler;
-import gg.vape.value.Value;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.frame.CloseableFrameHeaderComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.ToggleableFrameHeaderToggleClickHandler;
+import miuki.su.value.Value;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -37,7 +37,7 @@ extends CloseableFrameHeaderComponent {
         return this.o;
     }
 
-    public IconButtonComponent L$src$Lgg_vape_ui_click_component_IconButtonComponent_$1i7gwfq() {
+    public IconButtonComponent l$src$Lmiuki_su_ui_click_component_IconButtonComponent_$1i7gwfq() {
         return this.i;
     }
 

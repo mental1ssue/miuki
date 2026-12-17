@@ -1,7 +1,7 @@
-package gg.vape.module.utility.autopearl;
+package miuki.su.module.utility.autopearl;
 
-import gg.vape.module.utility.AutoPearl;
-import gg.vape.rotation.AdaptiveRotationController;
+import miuki.su.module.utility.AutoPearl;
+import miuki.su.rotation.AdaptiveRotationController;
 
 public class AutoPearlRotationController
 extends AdaptiveRotationController {

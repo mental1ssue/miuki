@@ -1,19 +1,19 @@
-package gg.vape.module.utility;
+package miuki.su.module.utility;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.render.Freecam;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.MovementInput;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.render.Freecam;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.MovementInput;
 import java.util.List;
 
 public class Parkour

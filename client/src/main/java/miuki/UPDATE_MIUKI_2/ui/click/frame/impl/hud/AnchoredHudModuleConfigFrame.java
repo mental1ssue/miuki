@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.impl.hud.AnchoredHudModuleConfigCloseHeaderButton;
-import gg.vape.ui.click.frame.impl.hud.HudModuleFrameOpenConfigClickHandler;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.impl.hud.AnchoredHudModuleConfigCloseHeaderButton;
+import miuki.su.ui.click.frame.impl.hud.HudModuleFrameOpenConfigClickHandler;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class AnchoredHudModuleConfigFrame<T extends InteractiveComponent>
 extends Frame {
@@ -74,8 +74,8 @@ extends Frame {
 
     public AnchoredHudModuleConfigFrame(T t) {
         this.setDisabledOverlayColor(AnchoredHudModuleConfigFrame.J.i);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.anchorComponent = t;
         this.Y(false);
         this.N(true);

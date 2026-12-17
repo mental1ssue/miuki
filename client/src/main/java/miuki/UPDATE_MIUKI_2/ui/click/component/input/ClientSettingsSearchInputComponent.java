@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.ui.click.component.input.ModuleSearchInputComponent;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
+import miuki.su.ui.click.component.input.ModuleSearchInputComponent;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
 
 public class ClientSettingsSearchInputComponent
 extends ModuleSearchInputComponent {

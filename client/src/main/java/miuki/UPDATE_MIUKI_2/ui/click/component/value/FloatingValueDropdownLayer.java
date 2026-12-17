@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.value.AbstractListValueComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.value.AbstractListValueComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.wrapper.impl.Minecraft;
 
 public abstract class FloatingValueDropdownLayer<T extends AbstractListValueComponent>
 extends Frame {
@@ -37,7 +37,7 @@ extends Frame {
         if (this.sourceComponent == null || ((GuiComponent)this.sourceComponent).getParentFrameComponent() == null) {
             return;
         }
-        double preferredX = ((GuiComponent)this.sourceComponent).L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa().G$src$D$1b2f02a() + ((GuiComponent)this.sourceComponent).L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa().A() + 1.0;
+        double preferredX = ((GuiComponent)this.sourceComponent).l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa().G$src$D$1b2f02a() + ((GuiComponent)this.sourceComponent).l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa().A() + 1.0;
         if (preferredX != this.lastSourceX || ((GuiComponent)this.sourceComponent).n() != this.lastSourceY) {
             double targetY = ((GuiComponent)this.sourceComponent).n();
             FrameComponent frameComponent = ((GuiComponent)this.sourceComponent).getParentFrameComponent();
@@ -47,7 +47,7 @@ extends Frame {
             }
             double screenCenterX = Minecraft.J() / 2;
             if (preferredX + this.A() / 2.0 > screenCenterX) {
-                this.M(preferredX - ((GuiComponent)this.sourceComponent).L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa().A() - this.A() - 2.0, targetY);
+                this.M(preferredX - ((GuiComponent)this.sourceComponent).l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa().A() - this.A() - 2.0, targetY);
             } else {
                 this.M(preferredX, targetY);
             }
@@ -61,7 +61,7 @@ extends Frame {
         if (this.sourceComponent == null || ((GuiComponent)this.sourceComponent).getParentFrameComponent() == null) {
             return;
         }
-        ClientSettings.INSTANCE.replaceFrame(((GuiComponent)this.sourceComponent).getParentFrameComponent().L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), this);
+        ClientSettings.INSTANCE.replaceFrame(((GuiComponent)this.sourceComponent).getParentFrameComponent().l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), this);
     }
 
 
@@ -81,8 +81,8 @@ extends Frame {
 
     public FloatingValueDropdownLayer(T sourceComponent) {
         this.setDisabledOverlayColor(FloatingValueDropdownLayer.J.i);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.K(300.0);
         this.S(100.0);
         this.sourceComponent = sourceComponent;

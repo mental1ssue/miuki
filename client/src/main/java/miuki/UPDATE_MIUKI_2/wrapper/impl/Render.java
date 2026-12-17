@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MRender;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MRender;
+import miuki.su.wrapper.Wrapper;
 
 public class Render<T extends Entity>
 extends Wrapper {

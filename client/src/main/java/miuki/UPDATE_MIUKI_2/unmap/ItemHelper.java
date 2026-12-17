@@ -1,14 +1,14 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.unmap.ItemMatchRule;
-import gg.vape.utils.BlockUtil;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.DataComponentMap;
-import gg.vape.wrapper.impl.DataComponents;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.unmap.ItemMatchRule;
+import miuki.su.utils.BlockUtil;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.DataComponentMap;
+import miuki.su.wrapper.impl.DataComponents;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.HashSet;
 import java.util.function.Predicate;
 

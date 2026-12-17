@@ -1,4 +1,4 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
 public enum ColorChannelType {
     BLOCK_CHILD("Custom color"),

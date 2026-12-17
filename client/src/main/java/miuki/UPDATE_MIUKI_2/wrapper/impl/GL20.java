@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MGL20;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MGL20;
+import miuki.su.wrapper.Wrapper;
 import java.nio.FloatBuffer;
 import java.nio.IntBuffer;
 

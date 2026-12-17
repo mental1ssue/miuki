@@ -1,4 +1,4 @@
-package gg.vape.module.blatant.autoanchor;
+package miuki.su.module.blatant.autoanchor;
 
 public enum AnchorMacroState {
     IDLE,

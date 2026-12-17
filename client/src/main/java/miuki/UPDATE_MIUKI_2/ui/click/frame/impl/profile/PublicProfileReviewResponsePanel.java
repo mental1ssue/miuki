@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.config.PublicProfile;
-import gg.vape.config.PublicProfileReview;
-import gg.vape.config.PublicProfileReviewResponse;
-import gg.vape.manager.client.PublicProfileManager;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.InsetFilledSpacerComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.input.SmallTextInputComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.PopupFrame;
+import miuki.su.Vape;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.config.PublicProfile;
+import miuki.su.config.PublicProfileReview;
+import miuki.su.config.PublicProfileReviewResponse;
+import miuki.su.manager.client.PublicProfileManager;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.InsetFilledSpacerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.input.SmallTextInputComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.PopupFrame;
 import java.awt.Color;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executor;
@@ -42,7 +42,7 @@ extends PanelComponent {
     }
 
     private void closePopup() {
-        Frame frame = this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa();
+        Frame frame = this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa();
         if (!(frame instanceof PopupFrame)) {
             return;
         }
@@ -86,7 +86,7 @@ extends PanelComponent {
             return;
         }
         this.setShowDisabledOverlay(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         String userName = publicProfileReview != null ? publicProfileReview.getCommenter().getUsername() : this.publicProfile.getOwner() != null ? this.publicProfile.getOwner().getUsername() : "Anonymous";
         String reportType = publicProfileReview != null ? "review" : "response";
         WrappingTextLabelComponent wrappingTextLabelComponent10 = new WrappingTextLabelComponent("Report " + userName + "'s " + reportType, 1.0);
@@ -106,7 +106,7 @@ extends PanelComponent {
         this.h(new InsetFilledSpacerComponent(smallTextInputComponent.A(), 0.0, 0.5, 0.0, PublicProfileReviewResponsePanel.J.y), "widthwrap");
         PanelComponent panelComponent = new PanelComponent(this.A(), 12.0);
         panelComponent.setShowDisabledOverlay(false);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.h(new SpacerComponent(0.0, 6.0), new Object[0]);
         this.h(panelComponent, new Object[0]);
         panelComponent.h(new SpacerComponent(100.0, 12.0), new Object[0]);

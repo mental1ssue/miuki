@@ -1,4 +1,4 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
 import java.nio.IntBuffer;
 import org.lwjgl.opengl.GL15;

@@ -1,9 +1,9 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.EventPostTickCallback;
-import gg.vape.mapping.EventPreTickCallback;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.MinecraftTickEventMappingTask;
+import miuki.su.mapping.EventPostTickCallback;
+import miuki.su.mapping.EventPreTickCallback;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.MinecraftTickEventMappingTask;
 import javassist.CannotCompileException;
 import javassist.expr.ExprEditor;
 import javassist.expr.MethodCall;

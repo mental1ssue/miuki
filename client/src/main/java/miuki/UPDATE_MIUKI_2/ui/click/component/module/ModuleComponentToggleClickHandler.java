@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.module;
+package miuki.su.ui.click.component.module;
 
 import func.skidline.RectData;
-import gg.vape.module.Mod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.module.Mod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.utils.render.RenderUtils;
 
 class ModuleComponentToggleClickHandler
 implements GuiClickListener {

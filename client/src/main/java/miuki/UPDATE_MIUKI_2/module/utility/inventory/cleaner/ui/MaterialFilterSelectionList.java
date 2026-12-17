@@ -1,21 +1,21 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.module.utility.inventory.cleaner.MaterialFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryItemPickerPanel;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemPickerSelection;
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionListClosePopupMouseListener;
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRemoveClickHandler;
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRow;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.AnchoredPopupFrame;
-import gg.vape.ui.click.frame.ScrollableFrameComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.module.utility.inventory.cleaner.MaterialFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryItemPickerPanel;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemPickerSelection;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionListClosePopupMouseListener;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRemoveClickHandler;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRow;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.AnchoredPopupFrame;
+import miuki.su.ui.click.frame.ScrollableFrameComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.util.ArrayList;
 import org.jetbrains.annotations.Nullable;
 
@@ -62,7 +62,7 @@ extends ScrollableFrameComponent {
         AnchoredPopupFrame popup = ClientSettings.createPopup(addButton, pickerPanel, AnchoredPopupFrame.class);
         popup.O(false);
         popup.C$src$V$nadrmg();
-        popup.q(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), popup);
+        popup.q(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), popup);
         popup.addGlobalMouseListener(new MaterialFilterSelectionListClosePopupMouseListener(this, popup));
     }
 

@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MBlockBed;
+import miuki.su.mapping.mappings.MBlockBed;
 
 public class BlockBed
 extends Block {

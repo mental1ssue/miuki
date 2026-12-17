@@ -1,7 +1,7 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.config.ProfileModuleSnapshot;
-import gg.vape.config.ProfileSnapshot;
+import miuki.su.config.ProfileModuleSnapshot;
+import miuki.su.config.ProfileSnapshot;
 import java.util.Comparator;
 
 public class ProfileModuleSnapshotOrderComparator

@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventAttackBase;
+import miuki.su.event.impl.EventAttackBase;
 
 public class EventPostAttack
 extends EventAttackBase {

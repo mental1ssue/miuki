@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventPostTick;
-import gg.vape.mapping.InsertedTickCallbackBase;
+import miuki.su.event.impl.EventPostTick;
+import miuki.su.mapping.InsertedTickCallbackBase;
 
 public class EventPostTickCallback
 extends InsertedTickCallbackBase {

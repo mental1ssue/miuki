@@ -1,10 +1,10 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventHandlerInvoker;
-import gg.vape.event.EventListener;
-import gg.vape.event.GeneratedEventHandlerInvokerMarker;
-import gg.vape.event.IEvent;
-import gg.vape.mapping.access.GeneratedAccessorFactory;
+import miuki.su.event.EventHandlerInvoker;
+import miuki.su.event.EventListener;
+import miuki.su.event.GeneratedEventHandlerInvokerMarker;
+import miuki.su.event.IEvent;
+import miuki.su.mapping.access.GeneratedAccessorFactory;
 import java.lang.reflect.Method;
 
 public class GeneratedEventHandlerInvoker

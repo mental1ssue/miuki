@@ -1,20 +1,20 @@
-package gg.vape.module.combat;
+package miuki.su.module.combat;
 
-import gg.vape.click.ClickButton;
-import gg.vape.click.ClickEngine;
-import gg.vape.module.combat.ClickerMod;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.unmap.ItemLimitData;
-import gg.vape.unmap.ModeOption;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.LimitValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.EnumHand;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.click.ClickButton;
+import miuki.su.click.ClickEngine;
+import miuki.su.module.combat.ClickerMod;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.unmap.ItemLimitData;
+import miuki.su.unmap.ModeOption;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.LimitValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.EnumHand;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class RightClicker
 extends ClickerMod {

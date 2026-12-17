@@ -1,23 +1,23 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.event.impl.EventPreEntityRendererMouseUpdate;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.hud.FreeLookHudModule;
-import gg.vape.rotation.FixedRotationController;
-import gg.vape.rotation.RotationAngles;
-import gg.vape.rotation.RotationManager;
-import gg.vape.rotation.WorldPointRotationTarget;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.RotationVectorMath;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GuiScreen;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.event.impl.EventPreEntityRendererMouseUpdate;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.hud.FreeLookHudModule;
+import miuki.su.rotation.FixedRotationController;
+import miuki.su.rotation.RotationAngles;
+import miuki.su.rotation.RotationManager;
+import miuki.su.rotation.WorldPointRotationTarget;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.RotationVectorMath;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GuiScreen;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Vec3;
 import java.util.Random;
 
 public class AdaptiveRotationController

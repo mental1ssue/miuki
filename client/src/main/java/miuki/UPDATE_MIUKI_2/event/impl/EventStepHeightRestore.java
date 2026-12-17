@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.event.impl.EventStep;
-import gg.vape.wrapper.impl.Entity;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.event.impl.EventStep;
+import miuki.su.wrapper.impl.Entity;
 
 public class EventStepHeightRestore
 extends Event {

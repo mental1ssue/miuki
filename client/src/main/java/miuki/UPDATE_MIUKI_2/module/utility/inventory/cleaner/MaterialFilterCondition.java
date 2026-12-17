@@ -1,16 +1,16 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.module.utility.inventory.cleaner.MembershipMode;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemPickerSelection;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.module.utility.inventory.cleaner.MembershipMode;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemPickerSelection;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

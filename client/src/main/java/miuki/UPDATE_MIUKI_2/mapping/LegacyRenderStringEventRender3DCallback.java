@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.EventRender3DCallback;
-import gg.vape.mapping.InsertedCallbackMarker;
-import gg.vape.render.OffscreenRenderContext;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.mapping.EventRender3DCallback;
+import miuki.su.mapping.InsertedCallbackMarker;
+import miuki.su.render.OffscreenRenderContext;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class LegacyRenderStringEventRender3DCallback
 extends InsertedCallbackMarker {

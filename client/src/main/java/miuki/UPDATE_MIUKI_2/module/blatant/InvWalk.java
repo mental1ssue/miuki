@@ -1,19 +1,19 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreEntityUpdate;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.input.KeyboardInput;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.blatant.invwalk.InvWalkSettingsState;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.utils.MathUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreEntityUpdate;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.input.KeyboardInput;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.blatant.invwalk.InvWalkSettingsState;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.utils.MathUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class InvWalk

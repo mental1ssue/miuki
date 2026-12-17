@@ -1,17 +1,17 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.ui.font.SmoothFontGlyph;
-import gg.vape.utils.datas.FloatPair;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GlCapabilityState;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.GlScissorRect;
-import gg.vape.utils.render.PrimitiveTopology;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.utils.render.RenderVector3f;
-import gg.vape.utils.render.RenderVector4f;
-import gg.vape.utils.render.VertexCoordinateMode;
+import miuki.su.ui.font.SmoothFontGlyph;
+import miuki.su.utils.datas.FloatPair;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GlCapabilityState;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.GlScissorRect;
+import miuki.su.utils.render.PrimitiveTopology;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.utils.render.RenderVector3f;
+import miuki.su.utils.render.RenderVector4f;
+import miuki.su.utils.render.VertexCoordinateMode;
 import java.awt.Color;
 import java.util.function.Supplier;
 

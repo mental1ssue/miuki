@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.Entity;
 
 public class EntityThrowable
 extends Entity {

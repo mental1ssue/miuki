@@ -1,29 +1,29 @@
-package gg.vape.module.combat;
+package miuki.su.module.combat;
 
-import gg.vape.Vape;
-import gg.vape.click.ClickButton;
-import gg.vape.click.ClickEngine;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.input.InputEventDispatcher;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.Animations;
-import gg.vape.rotation.RotationManager;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.unmap.ItemLimitData;
-import gg.vape.unmap.ModeOption;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.LimitValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.RayTraceResult_type;
+import miuki.su.Vape;
+import miuki.su.click.ClickButton;
+import miuki.su.click.ClickEngine;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.input.InputEventDispatcher;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.Animations;
+import miuki.su.rotation.RotationManager;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.unmap.ItemLimitData;
+import miuki.su.unmap.ModeOption;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.LimitValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.RayTraceResult_type;
 import java.util.Arrays;
 
 public class LeftClicker
@@ -77,7 +77,7 @@ extends ClickerMod {
             return true;
         }
         if (!this.shouldAllowClick(player)) {
-            if (gg.vape.config.ClientSettings.isAttackButtonDown()) {
+            if (miuki.su.config.ClientSettings.isAttackButtonDown()) {
                 if (!Minecraft.gameSettings().F().isKeyDown()) {
                     // empty if block
                 }
@@ -98,7 +98,7 @@ extends ClickerMod {
     }
 
     public boolean shouldAllowClick(EntityPlayerSP player) {
-        if (!gg.vape.config.ClientSettings.isAttackButtonDown()) {
+        if (!miuki.su.config.ClientSettings.isAttackButtonDown()) {
             this.breakBlockTimer.reset();
         }
         if (this.breakBlocks.getEffectiveValue().booleanValue() && this.breakBlockTimer.hasTimeElapsed((long)this.breakBlocksDelay.getRandomValue())) {

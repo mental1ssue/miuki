@@ -1,24 +1,24 @@
-package gg.vape.module.combat;
+package miuki.su.module.combat;
 
-import gg.vape.click.ClickButton;
-import gg.vape.click.ClickEngine;
-import gg.vape.click.ClickerWorker;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.input.InputEventDispatcher;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.rotation.RotationManager;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.SleepUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GuiScreen;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.RayTraceResult_type;
+import miuki.su.click.ClickButton;
+import miuki.su.click.ClickEngine;
+import miuki.su.click.ClickerWorker;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.input.InputEventDispatcher;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.rotation.RotationManager;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.SleepUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GuiScreen;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.RayTraceResult_type;
 import java.util.Random;
 
 public class ClickerMod

@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;
 

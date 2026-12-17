@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.value.RangeEndpoint;
+import miuki.su.ui.click.component.value.RangeEndpoint;
 
 class RangeEndpointSwitchMap {
     static final int[] ENDPOINT_CASES = new int[RangeEndpoint.values().length];

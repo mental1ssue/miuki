@@ -1,22 +1,22 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.blatant.blockin.AbstractBlockInMovementController;
-import gg.vape.module.blatant.blockin.BlockPlacementGraph;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.PlayerSimulationUtil;
-import gg.vape.wrapper.impl.AttributeInstance;
-import gg.vape.wrapper.impl.AttributeModifier;
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.EnchantmentHelper;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.EntitySelectors;
-import gg.vape.wrapper.impl.MonsterAttributesBridge;
-import gg.vape.wrapper.impl.MoverType;
-import gg.vape.wrapper.impl.PotionRegistry;
-import gg.vape.wrapper.impl.World;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.blatant.blockin.AbstractBlockInMovementController;
+import miuki.su.module.blatant.blockin.BlockPlacementGraph;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.PlayerSimulationUtil;
+import miuki.su.wrapper.impl.AttributeInstance;
+import miuki.su.wrapper.impl.AttributeModifier;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.EnchantmentHelper;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.EntitySelectors;
+import miuki.su.wrapper.impl.MonsterAttributesBridge;
+import miuki.su.wrapper.impl.MoverType;
+import miuki.su.wrapper.impl.PotionRegistry;
+import miuki.su.wrapper.impl.World;
 import java.util.List;
 
 public class BlockInLegacyMovementController1122

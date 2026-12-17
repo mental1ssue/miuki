@@ -1,16 +1,16 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.utils.render.RenderVector4f;
-import gg.vape.utils.render.VertexCoordinateMode;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.utils.render.RenderVector4f;
+import miuki.su.utils.render.VertexCoordinateMode;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.util.function.Supplier;
 
 public class GuiInventory

@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerClickableRowComponentBase;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerClickableRowComponentBase;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
 
 public class InventoryItemMatcherRowComponent
 extends InventoryCleanerClickableRowComponentBase {

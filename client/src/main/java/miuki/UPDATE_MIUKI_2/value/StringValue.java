@@ -1,6 +1,6 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.Value;
+import miuki.su.value.Value;
 
 public class StringValue
 extends Value<String, StringValue> {

@@ -1,25 +1,25 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.animation.ThemeColorAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.value.BooleanStateAdapter;
-import gg.vape.ui.click.component.value.BooleanToggleComponentClickMouseListener;
-import gg.vape.ui.click.component.value.CompactListValueComponent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ConditionalValue;
-import gg.vape.value.ListValue;
-import gg.vape.value.Value;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.animation.ThemeColorAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.value.BooleanStateAdapter;
+import miuki.su.ui.click.component.value.BooleanToggleComponentClickMouseListener;
+import miuki.su.ui.click.component.value.CompactListValueComponent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ConditionalValue;
+import miuki.su.value.ListValue;
+import miuki.su.value.Value;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
@@ -74,7 +74,7 @@ implements BooleanStateAdapter<BooleanToggleComponent> {
     }
 
     private boolean hasSingleListChildInMainGui() {
-        if (!(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa() instanceof ClickGuiMainFrame) || this.booleanValue == null) {
+        if (!(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa() instanceof ClickGuiMainFrame) || this.booleanValue == null) {
             return false;
         }
         List<Value> childValues = this.booleanValue.getDependentValues();

@@ -1,4 +1,4 @@
-package gg.vape.utils.render.glu;
+package miuki.su.utils.render.glu;
 
 import org.lwjgl.opengl.GL11;
 

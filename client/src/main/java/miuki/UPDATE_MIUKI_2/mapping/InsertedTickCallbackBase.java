@@ -1,6 +1,6 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.InsertedCallbackMarker;
+import miuki.su.mapping.InsertedCallbackMarker;
 
 public class InsertedTickCallbackBase
 extends InsertedCallbackMarker {

@@ -1,15 +1,15 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventClickMouse;
-import gg.vape.event.impl.EventMouseOverUpdate;
-import gg.vape.event.impl.EventPostTick;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.MinecraftTickCallbackExprEditor;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventClickMouse;
+import miuki.su.event.impl.EventMouseOverUpdate;
+import miuki.su.event.impl.EventPostTick;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.MinecraftTickCallbackExprEditor;
+import miuki.su.wrapper.impl.ForgeVersion;
 import javassist.CtBehavior;
 import javassist.expr.MethodCall;
 

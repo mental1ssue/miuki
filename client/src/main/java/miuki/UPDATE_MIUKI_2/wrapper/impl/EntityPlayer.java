@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.mappings.MEntityPlayer;
-import gg.vape.module.render.freecam.FreecamPlayerBridge;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.mappings.MEntityPlayer;
+import miuki.su.module.render.freecam.FreecamPlayerBridge;
 
 public class EntityPlayer
 extends EntityLivingBase {

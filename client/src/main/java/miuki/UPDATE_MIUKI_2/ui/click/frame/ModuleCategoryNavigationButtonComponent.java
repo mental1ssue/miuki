@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.frame.FrameNavigationButtonComponent;
+import miuki.su.ui.click.frame.FrameNavigationButtonComponent;
 
 public class ModuleCategoryNavigationButtonComponent
 extends FrameNavigationButtonComponent {

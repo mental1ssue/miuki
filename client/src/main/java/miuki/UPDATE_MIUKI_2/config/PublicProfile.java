@@ -1,14 +1,14 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.api.ApiHttpClient;
-import gg.vape.api.PagedResult;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.config.PublicProfileReview;
-import gg.vape.config.PublicProfileShareInfo;
-import gg.vape.config.PublicProfileUser;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.api.ApiHttpClient;
+import miuki.su.api.PagedResult;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.config.PublicProfileReview;
+import miuki.su.config.PublicProfileShareInfo;
+import miuki.su.config.PublicProfileUser;
+import miuki.su.ui.click.component.GuiComponent;
 import java.text.ParseException;
 import java.util.ArrayList;
 import java.util.Date;

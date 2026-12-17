@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.EntityTargetFilterComponent;
-import gg.vape.ui.click.component.value.EntityTargetFilterDropdownCloseHandler;
-import gg.vape.ui.click.component.value.EntityTargetFilterQuickToggleComponent;
-import gg.vape.ui.click.component.value.FloatingValueDropdownLayer;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.EntityTargetFilterComponent;
+import miuki.su.ui.click.component.value.EntityTargetFilterDropdownCloseHandler;
+import miuki.su.ui.click.component.value.EntityTargetFilterQuickToggleComponent;
+import miuki.su.ui.click.component.value.FloatingValueDropdownLayer;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
 
 public class FrameValueDropdownLayer
 extends FloatingValueDropdownLayer<EntityTargetFilterComponent> {

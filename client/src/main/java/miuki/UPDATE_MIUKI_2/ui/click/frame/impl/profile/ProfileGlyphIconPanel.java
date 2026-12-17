@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.config.Profile;
-import gg.vape.config.PublicProfile;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.Vape;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.config.Profile;
+import miuki.su.config.PublicProfile;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
 import java.awt.Color;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executor;

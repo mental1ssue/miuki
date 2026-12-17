@@ -1,8 +1,8 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.InsertedCallbackMarker;
-import gg.vape.mapping.MappingMethod;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.InsertedCallbackMarker;
+import miuki.su.mapping.MappingMethod;
 
 public class InsertedCallbackEventInjectionSpec
 extends EventInjectionSpec {

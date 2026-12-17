@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.GuiComponentContract;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.frame.CenteredPopupFrame;
-import gg.vape.ui.click.frame.SettingsSectionComponent;
-import gg.vape.ui.click.frame.SettingsSubpageFrame;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.GuiComponentContract;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.frame.CenteredPopupFrame;
+import miuki.su.ui.click.frame.SettingsSectionComponent;
+import miuki.su.ui.click.frame.SettingsSubpageFrame;
 
 public class SettingsSectionPopupOpenClickHandler
 implements GuiClickListener {
@@ -27,7 +27,7 @@ implements GuiClickListener {
         SettingsSubpageFrame.q(this.P).n(18.0);
         SettingsSubpageFrame.q(this.P).o(d);
         panelComponent.t(this.P.L() - this.P.i$src$Lgg_vape_ui_click_frame_FrameToolbarComponent_$gnpgc6().L());
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(c);
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(c);
         panelComponent.h(new ColorDividerComponent(GuiComponentContract.J.l, 0.5, d), new Object[0]);
         panelComponent.h(new SpacerComponent(0.0, 0.5), new Object[0]);
         for (GuiComponent guiComponent : this.a.n$src$ALgg_vape_ui_click_component_GuiComponent_$ay9kg5()) {

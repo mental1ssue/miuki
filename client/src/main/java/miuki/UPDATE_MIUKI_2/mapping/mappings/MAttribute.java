@@ -1,7 +1,7 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
 
 public class MAttribute
 extends Mapping {

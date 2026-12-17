@@ -1,4 +1,4 @@
-package gg.vape.inventory;
+package miuki.su.inventory;
 
 import java.util.Queue;
 

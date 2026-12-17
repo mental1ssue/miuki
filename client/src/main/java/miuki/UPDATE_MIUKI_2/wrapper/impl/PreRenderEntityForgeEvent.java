@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.ForgeEvent;
+import miuki.su.wrapper.impl.ForgeEvent;
 
 public class PreRenderEntityForgeEvent
 extends ForgeEvent {

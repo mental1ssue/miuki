@@ -1,17 +1,17 @@
-package gg.vape.module.blatant.antibot;
+package miuki.su.module.blatant.antibot;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.unmap.TextComponentBase;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.GameProfile;
-import gg.vape.wrapper.impl.ITextComponent;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.NetHandlerPlayClientImpl;
-import gg.vape.wrapper.impl.PlayerInfo;
-import gg.vape.wrapper.impl.ScorePlayerTeam;
-import gg.vape.wrapper.impl.ScorePlayerTeamTextComponent;
-import gg.vape.wrapper.impl.TextFormatting;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.unmap.TextComponentBase;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.GameProfile;
+import miuki.su.wrapper.impl.ITextComponent;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.NetHandlerPlayClientImpl;
+import miuki.su.wrapper.impl.PlayerInfo;
+import miuki.su.wrapper.impl.ScorePlayerTeam;
+import miuki.su.wrapper.impl.ScorePlayerTeamTextComponent;
+import miuki.su.wrapper.impl.TextFormatting;
 import java.util.List;
 
 public class AntiBotEntityCache {

@@ -1,12 +1,12 @@
-package gg.vape.module.debug;
+package miuki.su.module.debug;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.ArrayList;
 import java.util.List;
 

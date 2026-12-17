@@ -1,8 +1,8 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.api.ApiHttpClient;
+import miuki.su.api.ApiHttpClient;
 import java.text.ParseException;
 import java.util.Date;
 import org.jetbrains.annotations.Contract;

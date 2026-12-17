@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.manager.client.OnlineAccountState;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
-import gg.vape.ui.click.component.gui.UnderlinedTextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
+import miuki.su.manager.client.OnlineAccountState;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.ui.click.component.gui.UnderlinedTextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
 
 import java.awt.Color;
 
@@ -17,7 +17,7 @@ extends OnlineConnectionSettingsPageComponent {
 
 
     public OnlineAccountUnavailablePageComponent() {
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         IconGlyphComponent iconGlyphComponent = new IconGlyphComponent("warning_48", 12.0f, 12.0f);
         this.h(new PaddedComponent(20.0, 0.0, 45.0, 45.0, iconGlyphComponent), new Object[0]);
         this.h(new SpacerComponent(0.0, 5.0), new Object[0]);

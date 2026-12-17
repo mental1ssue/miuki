@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
-import gg.vape.ui.click.frame.impl.online.OnlineConnectionConnectingPageComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
+import miuki.su.ui.click.frame.impl.online.OnlineConnectionConnectingPageComponent;
 
 public final class ClickGuiOverlaySpecFactoryC {
     public static ClickGuiOverlaySpec Z() {

@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEntityClientPlayerMP;
+import miuki.su.mapping.mappings.MEntityClientPlayerMP;
 
 public class EntityClientPlayerMP
 extends EntityPlayerSP {

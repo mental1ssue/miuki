@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class EventRenderWorldPassBase
 extends Event {

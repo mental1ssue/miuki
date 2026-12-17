@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.quickactions;
+package miuki.su.ui.click.frame.impl.quickactions;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionRowComponent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionRowComponent;
 import java.awt.Point;
 
 class QuickActionRowClickListener

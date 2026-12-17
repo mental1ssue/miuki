@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.runtime.NativeBridge;
+import miuki.su.runtime.NativeBridge;
 import java.nio.FloatBuffer;
 import org.lwjgl.BufferUtils;
 import org.lwjgl.opengl.GL11;
@@ -30,7 +30,7 @@ public class GLUtils {
         if (this.textureCoordinateData != null) {
             GL11.glEnableClientState((int)32888);
         }
-        gg.vape.wrapper.impl.GL11.f(this.componentsPerVertex, 0, this.vertexBuffer);
+        miuki.su.wrapper.impl.GL11.f(this.componentsPerVertex, 0, this.vertexBuffer);
         if (this.textureCoordinateData != null) {
             NativeBridge.texCoordPointer(2, 0, this.textureCoordinateBuffer);
         }

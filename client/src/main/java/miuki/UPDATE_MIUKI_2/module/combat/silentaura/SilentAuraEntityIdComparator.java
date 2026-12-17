@@ -1,6 +1,6 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
-import gg.vape.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityLivingBase;
 import java.util.Comparator;
 
 public class SilentAuraEntityIdComparator

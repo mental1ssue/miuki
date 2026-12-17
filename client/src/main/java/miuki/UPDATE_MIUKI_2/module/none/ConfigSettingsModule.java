@@ -1,8 +1,8 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.Mod;
-import gg.vape.value.Value;
+import miuki.su.module.Mod;
+import miuki.su.value.Value;
 
 public class ConfigSettingsModule
 extends Mod {

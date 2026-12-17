@@ -1,20 +1,20 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.Vape;
-import gg.vape.module.Macro;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.AnimatedIconButtonComponent;
-import gg.vape.ui.click.component.FadingTruncatedTextComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.RandomRangeSliderComponent;
-import gg.vape.ui.click.frame.impl.FrameMacros;
-import gg.vape.ui.click.frame.impl.FrameMacrosEditorRefreshFrameMouseListener;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.module.Macro;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.AnimatedIconButtonComponent;
+import miuki.su.ui.click.component.FadingTruncatedTextComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.RandomRangeSliderComponent;
+import miuki.su.ui.click.frame.impl.FrameMacros;
+import miuki.su.ui.click.frame.impl.FrameMacrosEditorRefreshFrameMouseListener;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class FrameMacrosEditor
@@ -104,7 +104,7 @@ extends InteractiveComponent {
 
     @Override
     public void g(GuiMouseEvent guiMouseEvent) {
-        if (this.qQ.l$src$Lgg_vape_ui_click_frame_impl_FrameMacrosEditor_$1712c36() != null && this.qQ.l$src$Lgg_vape_ui_click_frame_impl_FrameMacrosEditor_$1712c36().equals(this) && !this.getBounds().J(guiMouseEvent.getX(), guiMouseEvent.getY())) {
+        if (this.qQ.l$src$Lmiuki_su_ui_click_frame_impl_FrameMacrosEditor_$1712c36() != null && this.qQ.l$src$Lmiuki_su_ui_click_frame_impl_FrameMacrosEditor_$1712c36().equals(this) && !this.getBounds().J(guiMouseEvent.getX(), guiMouseEvent.getY())) {
             if (!this.v.V$src$Z$1xhop3l()) {
                 this.qQ.X(null);
                 return;

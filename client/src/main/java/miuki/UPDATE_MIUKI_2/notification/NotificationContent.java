@@ -1,4 +1,4 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
 public interface NotificationContent {
     double getHeight();

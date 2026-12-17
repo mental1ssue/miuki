@@ -1,19 +1,19 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.config.Profile;
-import gg.vape.config.PublicProfilePrimaryDirtyStringValue;
-import gg.vape.config.PublicProfileSecondaryDirtyStringValue;
-import gg.vape.config.PublicProfileSelectedProfileStringValue;
-import gg.vape.config.PublicProfileSettingsBindSet;
-import gg.vape.config.PublicProfileSettingsBindValue;
-import gg.vape.ui.font.FontSelector;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.BindValue;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.StringValue;
+import miuki.su.config.Profile;
+import miuki.su.config.PublicProfilePrimaryDirtyStringValue;
+import miuki.su.config.PublicProfileSecondaryDirtyStringValue;
+import miuki.su.config.PublicProfileSelectedProfileStringValue;
+import miuki.su.config.PublicProfileSettingsBindSet;
+import miuki.su.config.PublicProfileSettingsBindValue;
+import miuki.su.ui.font.FontSelector;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.BindValue;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.StringValue;
 
 public class PublicProfileSettings {
     public NumberValue volume;

@@ -1,7 +1,7 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventEntityRendererMouseUpdateBase;
-import gg.vape.wrapper.impl.DeltaTracker;
+import miuki.su.event.impl.EventEntityRendererMouseUpdateBase;
+import miuki.su.wrapper.impl.DeltaTracker;
 
 public class EventEntityRendererMouseUpdate
 extends EventEntityRendererMouseUpdateBase {

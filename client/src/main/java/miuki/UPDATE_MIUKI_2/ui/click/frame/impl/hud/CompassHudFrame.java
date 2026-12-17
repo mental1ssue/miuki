@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.render.hud.CompassHudModule;
-import gg.vape.ui.click.frame.impl.hud.CompassStripComponent;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.module.render.hud.CompassHudModule;
+import miuki.su.ui.click.frame.impl.hud.CompassStripComponent;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
 
 public class CompassHudFrame
 extends HudModuleConfigFrameBase {

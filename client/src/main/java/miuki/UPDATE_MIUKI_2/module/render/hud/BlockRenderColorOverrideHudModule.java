@@ -1,11 +1,11 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventBlockRenderColorOverride;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.utils.MutableColor;
-import gg.vape.value.ColorValue;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventBlockRenderColorOverride;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.utils.MutableColor;
+import miuki.su.value.ColorValue;
 import java.awt.Color;
 
 public class BlockRenderColorOverrideHudModule

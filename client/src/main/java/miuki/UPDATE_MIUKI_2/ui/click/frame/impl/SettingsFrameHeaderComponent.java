@@ -1,14 +1,14 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.impl.SettingsFrameHeaderPrimaryButtonClickHandler;
-import gg.vape.ui.click.frame.impl.SettingsFrameHeaderSecondaryButtonClickHandler;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.impl.SettingsFrameHeaderPrimaryButtonClickHandler;
+import miuki.su.ui.click.frame.impl.SettingsFrameHeaderSecondaryButtonClickHandler;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 public class SettingsFrameHeaderComponent

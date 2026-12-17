@@ -1,8 +1,8 @@
-package gg.vape.mapping.expr;
+package miuki.su.mapping.expr;
 
-import gg.vape.mapping.EntityRendererEventMappingTask;
-import gg.vape.mapping.EventRender2DStaticCallback;
-import gg.vape.mapping.MappingMethod;
+import miuki.su.mapping.EntityRendererEventMappingTask;
+import miuki.su.mapping.EventRender2DStaticCallback;
+import miuki.su.mapping.MappingMethod;
 import java.util.concurrent.atomic.AtomicBoolean;
 import javassist.CannotCompileException;
 import javassist.expr.ExprEditor;

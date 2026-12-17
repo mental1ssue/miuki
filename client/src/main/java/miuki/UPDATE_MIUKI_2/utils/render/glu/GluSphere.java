@@ -1,6 +1,6 @@
-package gg.vape.utils.render.glu;
+package miuki.su.utils.render.glu;
 
-import gg.vape.utils.render.glu.GluQuadric;
+import miuki.su.utils.render.glu.GluQuadric;
 import org.lwjgl.opengl.GL11;
 
 public class GluSphere

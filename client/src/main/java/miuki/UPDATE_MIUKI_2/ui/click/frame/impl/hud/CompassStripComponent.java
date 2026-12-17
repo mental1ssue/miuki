@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.hud.CompassHudFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.hud.CompassHudFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class CompassStripComponent

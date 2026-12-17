@@ -1,13 +1,13 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionClickListener;
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionDecoratedInput;
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionRow;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.value.FixedStringListSuggestionProvider;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionClickListener;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionDecoratedInput;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionRow;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.value.FixedStringListSuggestionProvider;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;

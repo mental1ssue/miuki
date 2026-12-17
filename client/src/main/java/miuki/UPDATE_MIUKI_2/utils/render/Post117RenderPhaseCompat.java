@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.wrapper.impl.EntityRenderer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.FogType;
+import miuki.su.wrapper.impl.EntityRenderer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.FogType;
 
 public class Post117RenderPhaseCompat {
 

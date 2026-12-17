@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GuiComponent;
 
 public class FrameToolbarEntry {
     private final FlowLayoutComponent layout;

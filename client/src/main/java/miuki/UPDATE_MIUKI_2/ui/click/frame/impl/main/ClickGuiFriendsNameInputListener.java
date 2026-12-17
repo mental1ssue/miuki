@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsPage;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsPage;
 
 public class ClickGuiFriendsNameInputListener
 extends LabeledTextInputComponent {

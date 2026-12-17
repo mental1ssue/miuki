@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.gui;
+package miuki.su.ui.click.component.gui;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.component.PopupMenuButtonComponent;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.component.PopupMenuButtonComponent;
 import java.awt.Point;
 
 public class InteractivePopupOutsideCloseMouseListener

@@ -1,4 +1,4 @@
-package gg.vape.config;
+package miuki.su.config;
 
 public enum PublicProfileReviewDisplayType {
     OTHER,

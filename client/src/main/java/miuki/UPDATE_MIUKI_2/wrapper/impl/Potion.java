@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MPotion;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MPotion;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.ArrayList;
 

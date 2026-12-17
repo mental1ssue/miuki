@@ -1,8 +1,8 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
-import gg.vape.notification.Notification;
-import gg.vape.notification.NotificationType;
-import gg.vape.notification.TextNotificationContent;
+import miuki.su.notification.Notification;
+import miuki.su.notification.NotificationType;
+import miuki.su.notification.TextNotificationContent;
 
 public class SettingsSyncStatusNotification
 extends Notification {

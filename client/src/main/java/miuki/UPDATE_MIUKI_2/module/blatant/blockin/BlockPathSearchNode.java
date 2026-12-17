@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.datas.BlockCoordinate;
-import gg.vape.wrapper.impl.BlockPos;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.datas.BlockCoordinate;
+import miuki.su.wrapper.impl.BlockPos;
 
 public class BlockPathSearchNode {
     public double pathCost;

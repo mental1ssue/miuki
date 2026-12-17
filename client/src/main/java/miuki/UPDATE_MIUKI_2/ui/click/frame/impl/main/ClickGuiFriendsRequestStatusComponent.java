@@ -1,4 +1,4 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
 class ClickGuiFriendsRequestStatusComponent {
     ClickGuiFriendsRequestStatusComponent() {

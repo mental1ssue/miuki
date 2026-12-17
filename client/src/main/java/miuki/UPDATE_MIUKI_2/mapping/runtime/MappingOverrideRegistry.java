@@ -1,8 +1,8 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.runtime.MappingOverrideSet;
-import gg.vape.mapping.runtime.MappingOverrideSetV35;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.mapping.runtime.MappingOverrideSet;
+import miuki.su.mapping.runtime.MappingOverrideSetV35;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class MappingOverrideRegistry {
     private static MappingOverrideSet activeOverrideSet;

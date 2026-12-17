@@ -1,20 +1,20 @@
-package gg.vape.module.combat.aimassist;
+package miuki.su.module.combat.aimassist;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.combat.AimAssist;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.rotation.PlayerMouseRotationApplier;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.Vec3d;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.combat.AimAssist;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.rotation.PlayerMouseRotationApplier;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.Vec3d;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.Random;
 import org.jetbrains.annotations.Nullable;
 
@@ -195,7 +195,7 @@ extends SubModule<AimAssist> {
         if (this.target != null && this.target.isNull()) {
             this.target = null;
         }
-        if (aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue() && !gg.vape.config.ClientSettings.isAttackButtonDown()) {
+        if (aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue() && !miuki.su.config.ClientSettings.isAttackButtonDown()) {
             this.target = null;
             this.resetRotationState();
             return;
@@ -204,7 +204,7 @@ extends SubModule<AimAssist> {
             this.resetRotationState();
             this.target = null;
         }
-        if (aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue() && gg.vape.config.ClientSettings.isAttackButtonDown() && this.target == null || !aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue()) {
+        if (aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue() && miuki.su.config.ClientSettings.isAttackButtonDown() && this.target == null || !aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue()) {
             EntityLivingBase candidateTarget = aimAssist.findBestTarget();
             if (!aimAssist.getRequireMouseDown().getEffectiveValue().booleanValue()) {
                 ++this.retargetCounter;

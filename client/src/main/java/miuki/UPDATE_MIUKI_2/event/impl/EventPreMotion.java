@@ -1,7 +1,7 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventMotion;
-import gg.vape.wrapper.impl.Entity;
+import miuki.su.event.impl.EventMotion;
+import miuki.su.wrapper.impl.Entity;
 
 public class EventPreMotion
 extends EventMotion {

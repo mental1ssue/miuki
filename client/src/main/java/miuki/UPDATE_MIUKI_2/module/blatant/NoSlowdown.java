@@ -1,20 +1,20 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.combat.Sprint;
-import gg.vape.unmap.ItemLimitData;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.LimitValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.SPacketEntityVelocity;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.combat.Sprint;
+import miuki.su.unmap.ItemLimitData;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.LimitValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.SPacketEntityVelocity;
 
 public class NoSlowdown
 extends Mod {

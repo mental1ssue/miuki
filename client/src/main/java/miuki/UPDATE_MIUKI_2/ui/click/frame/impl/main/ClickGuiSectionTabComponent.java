@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSection;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSection;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class ClickGuiSectionTabComponent

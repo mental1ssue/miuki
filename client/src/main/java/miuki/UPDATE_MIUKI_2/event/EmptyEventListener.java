@@ -1,6 +1,6 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventListener;
+import miuki.su.event.EventListener;
 
 public class EmptyEventListener
 implements EventListener {

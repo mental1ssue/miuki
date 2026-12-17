@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.ui.click.component.TextInputComponentBase;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.component.TextInputComponentBase;
 
 public class ProfileCreateNameInputComponent
 extends TextInputComponentBase {

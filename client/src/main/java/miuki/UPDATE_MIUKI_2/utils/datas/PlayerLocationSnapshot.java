@@ -1,10 +1,10 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.Vec3;
 
 public class PlayerLocationSnapshot {
     private double a;

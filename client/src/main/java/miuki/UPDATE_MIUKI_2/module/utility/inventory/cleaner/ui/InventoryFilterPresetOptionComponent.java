@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterPresetData;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterPresetData;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 public class InventoryFilterPresetOptionComponent
 extends InteractiveComponent {

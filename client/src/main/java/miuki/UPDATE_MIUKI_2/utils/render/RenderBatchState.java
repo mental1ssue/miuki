@@ -1,10 +1,10 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.module.blatant.invwalk.InvWalkKeyLayout;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderBatchShaderProgram;
-import gg.vape.utils.render.RenderMatrix4f;
+import miuki.su.Vape;
+import miuki.su.module.blatant.invwalk.InvWalkKeyLayout;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderBatchShaderProgram;
+import miuki.su.utils.render.RenderMatrix4f;
 import java.nio.FloatBuffer;
 import java.nio.IntBuffer;
 import org.lwjgl.BufferUtils;
@@ -88,9 +88,9 @@ public class RenderBatchState {
             FloatBuffer projectionBuffer = projectionMatrix.toFloatBuffer();
             FloatBuffer viewBuffer = viewMatrix.toFloatBuffer();
             FloatBuffer modelBuffer = modelMatrix.toFloatBuffer();
-            gg.vape.wrapper.impl.GL20.w(shaderProgram.projectionUniformLocation, false, projectionBuffer);
-            gg.vape.wrapper.impl.GL20.w(shaderProgram.viewUniformLocation, false, viewBuffer);
-            gg.vape.wrapper.impl.GL20.w(shaderProgram.modelUniformLocation, false, modelBuffer);
+            miuki.su.wrapper.impl.GL20.w(shaderProgram.projectionUniformLocation, false, projectionBuffer);
+            miuki.su.wrapper.impl.GL20.w(shaderProgram.viewUniformLocation, false, viewBuffer);
+            miuki.su.wrapper.impl.GL20.w(shaderProgram.modelUniformLocation, false, modelBuffer);
             this.instanceDataBuffer.flip();
             GL15.glBindBuffer((int)34962, (int)this.instanceBufferId);
             GL15.glBufferSubData((int)34962, (long)0L, (FloatBuffer)this.instanceDataBuffer);
@@ -104,9 +104,9 @@ public class RenderBatchState {
         FloatBuffer projectionBuffer = projectionMatrix.toFloatBuffer();
         FloatBuffer viewBuffer = viewMatrix.toFloatBuffer();
         FloatBuffer modelBuffer = modelMatrix.toFloatBuffer();
-        gg.vape.wrapper.impl.GL20.w(shaderProgram.projectionUniformLocation, false, projectionBuffer);
-        gg.vape.wrapper.impl.GL20.w(shaderProgram.viewUniformLocation, false, viewBuffer);
-        gg.vape.wrapper.impl.GL20.w(shaderProgram.modelUniformLocation, false, modelBuffer);
+        miuki.su.wrapper.impl.GL20.w(shaderProgram.projectionUniformLocation, false, projectionBuffer);
+        miuki.su.wrapper.impl.GL20.w(shaderProgram.viewUniformLocation, false, viewBuffer);
+        miuki.su.wrapper.impl.GL20.w(shaderProgram.modelUniformLocation, false, modelBuffer);
         this.instanceDataBuffer.flip();
         GL15.glBindBuffer((int)34962, (int)this.instanceBufferId);
         GL15.glBufferSubData((int)34962, (long)0L, (FloatBuffer)this.instanceDataBuffer);

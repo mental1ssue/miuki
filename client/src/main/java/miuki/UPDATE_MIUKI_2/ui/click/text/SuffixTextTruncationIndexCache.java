@@ -1,9 +1,9 @@
-package gg.vape.ui.click.text;
+package miuki.su.ui.click.text;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.text.SuffixTextTruncationIndexLruCache;
-import gg.vape.ui.click.text.TruncatedTextSpec;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.ui.click.text.SuffixTextTruncationIndexLruCache;
+import miuki.su.ui.click.text.TruncatedTextSpec;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.util.LinkedHashMap;
 
 public class SuffixTextTruncationIndexCache {

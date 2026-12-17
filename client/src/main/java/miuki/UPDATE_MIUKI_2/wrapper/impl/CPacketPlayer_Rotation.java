@@ -1,4 +1,4 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
 public class CPacketPlayer_Rotation
 extends C03PacketPlayer {

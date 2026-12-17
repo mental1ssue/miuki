@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.font.FontOption;
-import gg.vape.value.ModeValue;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.font.FontOption;
+import miuki.su.value.ModeValue;
 
 public final class PublicProfileModeDropdownComponent
 extends DropdownSelectComponent<FontOption> {

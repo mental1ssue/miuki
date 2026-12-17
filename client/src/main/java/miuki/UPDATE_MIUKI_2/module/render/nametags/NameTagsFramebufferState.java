@@ -1,7 +1,7 @@
-package gg.vape.module.render.nametags;
+package miuki.su.module.render.nametags;
 
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.nio.ByteBuffer;
 import java.nio.IntBuffer;
 import org.lwjgl.BufferUtils;
@@ -57,9 +57,9 @@ public class NameTagsFramebufferState {
 
     public void beginRendering() {
         this.previousViewport.clear();
-        gg.vape.wrapper.impl.GL11.X(2978, this.previousViewport);
+        miuki.su.wrapper.impl.GL11.X(2978, this.previousViewport);
         IntBuffer framebufferBinding = BufferUtils.createIntBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.X(36006, framebufferBinding);
+        miuki.su.wrapper.impl.GL11.X(36006, framebufferBinding);
         this.previousFramebuffer = framebufferBinding.get(0);
         GL11.glViewport((int)0, (int)0, (int)(this.width * 4), (int)(this.height * 4));
         GL30.glBindFramebuffer((int)36160, (int)this.framebuffer);
@@ -89,13 +89,13 @@ public class NameTagsFramebufferState {
 
     private void initialize() {
         IntBuffer framebufferBinding = BufferUtils.createIntBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.X(36006, framebufferBinding);
+        miuki.su.wrapper.impl.GL11.X(36006, framebufferBinding);
         int previousFramebuffer = framebufferBinding.get(0);
         IntBuffer textureBinding = BufferUtils.createIntBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.X(32873, textureBinding);
+        miuki.su.wrapper.impl.GL11.X(32873, textureBinding);
         int previousTexture = textureBinding.get(0);
         IntBuffer renderbufferBinding = BufferUtils.createIntBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.X(36007, renderbufferBinding);
+        miuki.su.wrapper.impl.GL11.X(36007, renderbufferBinding);
         int previousRenderbuffer = renderbufferBinding.get(0);
         this.framebuffer = GL30.glGenFramebuffers();
         GL30.glBindFramebuffer((int)36160, (int)this.framebuffer);

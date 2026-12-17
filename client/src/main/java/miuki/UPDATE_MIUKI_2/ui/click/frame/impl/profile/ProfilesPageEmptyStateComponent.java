@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiProfilesPage;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiProfilesPage;
 
 public class ProfilesPageEmptyStateComponent
 extends GuiComponent {

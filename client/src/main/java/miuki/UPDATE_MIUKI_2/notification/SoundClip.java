@@ -1,6 +1,6 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 import java.io.ByteArrayInputStream;
 import javax.sound.sampled.AudioInputStream;
 import javax.sound.sampled.AudioSystem;

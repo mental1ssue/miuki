@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.render.hud.ScoreboardHudModule;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.utils.Vec3d;
+import miuki.su.module.render.hud.ScoreboardHudModule;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.utils.Vec3d;
 
 public class ScoreboardHudFrame
 extends HudModuleConfigFrameBase {

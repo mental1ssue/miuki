@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.Bendable;
-import gg.vape.value.BindValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.Bendable;
+import miuki.su.value.BindValue;
 import java.awt.Color;
 
 public class BindValueRowComponent

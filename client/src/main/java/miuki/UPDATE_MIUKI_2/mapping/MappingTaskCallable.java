@@ -1,4 +1,4 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
 import javassist.CannotCompileException;
 import javassist.NotFoundException;

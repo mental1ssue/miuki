@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.unmap.INamed;
+import miuki.su.unmap.INamed;
 import java.util.Comparator;
 
 public final class NameComparator

@@ -1,12 +1,12 @@
-package gg.vape.event.listener;
+package miuki.su.event.listener;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.UseEntityPacketBridge;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.UseEntityPacketBridge;
 
 public class VapeShutdownEventListener
 implements EventListener {

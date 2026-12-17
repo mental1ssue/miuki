@@ -1,6 +1,6 @@
-package gg.vape.ui.font.stb;
+package miuki.su.ui.font.stb;
 
-import gg.vape.ui.font.stb.StbTrueTypePackedChar;
+import miuki.su.ui.font.stb.StbTrueTypePackedChar;
 
 public class StbTrueTypePackRange {
     public int y;

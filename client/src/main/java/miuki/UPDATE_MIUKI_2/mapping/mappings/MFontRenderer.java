@@ -1,12 +1,12 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.Vape;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ScaledResolution;
+import miuki.su.Vape;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ScaledResolution;
 
 public class MFontRenderer
 extends Mapping {

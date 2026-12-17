@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.module;
+package miuki.su.ui.click.component.module;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.frame.impl.ModuleCategoryFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.frame.impl.ModuleCategoryFrame;
 
 class ModuleComponentExpandToggleClickHandler
 implements GuiClickListener {

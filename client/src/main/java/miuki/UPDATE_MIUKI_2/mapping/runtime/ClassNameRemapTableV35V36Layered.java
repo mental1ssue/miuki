@@ -1,6 +1,6 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.runtime.ClassNameRemapTableV23;
+import miuki.su.mapping.runtime.ClassNameRemapTableV23;
 
 public class ClassNameRemapTableV35V36Layered
 extends ClassNameRemapTableV23 {

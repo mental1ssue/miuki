@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterPresetData;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherPreset;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherPresetBuilder;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterPresetData;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherPreset;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherPresetBuilder;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;

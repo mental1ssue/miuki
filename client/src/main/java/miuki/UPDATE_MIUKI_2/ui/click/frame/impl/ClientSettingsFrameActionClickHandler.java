@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.ClientSettingsFrame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSectionFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.ClientSettingsFrame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSectionFrame;
 
 public class ClientSettingsFrameActionClickHandler
 implements GuiClickListener {

@@ -1,11 +1,11 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.module.render.hud.ScoreboardHudModule;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ScoreObjective;
+import miuki.su.Vape;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.module.render.hud.ScoreboardHudModule;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ScoreObjective;
 
 public class EventScoreboardObjectiveRender
 extends Event {

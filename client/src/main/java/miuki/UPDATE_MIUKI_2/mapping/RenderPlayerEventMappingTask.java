@@ -1,15 +1,15 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventPreRenderPlayerSpec;
-import gg.vape.event.impl.EventRenderPlayerPost;
-import gg.vape.event.impl.EventRenderPlayerPre;
-import gg.vape.event.impl.EventSetArmorModel;
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventPreRenderPlayerSpec;
+import miuki.su.event.impl.EventRenderPlayerPost;
+import miuki.su.event.impl.EventRenderPlayerPre;
+import miuki.su.event.impl.EventSetArmorModel;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class RenderPlayerEventMappingTask
 extends JavassistMappingTask {

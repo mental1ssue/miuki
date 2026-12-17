@@ -1,15 +1,15 @@
-package gg.vape.module.world.fakelag;
+package miuki.su.module.world.fakelag;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.world.FakeLag;
-import gg.vape.utils.SleepUtil;
-import gg.vape.utils.network.PacketDispatchTask;
-import gg.vape.utils.network.TimedPacketDispatchTask;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.world.FakeLag;
+import miuki.su.utils.SleepUtil;
+import miuki.su.utils.network.PacketDispatchTask;
+import miuki.su.utils.network.TimedPacketDispatchTask;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;
 

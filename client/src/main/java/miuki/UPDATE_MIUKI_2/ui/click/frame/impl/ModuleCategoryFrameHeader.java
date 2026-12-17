@@ -1,16 +1,16 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.module.Mod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.module.Mod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RenderUtils;
 
 public class ModuleCategoryFrameHeader
 extends FrameHeaderComponent {

@@ -1,18 +1,18 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.render.hud.CoordinatesHudModule;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.Biome;
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.Chunk;
-import gg.vape.wrapper.impl.ChunkWorldBridge;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.render.hud.CoordinatesHudModule;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.Biome;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.Chunk;
+import miuki.su.wrapper.impl.ChunkWorldBridge;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class CoordinatesHudFrame

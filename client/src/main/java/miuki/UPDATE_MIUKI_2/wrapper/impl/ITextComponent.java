@@ -1,10 +1,10 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.mapping.mappings.MITextComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.unmap.TextComponentBase;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.Vape;
+import miuki.su.mapping.mappings.MITextComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.unmap.TextComponentBase;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.ArrayList;
 import java.util.List;

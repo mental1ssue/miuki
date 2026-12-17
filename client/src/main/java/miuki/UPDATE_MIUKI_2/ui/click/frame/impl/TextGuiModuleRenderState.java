@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
 import func.skidline.RectData;
-import gg.vape.module.Mod;
+import miuki.su.module.Mod;
 
 public class TextGuiModuleRenderState {
     private float T;

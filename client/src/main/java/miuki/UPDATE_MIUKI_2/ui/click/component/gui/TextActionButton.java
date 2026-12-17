@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.gui;
+package miuki.su.ui.click.component.gui;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.gui.ActionButtonBase;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.gui.ActionButtonBase;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 public class TextActionButton

@@ -1,7 +1,7 @@
-package gg.vape.module.render.bedplates;
+package miuki.su.module.render.bedplates;
 
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
 import java.util.Objects;
 
 public class BedPlateBlockStateKey {

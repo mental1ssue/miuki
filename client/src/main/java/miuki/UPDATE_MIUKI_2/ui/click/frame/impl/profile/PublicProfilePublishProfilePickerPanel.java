@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.IconTextActionRowComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.IconTextActionRowComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
 import java.awt.Color;
 import java.util.List;
 import java.util.UUID;
@@ -23,7 +23,7 @@ extends PanelComponent {
     public PublicProfilePublishProfilePickerPanel(PublicProfilesFrame publicProfilesFrame) {
         super(108.0, 155.0);
         this.profilesFrame = publicProfilesFrame;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.setShowDisabledOverlay(true);
         this.I(true);
         this.setDisabledOverlayColor(PublicProfilePublishProfilePickerPanel.J.B);
@@ -57,7 +57,7 @@ extends PanelComponent {
         panelComponent.setShowDisabledOverlay(false);
         panelComponent.setDisabledOverlayColor(this.getDisabledOverlayColor());
         panelComponent.I(true);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent.t(panelComponent.L());
         this.h(panelComponent, "widthwrap");
         List<Profile> list = Vape.INSTANCE.getPublicProfileManager().getDerivedProfiles();

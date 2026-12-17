@@ -1,6 +1,6 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.ICancelableEvent;
+import miuki.su.event.ICancelableEvent;
 
 public abstract class BasicCancelableEvent
 implements ICancelableEvent {

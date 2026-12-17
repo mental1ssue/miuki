@@ -1,14 +1,14 @@
-package gg.vape.module.world;
+package miuki.su.module.world;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.world.fakelag.FakeLagDelayedPacketMode;
-import gg.vape.module.world.fakelag.FakeLagPacketDelaySubModule;
-import gg.vape.module.world.fakelag.LegacyFakeLagCombatPacketQueueMode;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.SubModuleValue;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.world.fakelag.FakeLagDelayedPacketMode;
+import miuki.su.module.world.fakelag.FakeLagPacketDelaySubModule;
+import miuki.su.module.world.fakelag.LegacyFakeLagCombatPacketQueueMode;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.SubModuleValue;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class FakeLag
 extends Mod {

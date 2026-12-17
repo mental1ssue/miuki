@@ -1,4 +1,4 @@
-package gg.vape.runtime.marker;
+package miuki.su.runtime.marker;
 
 public final class EmptyMarkerA {
 }

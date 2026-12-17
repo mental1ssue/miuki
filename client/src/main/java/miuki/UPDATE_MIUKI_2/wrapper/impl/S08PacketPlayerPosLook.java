@@ -1,4 +1,4 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
 public class S08PacketPlayerPosLook
 extends Packet {

@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.ToolTips;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.click.component.ToolTips;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 class TooltipTextSegment {

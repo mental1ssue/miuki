@@ -1,13 +1,13 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostMove;
-import gg.vape.event.impl.EventPreMove;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.BooleanValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostMove;
+import miuki.su.event.impl.EventPreMove;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.BooleanValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class SafeWalk
 extends Mod {

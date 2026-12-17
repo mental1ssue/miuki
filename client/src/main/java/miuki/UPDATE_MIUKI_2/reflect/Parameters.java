@@ -1,6 +1,6 @@
-package gg.vape.reflect;
+package miuki.su.reflect;
 
-import gg.vape.reflect.ParameterResolver;
+import miuki.su.reflect.ParameterResolver;
 
 public class Parameters {
     public static boolean checkParameterTypes(Class<?>[] parameterTypes, Class<?> returnType, String descriptor) {

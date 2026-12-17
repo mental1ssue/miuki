@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSelectorFrame;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSelectorFrame;
 
 class HudModuleGroupTabClickHandler
 implements GuiClickListener {

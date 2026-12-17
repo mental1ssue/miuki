@@ -1,14 +1,14 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.module.blatant.AutoAnchor;
-import gg.vape.module.combat.AimAssist;
-import gg.vape.module.combat.Triggerbot;
-import gg.vape.module.combat.HitSwap;
-import gg.vape.module.combat.CrystalAura;
-import gg.vape.module.combat.Sprint;
-import gg.vape.module.utility.AutoTotem;
-import gg.vape.module.utility.WindCharge;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.module.blatant.AutoAnchor;
+import miuki.su.module.combat.AimAssist;
+import miuki.su.module.combat.Triggerbot;
+import miuki.su.module.combat.HitSwap;
+import miuki.su.module.combat.CrystalAura;
+import miuki.su.module.combat.Sprint;
+import miuki.su.module.utility.AutoTotem;
+import miuki.su.module.utility.WindCharge;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class Minecraft121BuiltinProfile
 extends BuiltinProfile {

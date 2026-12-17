@@ -1,10 +1,10 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.unmap.ImageParser$Format;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RemoteImageTextureLoader;
+import miuki.su.Vape;
+import miuki.su.unmap.ImageParser$Format;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RemoteImageTextureLoader;
 import java.io.ByteArrayInputStream;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentLinkedQueue;

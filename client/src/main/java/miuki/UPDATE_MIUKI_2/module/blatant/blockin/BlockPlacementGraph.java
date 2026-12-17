@@ -1,19 +1,19 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.Vape;
-import gg.vape.module.combat.Sprint;
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.rotation.MouseRotationController;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.AttributeInstance;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.MonsterAttributesBridge;
-import gg.vape.wrapper.impl.MovementInput;
+import miuki.su.Vape;
+import miuki.su.module.combat.Sprint;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.rotation.MouseRotationController;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.AttributeInstance;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.MonsterAttributesBridge;
+import miuki.su.wrapper.impl.MovementInput;
 import java.util.ArrayList;
 import java.util.List;
 

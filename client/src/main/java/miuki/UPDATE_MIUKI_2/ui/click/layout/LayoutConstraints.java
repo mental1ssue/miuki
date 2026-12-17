@@ -1,7 +1,7 @@
-package gg.vape.ui.click.layout;
+package miuki.su.ui.click.layout;
 
-import gg.vape.ui.click.layout.LayoutAnchor;
-import gg.vape.ui.click.layout.LayoutDock;
+import miuki.su.ui.click.layout.LayoutAnchor;
+import miuki.su.ui.click.layout.LayoutDock;
 
 public class LayoutConstraints {
     private int m;

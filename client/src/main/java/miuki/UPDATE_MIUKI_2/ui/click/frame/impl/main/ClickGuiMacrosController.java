@@ -1,26 +1,26 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.Vape;
-import gg.vape.module.Macro;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.component.MacroCardComponent;
-import gg.vape.ui.click.component.MultilineTextBlockComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.FrameScrollbarPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiContentPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosLabelInput;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesPage;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
-import gg.vape.ui.theme.ThemeColors;
+import miuki.su.Vape;
+import miuki.su.module.Macro;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.component.MacroCardComponent;
+import miuki.su.ui.click.component.MultilineTextBlockComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.FrameScrollbarPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiContentPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosLabelInput;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesPage;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
+import miuki.su.ui.theme.ThemeColors;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 
@@ -38,7 +38,7 @@ public class ClickGuiMacrosController {
     //safe exec
     private static void openMacroDocumentation() {
         try {
-            Runtime.getRuntime().exec(new String[]{"cmd", "/c", "start", "https://docs.vape.gg/features/misc/Macros"});
+            Runtime.getRuntime().exec(new String[]{"cmd", "/c", "start", "https://miuki.su"});
         }
         catch (Exception exception) {
             Vape.logThrowable(exception);
@@ -153,12 +153,12 @@ public class ClickGuiMacrosController {
         this.modulesPage.getMainContent().h(this.searchInput, "widthwrap");
         this.modulesPage.getMainContent().h(new PaddedComponent(0.0, 0.0, 4.0, 0.0, textButton), new Object[0]);
         this.modulesPage.getMainContent().h(new SpacerComponent(0.0, 5.0), new Object[0]);
-        double contentHeight = this.modulesPage.getMainContent().L() - this.modulesPage.getMainContent().l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y() - 1.0;
+        double contentHeight = this.modulesPage.getMainContent().L() - this.modulesPage.getMainContent().l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y() - 1.0;
         if (contentHeight < 0.0) {
             contentHeight = 0.0;
         }
         this.macroContent = new ClickGuiContentPanel(availableWidth, contentHeight);
-        this.macroContent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.macroContent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.macroContent.setShowDisabledOverlay(false);
         this.macroContent.t(this.macroContent.L());
         this.macroContent.F(FrameScrollbarPlacement.OUTSIDE);

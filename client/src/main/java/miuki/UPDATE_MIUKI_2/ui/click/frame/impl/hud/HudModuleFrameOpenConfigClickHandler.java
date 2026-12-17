@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.hud.AnchoredHudModuleConfigFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.hud.AnchoredHudModuleConfigFrame;
 
 class HudModuleFrameOpenConfigClickHandler
 implements GuiClickListener {

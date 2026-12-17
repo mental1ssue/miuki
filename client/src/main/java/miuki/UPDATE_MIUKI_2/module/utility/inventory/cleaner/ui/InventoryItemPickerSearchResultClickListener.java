@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryItemPickerPanel;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemPickerSelection;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryItemPickerPanel;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemPickerSelection;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
 import java.awt.Point;
 
 public class InventoryItemPickerSearchResultClickListener

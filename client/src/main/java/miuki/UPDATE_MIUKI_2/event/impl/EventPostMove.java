@@ -1,7 +1,7 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventMove;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.event.impl.EventMove;
+import miuki.su.wrapper.impl.Vec3;
 
 public class EventPostMove
 extends EventMove {

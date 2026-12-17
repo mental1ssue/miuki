@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionInputComponent;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionInputComponent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
 
 class TextSuggestionDecoratedInput
 extends LabeledTextInputComponent {

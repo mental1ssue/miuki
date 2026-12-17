@@ -1,4 +1,4 @@
-package gg.vape.module.debug;
+package miuki.su.module.debug;
 
 public class BenchmarkSample {
     private final long captureCount;

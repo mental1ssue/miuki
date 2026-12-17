@@ -1,13 +1,13 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.module.world.XRay;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.BlockState;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.module.world.XRay;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.BlockState;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class EventBlockModelRender
 extends Event {

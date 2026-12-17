@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEntityLiving;
+import miuki.su.mapping.mappings.MEntityLiving;
 
 import java.util.ArrayList;
 import java.util.Iterator;

@@ -1,8 +1,8 @@
-package gg.vape.click;
+package miuki.su.click;
 
-import gg.vape.Vape;
-import gg.vape.module.combat.ClickerMod;
-import gg.vape.utils.SleepUtil;
+import miuki.su.Vape;
+import miuki.su.module.combat.ClickerMod;
+import miuki.su.utils.SleepUtil;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public class ClickerWorker

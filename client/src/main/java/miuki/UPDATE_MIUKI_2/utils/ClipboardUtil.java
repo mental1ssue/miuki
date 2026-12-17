@@ -1,7 +1,7 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.Vape;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.GraphicsEnvironment;
 import java.awt.Toolkit;
 import java.awt.datatransfer.Clipboard;

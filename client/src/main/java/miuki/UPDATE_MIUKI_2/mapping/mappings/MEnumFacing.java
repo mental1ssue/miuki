@@ -1,15 +1,15 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.Vape;
-import gg.vape.asm.helper.DescUtils;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingFieldBuilder;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.asm.helper.DescUtils;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingFieldBuilder;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class MEnumFacing
 extends Mapping {

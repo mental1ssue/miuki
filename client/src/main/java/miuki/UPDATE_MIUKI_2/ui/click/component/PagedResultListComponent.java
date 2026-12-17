@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.api.PagedResult;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
+import miuki.su.api.PagedResult;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
@@ -62,7 +62,7 @@ extends PanelComponent {
     @Override
     public double x() {
         if (this.scrollContainer != null) {
-            return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C();
+            return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C();
         }
         return super.x();
     }
@@ -88,7 +88,7 @@ extends PanelComponent {
         super.h(component, wrapAfterComponent ? "wrap" : "");
         ++this.componentCount;
         if (this.scrollContainer != null) {
-            this.setExplicitHeight(this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y());
+            this.setExplicitHeight(this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y());
             this.t(this.getExplicitHeight());
         }
     }
@@ -144,7 +144,7 @@ extends PanelComponent {
     @Override
     public double C() {
         if (this.scrollContainer != null) {
-            return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+            return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         }
         return super.C();
     }

@@ -1,7 +1,7 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonObject;
-import gg.vape.config.Profile;
+import miuki.su.config.Profile;
 import org.jetbrains.annotations.Nullable;
 
 public class LegacyPublicProfile

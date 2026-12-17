@@ -1,8 +1,8 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.Vape;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import org.jetbrains.annotations.Nullable;

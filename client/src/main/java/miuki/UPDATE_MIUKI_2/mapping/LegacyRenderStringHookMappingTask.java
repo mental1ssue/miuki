@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.LegacyRenderStringEventRender3DCallback;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
+import miuki.su.Vape;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.LegacyRenderStringEventRender3DCallback;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
 import javassist.CannotCompileException;
 import javassist.CtBehavior;
 

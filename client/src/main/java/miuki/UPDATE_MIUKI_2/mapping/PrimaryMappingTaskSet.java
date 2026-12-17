@@ -1,14 +1,14 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.asm.transform.impl.GuiScreenOpenTransformer;
-import gg.vape.asm.transform.impl.MinecraftMouseActionTransformer;
-import gg.vape.asm.transform.impl.PlayerControllerMPTransformer;
-import gg.vape.event.impl.EventChatMessageRender;
-import gg.vape.event.impl.EventFogDensity;
-import gg.vape.event.impl.EventPreRenderLivingSpecials;
-import gg.vape.event.impl.EventRender2D;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.asm.transform.impl.GuiScreenOpenTransformer;
+import miuki.su.asm.transform.impl.MinecraftMouseActionTransformer;
+import miuki.su.asm.transform.impl.PlayerControllerMPTransformer;
+import miuki.su.event.impl.EventChatMessageRender;
+import miuki.su.event.impl.EventFogDensity;
+import miuki.su.event.impl.EventPreRenderLivingSpecials;
+import miuki.su.event.impl.EventRender2D;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class PrimaryMappingTaskSet
 extends MappingTaskSet {

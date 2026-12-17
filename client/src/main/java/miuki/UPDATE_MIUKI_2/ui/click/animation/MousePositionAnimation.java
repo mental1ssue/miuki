@@ -1,7 +1,7 @@
-package gg.vape.ui.click.animation;
+package miuki.su.ui.click.animation;
 
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.animation.Animation;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.animation.Animation;
 
 public class MousePositionAnimation
 extends Animation<MousePosition> {

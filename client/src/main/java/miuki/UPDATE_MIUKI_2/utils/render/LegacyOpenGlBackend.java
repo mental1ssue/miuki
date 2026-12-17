@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.OpenGlBackend;
+import miuki.su.utils.render.OpenGlBackend;
 import org.lwjgl.opengl.GL11;
 
 public class LegacyOpenGlBackend

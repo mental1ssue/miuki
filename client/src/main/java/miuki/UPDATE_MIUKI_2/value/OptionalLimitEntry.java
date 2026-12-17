@@ -1,9 +1,9 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.Base64Util;
-import gg.vape.value.ToggleableListEntry;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.Base64Util;
+import miuki.su.value.ToggleableListEntry;
 
 public class OptionalLimitEntry
 implements ToggleableListEntry {

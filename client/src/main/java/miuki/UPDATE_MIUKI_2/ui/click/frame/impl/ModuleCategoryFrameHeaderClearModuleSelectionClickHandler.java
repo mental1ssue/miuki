@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.ModuleCategoryFrameHeader;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.ModuleCategoryFrameHeader;
 
 public class ModuleCategoryFrameHeaderClearModuleSelectionClickHandler
 implements GuiClickListener {

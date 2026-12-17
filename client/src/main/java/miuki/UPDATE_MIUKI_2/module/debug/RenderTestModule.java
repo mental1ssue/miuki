@@ -1,12 +1,12 @@
-package gg.vape.module.debug;
+package miuki.su.module.debug;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventRender3D;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.utils.render.ItemIconRenderer;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventRender3D;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.utils.render.ItemIconRenderer;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class RenderTestModule
 extends Mod {

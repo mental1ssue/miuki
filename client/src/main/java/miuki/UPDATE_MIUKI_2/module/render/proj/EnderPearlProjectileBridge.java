@@ -1,7 +1,7 @@
-package gg.vape.module.render.proj;
+package miuki.su.module.render.proj;
 
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityEnderPearl;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityEnderPearl;
 
 public class EnderPearlProjectileBridge
 extends EntityEnderPearl {

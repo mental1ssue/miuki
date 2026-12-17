@@ -1,10 +1,10 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.mappings.MEntity;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.Vape;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.mappings.MEntity;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.Random;
 import java.util.UUID;

@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.publicprofiles;
+package miuki.su.ui.click.component.publicprofiles;
 
-import gg.vape.config.PublicProfile;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.publicprofiles.PublicProfileIdBadgeComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.config.PublicProfile;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.publicprofiles.PublicProfileIdBadgeComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class PublicProfileListEntryComponent

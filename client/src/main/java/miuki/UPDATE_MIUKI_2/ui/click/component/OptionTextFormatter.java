@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.unmap.INamed;
+import miuki.su.unmap.INamed;
 import org.jetbrains.annotations.Nullable;
 
 public interface OptionTextFormatter<T> {

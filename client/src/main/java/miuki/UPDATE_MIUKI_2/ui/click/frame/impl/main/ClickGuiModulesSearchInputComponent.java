@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesPage;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesPage;
 
 public class ClickGuiModulesSearchInputComponent
 extends LabeledTextInputComponent {

@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.DurabilityValueMode;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.NumericFilterCondition;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.DurabilityValueMode;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.NumericFilterCondition;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class ItemDurabilityFilterCondition
 implements NumericFilterCondition<ItemDurabilityFilterCondition> {

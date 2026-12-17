@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.value.SearchBlockListDropdownLayer;
-import gg.vape.ui.unmap.SearchBlock;
-import gg.vape.unmap.ColorUtil;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.value.SearchBlockListDropdownLayer;
+import miuki.su.ui.unmap.SearchBlock;
+import miuki.su.unmap.ColorUtil;
 
 public class SearchBlockListAddInputComponent
 extends TextInputComponentBase {

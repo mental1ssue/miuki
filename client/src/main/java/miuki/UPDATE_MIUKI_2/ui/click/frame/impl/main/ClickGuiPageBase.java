@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.FrameScrollbarPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiContentPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiPanelBase;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.FrameScrollbarPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiContentPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiPanelBase;
 
 public class ClickGuiPageBase
 extends ClickGuiPanelBase {
@@ -33,7 +33,7 @@ extends ClickGuiPanelBase {
         flowLayoutComponent.setUseExplicitHeight(true);
         flowLayoutComponent.o(width);
         flowLayoutComponent.t(height);
-        flowLayoutComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        flowLayoutComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         flowLayoutComponent.I(true);
         return flowLayoutComponent;
     }
@@ -69,7 +69,7 @@ extends ClickGuiPanelBase {
         clickGuiContentPanel.setUseExplicitWidth(true);
         clickGuiContentPanel.setUseExplicitHeight(true);
         clickGuiContentPanel.o(width);
-        clickGuiContentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        clickGuiContentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         clickGuiContentPanel.setShowDisabledOverlay(false);
         clickGuiContentPanel.t(height);
         return clickGuiContentPanel;
@@ -77,7 +77,7 @@ extends ClickGuiPanelBase {
 
     private ClickGuiContentPanel createHeaderPanel(double width) {
         ClickGuiContentPanel clickGuiContentPanel = new ClickGuiContentPanel(width, 16.0);
-        clickGuiContentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        clickGuiContentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         clickGuiContentPanel.setResponsiveWidthEnabled(true);
         clickGuiContentPanel.setUseExplicitWidth(true);
         clickGuiContentPanel.setUseExplicitHeight(true);
@@ -89,7 +89,7 @@ extends ClickGuiPanelBase {
     public ClickGuiPageBase(double d, double d2, double d3, double d4, String string) {
         super(d, d2);
         this.setShowDisabledOverlay(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.sidebarWidth = d3;
         this.sidebarHeader = this.createHeaderPanel(d3);
         this.titleLabel = this.createTitleLabel(string);
@@ -98,13 +98,13 @@ extends ClickGuiPanelBase {
         this.sidebarContainer = this.createContentPanel(d3, d2 - 10.0);
         this.sidebarContainer.h(this.sidebarHeader, "wrap");
         this.sidebarContainer.h(new SpacerComponent(0.0, 4.0), "wrap");
-        this.sidebarContent = this.createContentPanel(d3, this.sidebarContainer.L() - this.sidebarContainer.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y() - 2.0);
+        this.sidebarContent = this.createContentPanel(d3, this.sidebarContainer.L() - this.sidebarContainer.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y() - 2.0);
         this.sidebarContent.t(this.sidebarContent.L());
         this.sidebarContent.F(FrameScrollbarPlacement.OUTSIDE);
         this.sidebarContent.I(true);
         this.sidebarContainer.h(new PaddedComponent(1.0, 0.0, 0.0, 0.0, this.sidebarContent), "wrap");
         this.addChildren(new PaddedComponent(7.0, 5.0, 10.0, 0.0, this.sidebarContainer));
-        this.mainWidth = this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 20.0 + d4;
+        this.mainWidth = this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 20.0 + d4;
         this.mainContainer = this.createContentPanel(this.mainWidth, d2 - 18.0);
         this.mainContainer.setResponsiveWidthEnabled(true);
         this.mainContent = this.createContentPanel(this.mainContainer.A(), this.mainContainer.L() - 0.1);

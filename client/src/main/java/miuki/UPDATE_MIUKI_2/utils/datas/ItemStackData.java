@@ -1,6 +1,6 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class ItemStackData {
     private boolean processed;

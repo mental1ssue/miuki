@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsViewMode;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsViewMode;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 
 class ClickGuiMacrosSettingsControlPanel

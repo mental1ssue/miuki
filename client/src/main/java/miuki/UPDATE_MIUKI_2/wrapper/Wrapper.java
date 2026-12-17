@@ -1,7 +1,7 @@
-package gg.vape.wrapper;
+package miuki.su.wrapper;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiComponent;
 import java.util.HashMap;
 import java.util.Map;
 

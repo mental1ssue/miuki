@@ -1,9 +1,9 @@
-package gg.vape.module.utility;
+package miuki.su.module.utility;
 
-import gg.vape.Vape;
-import gg.vape.module.Mod;
-import gg.vape.module.UtilityMod;
-import gg.vape.value.BooleanValue;
+import miuki.su.Vape;
+import miuki.su.module.Mod;
+import miuki.su.module.UtilityMod;
+import miuki.su.value.BooleanValue;
 import java.util.ArrayList;
 import java.util.List;
 

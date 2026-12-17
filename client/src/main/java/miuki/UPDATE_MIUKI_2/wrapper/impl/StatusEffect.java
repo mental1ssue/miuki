@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.mappings.MStatusEffect;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.mappings.MStatusEffect;
+import miuki.su.wrapper.Wrapper;
 
 public class StatusEffect
 extends Wrapper {

@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingMemberBuilder;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingMemberBuilder;
 
 public class MappingFieldBuilder
 extends MappingMemberBuilder<MappingFieldBuilder, MappingField> {

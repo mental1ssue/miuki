@@ -1,11 +1,11 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
-import gg.vape.Vape;
-import gg.vape.friend.FriendRequestManager;
-import gg.vape.friend.LocalOnlineFriend;
-import gg.vape.friend.OnlineFriendCache;
-import gg.vape.friend.PartyManager;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.Vape;
+import miuki.su.friend.FriendRequestManager;
+import miuki.su.friend.LocalOnlineFriend;
+import miuki.su.friend.OnlineFriendCache;
+import miuki.su.friend.PartyManager;
+import miuki.su.ui.click.component.GuiComponent;
 
 public class OnlineManager {
     private static GuiComponent[] obfuscationComponents;

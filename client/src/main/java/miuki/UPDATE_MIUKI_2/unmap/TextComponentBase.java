@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.wrapper.impl.ITextComponent;
+import miuki.su.wrapper.impl.ITextComponent;
 
 public class TextComponentBase
 extends ITextComponent {

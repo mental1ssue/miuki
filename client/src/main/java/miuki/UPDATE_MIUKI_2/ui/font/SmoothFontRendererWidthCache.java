@@ -1,6 +1,6 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.util.LinkedHashMap;
 import java.util.Map;
 

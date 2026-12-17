@@ -1,7 +1,7 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventDispatchTrace;
-import gg.vape.utils.TimerUtil;
+import miuki.su.event.EventDispatchTrace;
+import miuki.su.utils.TimerUtil;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 

@@ -1,8 +1,8 @@
-package gg.vape.module.render.animations;
+package miuki.su.module.render.animations;
 
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.render.Animations;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.render.Animations;
 
 public abstract class AnimationsMode
 extends SubModule<Animations> {

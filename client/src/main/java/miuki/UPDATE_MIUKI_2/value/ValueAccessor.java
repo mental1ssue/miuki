@@ -1,6 +1,6 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.Value;
+import miuki.su.value.Value;
 
 public abstract class ValueAccessor<K, T extends Value<K, T>> {
     private final Value<K, T> value;

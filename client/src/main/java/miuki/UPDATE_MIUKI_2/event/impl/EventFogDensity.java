@@ -1,10 +1,10 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.RenderSystem;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.RenderSystem;
 
 public class EventFogDensity
 extends Event {

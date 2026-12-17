@@ -1,22 +1,22 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.inventory.cleaner.CompositeInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatchContext;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderFoundation;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.StringMatchOperator;
-import gg.vape.wrapper.impl.DataComponentMap;
-import gg.vape.wrapper.impl.DataComponents;
-import gg.vape.wrapper.impl.FoodProperties;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemFood;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.inventory.cleaner.CompositeInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatchContext;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderFoundation;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.StringMatchOperator;
+import miuki.su.wrapper.impl.DataComponentMap;
+import miuki.su.wrapper.impl.DataComponents;
+import miuki.su.wrapper.impl.FoodProperties;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemFood;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class FoodInventoryItemMatchers {
     public static final CompositeInventoryItemMatcher ANY_FOOD;

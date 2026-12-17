@@ -1,4 +1,4 @@
-package gg.vape.mapping.access;
+package miuki.su.mapping.access;
 
 public class GeneratedAccessorClassLoader
 extends ClassLoader {

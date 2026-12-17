@@ -1,17 +1,17 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.ModuleDisplayScope;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.frame.CollapsibleFrame;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.OutlinedFrameBase;
-import gg.vape.utils.NameComparator;
+import miuki.su.Vape;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.ModuleDisplayScope;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.frame.CollapsibleFrame;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.OutlinedFrameBase;
+import miuki.su.utils.NameComparator;
 import java.util.ArrayList;
 import java.util.Collections;
 
@@ -120,8 +120,8 @@ implements CollapsibleFrame {
         this.setDisabledOverlayColor(ModuleCategoryFrame.J.i);
         this.K(200.0);
         this.S(100.0);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(fb);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(fb);
         this.s$src$V$1a2f6mi();
         this.setVisible(false);
     }

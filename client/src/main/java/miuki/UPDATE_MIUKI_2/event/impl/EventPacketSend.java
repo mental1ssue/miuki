@@ -1,11 +1,11 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.utils.network.PacketDispatchGuard;
-import gg.vape.utils.network.PacketDispatchMarkerRegistry;
-import gg.vape.wrapper.impl.NetworkManager;
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.utils.network.PacketDispatchGuard;
+import miuki.su.utils.network.PacketDispatchMarkerRegistry;
+import miuki.su.wrapper.impl.NetworkManager;
+import miuki.su.wrapper.impl.Packet;
 
 public class EventPacketSend
 extends Event {

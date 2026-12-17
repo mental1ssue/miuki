@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.LegacyPublicProfile;
-import gg.vape.notification.NotificationType;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
-import gg.vape.value.FriendNameSuggestionProvider;
+import miuki.su.Vape;
+import miuki.su.config.LegacyPublicProfile;
+import miuki.su.notification.NotificationType;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
+import miuki.su.value.FriendNameSuggestionProvider;
 
 public class CompactPublicProfileFilterTokenSelectorComponent
 extends PublicProfileFilterTokenSelectorComponent {

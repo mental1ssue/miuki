@@ -1,4 +1,4 @@
-package gg.vape.module.control;
+package miuki.su.module.control;
 
 public class SecondaryActionControlClaim extends ModuleControlClaim {
     public SecondaryActionControlClaim() {

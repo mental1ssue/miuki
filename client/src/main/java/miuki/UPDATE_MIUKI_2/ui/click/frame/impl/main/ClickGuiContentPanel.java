@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.layout.ClickGuiContentLayout;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.layout.ClickGuiContentLayout;
 
 public class ClickGuiContentPanel
 extends PanelComponent {

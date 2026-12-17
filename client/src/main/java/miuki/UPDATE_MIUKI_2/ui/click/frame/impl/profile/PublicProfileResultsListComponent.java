@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.PagedResultListComponent;
+import miuki.su.ui.click.component.PagedResultListComponent;
 
 public class PublicProfileResultsListComponent
 extends PagedResultListComponent {

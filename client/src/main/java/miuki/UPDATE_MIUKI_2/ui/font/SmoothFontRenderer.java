@@ -1,10 +1,10 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.font.SmoothFontRendererStringCache;
-import gg.vape.ui.font.SmoothFontRendererWidthCache;
-import gg.vape.utils.MutableColor;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.font.SmoothFontRendererStringCache;
+import miuki.su.ui.font.SmoothFontRendererWidthCache;
+import miuki.su.utils.MutableColor;
 import java.awt.Color;
 import java.util.Map;
 

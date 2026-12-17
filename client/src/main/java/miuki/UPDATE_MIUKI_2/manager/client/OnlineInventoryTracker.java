@@ -1,12 +1,12 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
-import gg.vape.friend.OnlineFriendActivityState;
-import gg.vape.friend.activity.ActivityItemStack;
-import gg.vape.friend.activity.ActivityItemStackPayload;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.protocol.ZeusConnectionManager;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.friend.OnlineFriendActivityState;
+import miuki.su.friend.activity.ActivityItemStack;
+import miuki.su.friend.activity.ActivityItemStackPayload;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.protocol.ZeusConnectionManager;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;

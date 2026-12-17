@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.rotation.FixedRotationController;
-import gg.vape.rotation.MouseRotationController;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.rotation.FixedRotationController;
+import miuki.su.rotation.MouseRotationController;
 import java.util.List;
 
 public class BlockPlacementGraphNode {

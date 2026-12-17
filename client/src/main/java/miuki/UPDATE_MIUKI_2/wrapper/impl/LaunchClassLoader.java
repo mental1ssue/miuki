@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MLaunchClassLoader;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MLaunchClassLoader;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.HashMap;
 import java.util.HashSet;

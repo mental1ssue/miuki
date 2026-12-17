@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ITextComponent;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ITextComponent;
 
 public class EventNameFormat
 extends Event {

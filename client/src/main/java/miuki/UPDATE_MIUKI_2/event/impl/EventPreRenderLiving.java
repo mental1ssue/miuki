@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.MatrixStack;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.MatrixStack;
 
 public class EventPreRenderLiving
 extends Event {

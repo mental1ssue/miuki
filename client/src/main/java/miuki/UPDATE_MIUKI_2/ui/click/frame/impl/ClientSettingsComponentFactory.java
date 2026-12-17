@@ -1,46 +1,46 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.config.PublicProfileSettings;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.manager.client.OnlineConnectionState;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.protocol.ZeusConnectionManager;
-import gg.vape.protocol.packet.GroupCreateResponsePacket;
-import gg.vape.protocol.packet.GroupCreateStatus;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.input.BindValueRowComponent;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.ClientSettingsColorValueEditorComponent;
-import gg.vape.ui.click.component.value.ClientSettingsEntityCheckDependentToggleComponent;
-import gg.vape.ui.click.component.value.ClientSettingsPrimaryBooleanToggle;
-import gg.vape.ui.click.component.value.ClientSettingsSecondaryBooleanToggle;
-import gg.vape.ui.click.component.value.ClientSettingsTertiaryBooleanToggle;
-import gg.vape.ui.click.component.value.ClientSettingsThemeBooleanToggle;
-import gg.vape.ui.click.component.value.NumberSliderComponent;
-import gg.vape.ui.click.component.value.PublicProfileModeDropdownComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.text.SuffixTextTruncationIndexCache;
-import gg.vape.ui.click.text.TextTruncationIndexCache;
-import gg.vape.ui.font.FontManager;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.ui.theme.ThemeColors;
-import gg.vape.utils.render.ItemIconRenderer;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.I18n;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Potion;
-import gg.vape.wrapper.impl.StatusEffect;
+import miuki.su.Vape;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.config.PublicProfileSettings;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.manager.client.OnlineConnectionState;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.protocol.ZeusConnectionManager;
+import miuki.su.protocol.packet.GroupCreateResponsePacket;
+import miuki.su.protocol.packet.GroupCreateStatus;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.input.BindValueRowComponent;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.ClientSettingsColorValueEditorComponent;
+import miuki.su.ui.click.component.value.ClientSettingsEntityCheckDependentToggleComponent;
+import miuki.su.ui.click.component.value.ClientSettingsPrimaryBooleanToggle;
+import miuki.su.ui.click.component.value.ClientSettingsSecondaryBooleanToggle;
+import miuki.su.ui.click.component.value.ClientSettingsTertiaryBooleanToggle;
+import miuki.su.ui.click.component.value.ClientSettingsThemeBooleanToggle;
+import miuki.su.ui.click.component.value.NumberSliderComponent;
+import miuki.su.ui.click.component.value.PublicProfileModeDropdownComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.text.SuffixTextTruncationIndexCache;
+import miuki.su.ui.click.text.TextTruncationIndexCache;
+import miuki.su.ui.font.FontManager;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.ui.theme.ThemeColors;
+import miuki.su.utils.render.ItemIconRenderer;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.I18n;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Potion;
+import miuki.su.wrapper.impl.StatusEffect;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -91,7 +91,7 @@ public final class ClientSettingsComponentFactory {
         return null;
     }
 
-    public static List<GuiComponent> M(ThemeColors themeColors, gg.vape.config.ClientSettings clientSettings, ClientSettings clientSettings2, boolean bl) {
+    public static List<GuiComponent> M(ThemeColors themeColors, miuki.su.config.ClientSettings clientSettings, ClientSettings clientSettings2, boolean bl) {
         ArrayList<GuiComponent> arrayList = new ArrayList<GuiComponent>();
         ClientSettingsColorValueEditorComponent clientSettingsColorValueEditorComponent = new ClientSettingsColorValueEditorComponent(clientSettings.guiColor);
         arrayList.add(clientSettingsColorValueEditorComponent);
@@ -201,7 +201,7 @@ public final class ClientSettingsComponentFactory {
     private ClientSettingsComponentFactory() {
     }
 
-    public static Map<ThemeComponentGroupKey, GuiComponent[]> d(ThemeColors themeColors, gg.vape.config.ClientSettings clientSettings, ClientSettings clientSettings2, boolean bl) {
+    public static Map<ThemeComponentGroupKey, GuiComponent[]> d(ThemeColors themeColors, miuki.su.config.ClientSettings clientSettings, ClientSettings clientSettings2, boolean bl) {
         PublicProfileSettings publicProfileSettings = Vape.INSTANCE.getPublicProfileSettings();
         LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]> linkedHashMap = new LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]>();
         linkedHashMap.put(new ThemeComponentGroupKey("General", null), new GuiComponent[]{new BooleanToggleComponent(clientSettings2.multiKeybinding), new BooleanToggleComponent(publicProfileSettings.autoSave), new BooleanToggleComponent(OnlineConnectionManager.INSTANCE.getGlobalSettingsController().getCacheData()), new PublicProfileModeDropdownComponent(publicProfileSettings.language), new ClientSettingsActionButtonRowComponent("Reset current profile", ClientSettingsComponentFactory::lambda$createSubmenuComponents$13).w("This will set your current profile to the default settings of Vape")});

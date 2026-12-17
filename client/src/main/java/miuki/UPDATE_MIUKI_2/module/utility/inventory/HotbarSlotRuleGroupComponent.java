@@ -1,22 +1,22 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import func.skidline.RectData;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.HotbarSlotRule;
-import gg.vape.module.utility.inventory.HotbarSlotRuleEditorComponent;
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ItemIconRenderer;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.HotbarSlotRule;
+import miuki.su.module.utility.inventory.HotbarSlotRuleEditorComponent;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ItemIconRenderer;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.List;
 
 public class HotbarSlotRuleGroupComponent

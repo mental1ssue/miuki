@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.frame.impl.online.OnlineConnectionSettingsFrame;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.frame.impl.online.OnlineConnectionSettingsFrame;
 import java.awt.Point;
 
 public class OnlineConnectionBackdropMouseListener

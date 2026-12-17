@@ -1,7 +1,7 @@
-package gg.vape.module.render.proj;
+package miuki.su.module.render.proj;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.proj.Projectile;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.proj.Projectile;
 import java.awt.Color;
 import java.util.Collections;
 import java.util.HashSet;

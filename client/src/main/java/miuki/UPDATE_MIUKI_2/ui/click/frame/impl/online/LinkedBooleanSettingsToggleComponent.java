@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineAccountSettingsPageComponent;
-import gg.vape.value.BooleanValue;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineAccountSettingsPageComponent;
+import miuki.su.value.BooleanValue;
 
 public class LinkedBooleanSettingsToggleComponent
 extends BooleanToggleComponent {

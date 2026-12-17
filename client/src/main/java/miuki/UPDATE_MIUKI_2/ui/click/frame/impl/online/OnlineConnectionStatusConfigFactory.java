@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
-import gg.vape.ui.click.frame.impl.online.OnlineAccountSettingsPageComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
+import miuki.su.ui.click.frame.impl.online.OnlineAccountSettingsPageComponent;
 
 public final class OnlineConnectionStatusConfigFactory {
     private static void b(PanelComponent panelComponent) {

@@ -1,9 +1,9 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
 
 public class SelfDestruct
 extends Mod {

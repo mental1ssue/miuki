@@ -1,7 +1,7 @@
-package gg.vape.module.blatant.autoanchor;
+package miuki.su.module.blatant.autoanchor;
 
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.EnumFacing;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.EnumFacing;
 
 public class AnchorBlockHitTarget {
     private final BlockPos hitPos;

@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.HotbarSlotRule;
-import gg.vape.module.utility.inventory.HotbarSlotRuleAddButton;
-import gg.vape.module.utility.inventory.HotbarSlotRuleGroupComponent;
-import gg.vape.module.utility.inventory.HotbarSlotRuleGroupSelectClickHandler;
-import gg.vape.module.utility.inventory.HotbarSlotRuleValue;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.module.utility.inventory.HotbarSlotRule;
+import miuki.su.module.utility.inventory.HotbarSlotRuleAddButton;
+import miuki.su.module.utility.inventory.HotbarSlotRuleGroupComponent;
+import miuki.su.module.utility.inventory.HotbarSlotRuleGroupSelectClickHandler;
+import miuki.su.module.utility.inventory.HotbarSlotRuleValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
 import java.util.ArrayList;
 import java.util.List;
 

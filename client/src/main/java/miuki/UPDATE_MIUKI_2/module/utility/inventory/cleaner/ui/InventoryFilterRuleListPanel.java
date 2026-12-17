@@ -1,22 +1,22 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.ItemInventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerPopupFrame;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemInventoryFilterRuleRow;
-import gg.vape.ui.click.component.FilledSpacerComponent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TwoButtonConfirmationPopupComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.AnchoredPopupFrame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.ScrollableFrameComponent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.ItemInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerPopupFrame;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemInventoryFilterRuleRow;
+import miuki.su.ui.click.component.FilledSpacerComponent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TwoButtonConfirmationPopupComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.AnchoredPopupFrame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.ScrollableFrameComponent;
 import java.awt.Color;
 import java.util.ArrayList;
 
@@ -60,7 +60,7 @@ extends ScrollableFrameComponent {
         this.titleLabel.Y(8.0);
         this.h(this.titleLabel, "widthwrap");
         this.clearAllPanel = new PanelComponent(50.0, 4.0);
-        this.clearAllPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.clearAllPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.clearAllPanel.setShowDisabledOverlay(false);
         this.clearAllPanel.h(new SpacerComponent(3.0, 0.0), new Object[0]);
         this.clearAllPanel.h(new FilledSpacerComponent(1.0, 8.0, InventoryFilterRuleListPanel.J.y), new Object[0]);
@@ -143,7 +143,7 @@ extends ScrollableFrameComponent {
         AnchoredPopupFrame anchoredPopupFrame = ClientSettings.createPopup(this.clearAllLabel, twoButtonConfirmationPopupComponent, AnchoredPopupFrame.class);
         anchoredPopupFrame.m(4.0);
         anchoredPopupFrame.r(false);
-        anchoredPopupFrame.q(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), anchoredPopupFrame);
+        anchoredPopupFrame.q(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), anchoredPopupFrame);
         twoButtonConfirmationPopupComponent.getConfirmButton().addClickListener(() -> this.onClearAllConfirmed(inventoryCleanerProfile, anchoredPopupFrame));
         twoButtonConfirmationPopupComponent.getCancelButton().addClickListener(() -> InventoryFilterRuleListPanel.onClearAllCancelled(anchoredPopupFrame));
     }

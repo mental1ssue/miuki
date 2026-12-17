@@ -1,9 +1,9 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventHandlerInvoker;
-import gg.vape.event.EventListenerRegistration;
-import gg.vape.event.EventPriority;
-import gg.vape.event.IEvent;
+import miuki.su.event.EventHandlerInvoker;
+import miuki.su.event.EventListenerRegistration;
+import miuki.su.event.EventPriority;
+import miuki.su.event.IEvent;
 
 public class EventHandlerEntry {
     private final EventPriority priority;

@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.ModuleCategoryFrameHeader;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.ModuleCategoryFrameHeader;
 
 public class ModuleCategoryFrameHeaderSearchLabelClickHandler
 implements GuiClickListener {

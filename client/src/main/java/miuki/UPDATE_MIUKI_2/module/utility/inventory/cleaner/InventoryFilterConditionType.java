@@ -1,20 +1,20 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.cleaner.AttackDamageFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.DisplayNameFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.EnchantmentFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.ItemDurabilityFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.ItemNameFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.LoreFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.MaterialFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.PotionEffectFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.QuantityFilterCondition;
-import gg.vape.unmap.INamed;
+import miuki.su.module.utility.inventory.cleaner.AttackDamageFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.DisplayNameFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.EnchantmentFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.ItemDurabilityFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.ItemNameFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.LoreFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.MaterialFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.PotionEffectFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.QuantityFilterCondition;
+import miuki.su.unmap.INamed;
 import java.util.function.Function;
 import java.util.function.Supplier;
-import gg.vape.module.utility.inventory.cleaner.DescribedOption;
+import miuki.su.module.utility.inventory.cleaner.DescribedOption;
 
 public enum InventoryFilterConditionType
 implements INamed,

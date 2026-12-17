@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.GlStateManager;
 import org.lwjgl.opengl.GL11;
 
 public class GlCapabilityState {

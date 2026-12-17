@@ -1,16 +1,16 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.UseEntityPacketBridge;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.UseEntityPacketBridge;
+import miuki.su.wrapper.impl.Vec3;
 
 public class HitBoxes
 extends Mod {

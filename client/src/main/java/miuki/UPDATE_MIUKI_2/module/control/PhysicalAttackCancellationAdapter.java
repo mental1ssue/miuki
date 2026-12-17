@@ -1,6 +1,6 @@
-package gg.vape.module.control;
+package miuki.su.module.control;
 
-import gg.vape.event.impl.EventKeyInputBase;
+import miuki.su.event.impl.EventKeyInputBase;
 
 public class PhysicalAttackCancellationAdapter
 implements AttackCancellationAdapter {

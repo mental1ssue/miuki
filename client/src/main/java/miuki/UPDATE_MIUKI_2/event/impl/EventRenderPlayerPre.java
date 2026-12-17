@@ -1,11 +1,11 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.MatrixStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderPlayer;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.MatrixStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderPlayer;
 
 public class EventRenderPlayerPre
 extends Event {

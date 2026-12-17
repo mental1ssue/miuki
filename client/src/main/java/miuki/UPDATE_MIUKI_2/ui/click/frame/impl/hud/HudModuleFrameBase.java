@@ -1,26 +1,26 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
 import com.google.gson.JsonObject;
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.component.AnimatedIconButtonComponent;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.hud.AnchoredHudModuleConfigFrame;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.ui.click.frame.impl.hud.HudModuleFrameBaseCloseClickHandler;
-import gg.vape.ui.click.frame.impl.hud.HudModuleFrameCloseClickHandler;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.component.AnimatedIconButtonComponent;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.hud.AnchoredHudModuleConfigFrame;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.ui.click.frame.impl.hud.HudModuleFrameBaseCloseClickHandler;
+import miuki.su.ui.click.frame.impl.hud.HudModuleFrameCloseClickHandler;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class HudModuleFrameBase

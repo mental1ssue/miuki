@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MRenderLivingBase;
+import miuki.su.mapping.mappings.MRenderLivingBase;
 
 import java.nio.FloatBuffer;
 import java.util.List;

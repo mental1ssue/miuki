@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.utils.Vec3d;
+import miuki.su.utils.Vec3d;
 
 public class EntityMotionDeviationUtil {
     public static final double LEGACY_DEVIATION_THRESHOLD = 2.6;

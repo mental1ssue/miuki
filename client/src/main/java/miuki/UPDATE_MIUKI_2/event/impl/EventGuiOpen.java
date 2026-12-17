@@ -1,14 +1,14 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.wrapper.impl.GuiScreen;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.wrapper.impl.GuiScreen;
 
 public class EventGuiOpen
 extends Event {

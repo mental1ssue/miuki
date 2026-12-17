@@ -1,4 +1,4 @@
-package gg.vape.module.render.search;
+package miuki.su.module.render.search;
 
 public class SearchBlockRenderEntry {
     private int blockId;

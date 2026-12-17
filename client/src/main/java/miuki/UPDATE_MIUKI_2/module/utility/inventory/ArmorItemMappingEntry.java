@@ -1,7 +1,7 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.utility.armorswitch.ArmorMaterialType;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.utility.armorswitch.ArmorMaterialType;
 import org.jetbrains.annotations.Nullable;
 
 /** Item mapping enriched with the armor material resolved for the item. */

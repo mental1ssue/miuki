@@ -1,14 +1,14 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ModeValue;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ModeValue;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.WorldClient;
 
 public class WeatherChangerHudModule
 extends HudModule {

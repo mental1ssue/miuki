@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.CollapsibleFrame;
-import gg.vape.ui.click.frame.Frame;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.CollapsibleFrame;
+import miuki.su.ui.click.frame.Frame;
 import org.jetbrains.annotations.Nullable;
 
 public class PopupFrame
@@ -51,7 +51,7 @@ extends Frame {
 
     public PopupFrame(GuiComponent guiComponent, GuiComponent guiComponent2) {
         this.FM = guiComponent;
-        this.Fm = this.FV = guiComponent.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa();
+        this.Fm = this.FV = guiComponent.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa();
         while (this.Fm instanceof PopupFrame) {
             this.Fm = ((PopupFrame)this.Fm).Q$src$Lgg_vape_ui_click_frame_Frame_$1y8ivjg();
         }

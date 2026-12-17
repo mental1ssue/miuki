@@ -1,7 +1,7 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.GpuVendor;
+import miuki.su.Vape;
+import miuki.su.utils.render.GpuVendor;
 import org.lwjgl.opengl.GL11;
 
 public class OpenGlDeviceInfo {

@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.impl.profile.ProfilePublishEditorPanel;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.impl.profile.ProfilePublishEditorPanel;
 import java.awt.Point;
 
 public class ProfilePublishEditorBooleanToggleClickHandler

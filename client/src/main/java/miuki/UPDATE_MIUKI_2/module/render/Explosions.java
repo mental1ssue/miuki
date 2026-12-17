@@ -1,17 +1,17 @@
-package gg.vape.module.render;
+package miuki.su.module.render;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventRender3D;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.render.pearl.PearlEspEnderPearlEntityWrapper;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.RenderUtil;
-import gg.vape.utils.render.glu.GluSphere;
-import gg.vape.value.BooleanValue;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderManager;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventRender3D;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.render.pearl.PearlEspEnderPearlEntityWrapper;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.RenderUtil;
+import miuki.su.utils.render.glu.GluSphere;
+import miuki.su.value.BooleanValue;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderManager;
 import org.lwjgl.opengl.GL11;
 
 public class Explosions

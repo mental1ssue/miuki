@@ -1,15 +1,15 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventBus;
-import gg.vape.event.ICancelableEvent;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.EntityRenderer;
-import gg.vape.wrapper.impl.FontRenderer;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.GuiScreen;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderManager;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.EventBus;
+import miuki.su.event.ICancelableEvent;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.EntityRenderer;
+import miuki.su.wrapper.impl.FontRenderer;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.GuiScreen;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderManager;
+import miuki.su.wrapper.impl.WorldClient;
 
 public abstract class Event
 implements ICancelableEvent {

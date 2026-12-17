@@ -1,4 +1,4 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
 public enum MouseButtonActionState {
     NONE,

@@ -1,11 +1,11 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
 
 public class AntiFML
 extends Mod {

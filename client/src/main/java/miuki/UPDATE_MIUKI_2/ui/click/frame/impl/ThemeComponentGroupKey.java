@@ -1,4 +1,4 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
 import java.util.Objects;
 import org.jetbrains.annotations.Nullable;

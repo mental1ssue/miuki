@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class ScaledResolution {
     private final double scaledHeight;

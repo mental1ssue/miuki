@@ -1,4 +1,4 @@
-package gg.vape.module.control;
+package miuki.su.module.control;
 
 public class PrimaryActionControlClaim extends ModuleControlClaim {
     public PrimaryActionControlClaim() {

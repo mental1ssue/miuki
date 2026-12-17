@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.gui.WrappedTextComponent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.gui.WrappedTextComponent;
 import java.awt.Color;
 import java.util.List;
 
@@ -42,7 +42,7 @@ extends PanelComponent {
         this.setShowDisabledOverlay(false);
         this.togglePanel.setShowDisabledOverlay(false);
         this.contentLayout.setShowDisabledOverlay(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.togglePanel.h(this.toggleLabel, new Object[0]);
         this.addChildren(this.togglePanel, this.contentLayout);
         this.toggleLabel.setFontScale(0.8);

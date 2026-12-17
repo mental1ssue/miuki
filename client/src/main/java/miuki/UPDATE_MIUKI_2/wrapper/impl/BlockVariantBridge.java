@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.Block;
+import miuki.su.wrapper.impl.Block;
 
 public class BlockVariantBridge
 extends Block {

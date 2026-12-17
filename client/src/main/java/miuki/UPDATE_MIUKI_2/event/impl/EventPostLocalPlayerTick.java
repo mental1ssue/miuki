@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventLocalPlayerTickBase;
+import miuki.su.event.impl.EventLocalPlayerTickBase;
 
 public class EventPostLocalPlayerTick
 extends EventLocalPlayerTickBase {

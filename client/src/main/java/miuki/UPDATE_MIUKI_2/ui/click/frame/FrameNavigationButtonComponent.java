@@ -1,14 +1,14 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameNavigationButtonClickListener;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameNavigationButtonClickListener;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 
 public class FrameNavigationButtonComponent

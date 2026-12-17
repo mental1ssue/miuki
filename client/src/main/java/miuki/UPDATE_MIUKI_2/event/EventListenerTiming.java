@@ -1,6 +1,6 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventListenerRegistration;
+import miuki.su.event.EventListenerRegistration;
 
 public class EventListenerTiming {
     private final long startNanos;

@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.component.GuiRefreshListener;
-import gg.vape.ui.click.frame.impl.ModuleSearchFrameHeader;
+import miuki.su.ui.click.component.GuiRefreshListener;
+import miuki.su.ui.click.frame.impl.ModuleSearchFrameHeader;
 
 public class ModuleSearchFrameHeaderRefreshListener
 implements GuiRefreshListener {

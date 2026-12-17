@@ -1,13 +1,13 @@
-package gg.vape.module.debug.rotation;
+package miuki.su.module.debug.rotation;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.rotation.RotationAngles;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.Vec3d;
-import gg.vape.wrapper.impl.C03PacketPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.rotation.RotationAngles;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.Vec3d;
+import miuki.su.wrapper.impl.C03PacketPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
 
 public class RotationDebugSample {
     private final int id;

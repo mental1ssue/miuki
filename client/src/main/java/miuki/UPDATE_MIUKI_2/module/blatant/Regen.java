@@ -1,13 +1,13 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.C03PacketPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.C03PacketPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class Regen
 extends Mod {

@@ -1,6 +1,6 @@
-package gg.vape.module.utility.invcleaner;
+package miuki.su.module.utility.invcleaner;
 
-import gg.vape.utils.datas.ItemStackData;
+import miuki.su.utils.datas.ItemStackData;
 import java.util.Comparator;
 
 public class ItemDataComparator

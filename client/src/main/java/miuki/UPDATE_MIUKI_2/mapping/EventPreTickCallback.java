@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.InsertedTickCallbackBase;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.InsertedTickCallbackBase;
 
 public class EventPreTickCallback
 extends InsertedTickCallbackBase {

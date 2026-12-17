@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.value.ColorChannelType;
+import miuki.su.ui.click.component.value.ColorChannelType;
 
 class ColorChannelTypeSwitchMap {
     static final int[] CHANNEL_CASES = new int[ColorChannelType.values().length];

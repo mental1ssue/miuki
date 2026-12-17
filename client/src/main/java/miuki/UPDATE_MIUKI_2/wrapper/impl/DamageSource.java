@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEnumCreatureAttribute;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MEnumCreatureAttribute;
+import miuki.su.wrapper.Wrapper;
 
 public class DamageSource
 extends Wrapper {

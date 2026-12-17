@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MGuiScreen;
-import gg.vape.module.none.ClientSettings;
+import miuki.su.mapping.mappings.MGuiScreen;
+import miuki.su.module.none.ClientSettings;
 
 public class GuiScreen
 extends Screen {

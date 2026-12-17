@@ -1,18 +1,18 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostAttack;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.rotation.RotationManager;
-import gg.vape.ui.click.frame.impl.hud.ReachDisplayHudFrame;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostAttack;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.rotation.RotationManager;
+import miuki.su.ui.click.frame.impl.hud.ReachDisplayHudFrame;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.Vec3;
 
 public class ReachDisplayHudModule
 extends HudModule {

@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSearchKeyHandler;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSelectorFrame;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSearchKeyHandler;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSelectorFrame;
 
 public class HudModuleSearchBox
 extends GuiComponent {

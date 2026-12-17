@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.module.utility.inventory.HotbarSlotRuleSlotSelectClickHandler;
-import gg.vape.module.utility.inventory.ItemStackIconButtonComponent;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.module.utility.inventory.HotbarSlotRuleSlotSelectClickHandler;
+import miuki.su.module.utility.inventory.ItemStackIconButtonComponent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
 import java.util.ArrayList;
 import java.util.List;
 

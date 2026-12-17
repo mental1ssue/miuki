@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.shader.ShaderProgram;
+import miuki.su.utils.render.shader.ShaderProgram;
 
 public class LegacyFontShaderProgram
 extends ShaderProgram {

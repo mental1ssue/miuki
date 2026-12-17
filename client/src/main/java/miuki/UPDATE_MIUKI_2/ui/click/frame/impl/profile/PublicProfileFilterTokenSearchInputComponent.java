@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
 import java.util.stream.Collectors;
 
 public class PublicProfileFilterTokenSearchInputComponent

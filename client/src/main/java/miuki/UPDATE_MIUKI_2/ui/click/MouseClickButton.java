@@ -1,4 +1,4 @@
-package gg.vape.ui.click;
+package miuki.su.ui.click;
 
 
 public enum MouseClickButton {

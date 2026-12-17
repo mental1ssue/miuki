@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MTextComponentString;
+import miuki.su.mapping.mappings.MTextComponentString;
 
 public class TextComponentString
 extends ITextComponent {

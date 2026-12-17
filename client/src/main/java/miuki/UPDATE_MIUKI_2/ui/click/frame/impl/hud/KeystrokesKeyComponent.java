@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.frame.impl.hud.KeystrokesHudFrame;
-import gg.vape.wrapper.impl.KeyBinding;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.frame.impl.hud.KeystrokesHudFrame;
+import miuki.su.wrapper.impl.KeyBinding;
 import java.awt.Color;
 
 class KeystrokesKeyComponent {

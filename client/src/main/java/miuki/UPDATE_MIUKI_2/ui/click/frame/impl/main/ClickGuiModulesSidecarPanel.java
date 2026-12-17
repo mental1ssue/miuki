@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.IconShape;
-import gg.vape.ui.click.component.ShapeIconComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesSidecarPrimaryMouseListener;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesSidecarSecondaryMouseListener;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.IconShape;
+import miuki.su.ui.click.component.ShapeIconComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesSidecarPrimaryMouseListener;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesSidecarSecondaryMouseListener;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
 import java.util.function.Supplier;
 import org.jetbrains.annotations.Nullable;
 

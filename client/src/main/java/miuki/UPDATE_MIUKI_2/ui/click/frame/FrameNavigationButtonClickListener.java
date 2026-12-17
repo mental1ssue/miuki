@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.FrameNavigationButtonComponent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.FrameNavigationButtonComponent;
 
 class FrameNavigationButtonClickListener
 implements GuiClickListener {

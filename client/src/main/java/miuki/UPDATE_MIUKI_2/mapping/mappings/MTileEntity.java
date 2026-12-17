@@ -1,11 +1,11 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.mappings.MTileEntityMobSpawner;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.TileEntity;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.mappings.MTileEntityMobSpawner;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.TileEntity;
 
 public class MTileEntity
 extends Mapping {

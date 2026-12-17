@@ -1,8 +1,8 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventRenderTickBase;
-import gg.vape.utils.render.shader.ShaderProgram;
-import gg.vape.wrapper.impl.DeltaTracker;
+import miuki.su.event.impl.EventRenderTickBase;
+import miuki.su.utils.render.shader.ShaderProgram;
+import miuki.su.wrapper.impl.DeltaTracker;
 
 public class EventPreRenderTick
 extends EventRenderTickBase {

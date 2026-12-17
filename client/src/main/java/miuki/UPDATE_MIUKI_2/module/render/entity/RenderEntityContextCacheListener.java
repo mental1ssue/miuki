@@ -1,17 +1,17 @@
-package gg.vape.module.render.entity;
+package miuki.su.module.render.entity;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventWorldChange;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.entity.RenderEntityContext;
-import gg.vape.module.render.entity.RenderEntityContextCache;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventWorldChange;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.entity.RenderEntityContext;
+import miuki.su.module.render.entity.RenderEntityContextCache;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.WorldClient;
 import java.util.LinkedHashSet;
 
 public class RenderEntityContextCacheListener

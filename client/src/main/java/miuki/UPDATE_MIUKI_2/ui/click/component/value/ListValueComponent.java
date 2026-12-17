@@ -1,27 +1,27 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.value.AbstractListValueComponent;
-import gg.vape.ui.click.component.value.ListValueDropdownLayer;
-import gg.vape.ui.click.component.value.ListValueOptionsPanel;
-import gg.vape.ui.click.component.value.ValueComponentMode;
-import gg.vape.ui.click.frame.AnchoredPopupFrame;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesSidecarPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ListValue;
-import gg.vape.value.ToggleableListEntry;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.value.AbstractListValueComponent;
+import miuki.su.ui.click.component.value.ListValueDropdownLayer;
+import miuki.su.ui.click.component.value.ListValueOptionsPanel;
+import miuki.su.ui.click.component.value.ValueComponentMode;
+import miuki.su.ui.click.frame.AnchoredPopupFrame;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesSidecarPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ListValue;
+import miuki.su.value.ToggleableListEntry;
 import java.awt.Color;
 import java.util.List;
 
@@ -66,7 +66,7 @@ extends AbstractListValueComponent {
 
     private void openEditor() {
         Frame frame;
-        if (this.getParentFrameComponent() != null && (frame = this.getParentFrameComponent().L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa()) instanceof ClickGuiMainFrame) {
+        if (this.getParentFrameComponent() != null && (frame = this.getParentFrameComponent().l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa()) instanceof ClickGuiMainFrame) {
             ClickGuiMainFrame clickGuiMainFrame = (ClickGuiMainFrame)frame;
             ClickGuiModulesSidecarPanel clickGuiModulesSidecarPanel = new ClickGuiModulesSidecarPanel(null);
             clickGuiModulesSidecarPanel.setFavoriteVisible(false);
@@ -272,7 +272,7 @@ extends AbstractListValueComponent {
     }
 
     private boolean hasSingleBooleanParentEntry() {
-        if (!(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa() instanceof ClickGuiMainFrame)) {
+        if (!(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa() instanceof ClickGuiMainFrame)) {
             return false;
         }
         if (!(this.listValue.getParent() instanceof BooleanValue)) {

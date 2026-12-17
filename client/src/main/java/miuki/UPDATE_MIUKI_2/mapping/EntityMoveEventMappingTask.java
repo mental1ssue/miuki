@@ -1,13 +1,13 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventPostMove;
-import gg.vape.event.impl.EventPreMove;
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventPostMove;
+import miuki.su.event.impl.EventPreMove;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class EntityMoveEventMappingTask
 extends JavassistMappingTask {

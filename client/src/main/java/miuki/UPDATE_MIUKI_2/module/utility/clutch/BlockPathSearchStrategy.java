@@ -1,6 +1,6 @@
-package gg.vape.module.utility.clutch;
+package miuki.su.module.utility.clutch;
 
-import gg.vape.utils.datas.BlockData;
+import miuki.su.utils.datas.BlockData;
 import java.util.Vector;
 
 public interface BlockPathSearchStrategy<T> {

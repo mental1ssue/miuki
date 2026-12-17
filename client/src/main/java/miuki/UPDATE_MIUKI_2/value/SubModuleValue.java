@@ -1,8 +1,8 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.unmap.ModeOption;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.unmap.ModeOption;
 
 public class SubModuleValue<T extends SubModule>
 extends ModeOption {

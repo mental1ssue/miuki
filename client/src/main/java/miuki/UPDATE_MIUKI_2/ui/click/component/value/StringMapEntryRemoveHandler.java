@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.value.StringMapEntryComponent;
-import gg.vape.ui.click.component.value.StringMapValueComponent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.value.StringMapEntryComponent;
+import miuki.su.ui.click.component.value.StringMapValueComponent;
 
 class StringMapEntryRemoveHandler
 implements GuiClickListener {

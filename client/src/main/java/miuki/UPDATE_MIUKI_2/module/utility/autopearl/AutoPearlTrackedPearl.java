@@ -1,16 +1,16 @@
-package gg.vape.module.utility.autopearl;
+package miuki.su.module.utility.autopearl;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.autopearl.AutoPearlRotationController;
-import gg.vape.utils.BlockUtil;
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.EntityEnderPearl;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.RayTraceResult_type;
-import gg.vape.wrapper.impl.Vec3;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.autopearl.AutoPearlRotationController;
+import miuki.su.utils.BlockUtil;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.EntityEnderPearl;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.RayTraceResult_type;
+import miuki.su.wrapper.impl.Vec3;
+import miuki.su.wrapper.impl.WorldClient;
 import org.jetbrains.annotations.Nullable;
 
 public class AutoPearlTrackedPearl {

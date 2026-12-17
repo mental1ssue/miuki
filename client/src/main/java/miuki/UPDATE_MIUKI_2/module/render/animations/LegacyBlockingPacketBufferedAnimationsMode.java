@@ -1,30 +1,30 @@
-package gg.vape.module.render.animations;
+package miuki.su.module.render.animations;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventTickBase;
-import gg.vape.input.InputEventDispatcher;
-import gg.vape.input.KeyBindingInputState;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Mod;
-import gg.vape.combat.AttackPacketTimingTracker;
-import gg.vape.module.control.PrimaryActionControlClaim;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.module.render.Animations;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.network.PacketDispatchGuard;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.CPacketPlayerDigging;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.NetHandlerPlayClientImpl;
-import gg.vape.wrapper.impl.NetworkManager;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.PlayerDiggingAction;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventTickBase;
+import miuki.su.input.InputEventDispatcher;
+import miuki.su.input.KeyBindingInputState;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Mod;
+import miuki.su.combat.AttackPacketTimingTracker;
+import miuki.su.module.control.PrimaryActionControlClaim;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.module.render.Animations;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.network.PacketDispatchGuard;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.CPacketPlayerDigging;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.NetHandlerPlayClientImpl;
+import miuki.su.wrapper.impl.NetworkManager;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.PlayerDiggingAction;
 import java.util.LinkedList;
 import java.util.Queue;
 
@@ -50,7 +50,7 @@ extends AnimationsMode {
         }
         if (this.findTarget() != null) {
             boolean shouldBlock = this.isHoldingSword();
-            if (((Animations)this.getParent()).requiresMouseDown() && !gg.vape.config.ClientSettings.isUseItemButtonDown()) {
+            if (((Animations)this.getParent()).requiresMouseDown() && !miuki.su.config.ClientSettings.isUseItemButtonDown()) {
                 shouldBlock = false;
             }
             if (event.getThePlayer().c$src$I$15a9iwo() > AttackPacketTimingTracker.INSTANCE.getExpectedHurtTimeTicks() + 1) {
@@ -79,7 +79,7 @@ extends AnimationsMode {
             }
             return;
         }
-        if (this.isHoldingSword() && ((Animations)this.getParent()).requiresMouseDown() && ((Animations)this.getParent()).ignoreManualBlock.getEffectiveValue().booleanValue() && !this.bufferingPackets && gg.vape.config.ClientSettings.isUseItemButtonDown() && Minecraft.thePlayer().o$src$Z$1iprrmi()) {
+        if (this.isHoldingSword() && ((Animations)this.getParent()).requiresMouseDown() && ((Animations)this.getParent()).ignoreManualBlock.getEffectiveValue().booleanValue() && !this.bufferingPackets && miuki.su.config.ClientSettings.isUseItemButtonDown() && Minecraft.thePlayer().o$src$Z$1iprrmi()) {
             KeyBindingInputState.sendRightButtonUp();
             this.blocking = false;
             this.blockCycleCompleted = false;

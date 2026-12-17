@@ -1,47 +1,47 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.api.PagedResult;
-import gg.vape.config.Profile;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.config.PublicProfile;
-import gg.vape.config.PublicProfileReview;
-import gg.vape.config.PublicProfileReviewDisplayType;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.manager.client.PublicProfileManager;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.sync.RemoteProfileData;
-import gg.vape.ui.click.component.ActionButtonGroupComponent;
-import gg.vape.ui.click.component.CenteredGlyphComponent;
-import gg.vape.ui.click.component.CollapsiblePanelComponent;
-import gg.vape.ui.click.component.ConfirmationDialogComponent;
-import gg.vape.ui.click.component.DualTextLabelRowComponent;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.PagedResultListComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SkeletonPlaceholderComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TwoLineTextDisplayComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileDateFormatUtil;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileReviewComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileReviewComposerComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileSnapshotPanelBase;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileUserAvatarComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
-import gg.vape.ui.click.layout.WrappingFlowLayout;
-import gg.vape.utils.ClipboardUtil;
+import miuki.su.Vape;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.api.PagedResult;
+import miuki.su.config.Profile;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.config.PublicProfile;
+import miuki.su.config.PublicProfileReview;
+import miuki.su.config.PublicProfileReviewDisplayType;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.manager.client.PublicProfileManager;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.sync.RemoteProfileData;
+import miuki.su.ui.click.component.ActionButtonGroupComponent;
+import miuki.su.ui.click.component.CenteredGlyphComponent;
+import miuki.su.ui.click.component.CollapsiblePanelComponent;
+import miuki.su.ui.click.component.ConfirmationDialogComponent;
+import miuki.su.ui.click.component.DualTextLabelRowComponent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.PagedResultListComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SkeletonPlaceholderComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TwoLineTextDisplayComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileDateFormatUtil;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileReviewComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileReviewComposerComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileSnapshotPanelBase;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileUserAvatarComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.ui.click.layout.WrappingFlowLayout;
+import miuki.su.utils.ClipboardUtil;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
@@ -86,7 +86,7 @@ extends PublicProfileSnapshotPanelBase {
         this.getClass();
         double d2 = d - 5.0;
         PanelComponent panelComponent2 = new PanelComponent(d2, 12.0);
-        panelComponent2.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent2.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent2.setShowDisabledOverlay(false);
         this.gg.h(panelComponent2, new Object[0]);
         SimpleTextLabelComponent simpleTextLabelComponent = new SimpleTextLabelComponent("Details", 0.9);
@@ -105,7 +105,7 @@ extends PublicProfileSnapshotPanelBase {
         collapsiblePanelComponent.getContentLayout().h(new SpacerComponent(0.0, 6.0), new Object[0]);
         collapsiblePanelComponent.getContentLayout().h(simpleTextLabelComponent2, new Object[0]);
         PanelComponent panelComponent3 = new PanelComponent(d2, 10.0);
-        panelComponent3.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().Q(true);
+        panelComponent3.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().Q(true);
         panelComponent3.setShowDisabledOverlay(false);
         SimpleTextLabelComponent simpleTextLabelComponent3 = new SimpleTextLabelComponent("Share code: " + this.publicProfile.getUppercaseShareCode(), 0.8);
         simpleTextLabelComponent3.Y(8.0);
@@ -124,7 +124,7 @@ extends PublicProfileSnapshotPanelBase {
         this.gg.h(flowLayoutComponent, new Object[0]);
         if (!this.publicProfile.getTags().isEmpty()) {
             panelComponent = new PanelComponent(d2, 12.0);
-            panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+            panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
             panelComponent.setShowDisabledOverlay(false);
             this.gg.h(panelComponent, new Object[0]);
             for (String stringArray2 : this.publicProfile.getTags()) {
@@ -134,7 +134,7 @@ extends PublicProfileSnapshotPanelBase {
         }
         this.gg.h(new SpacerComponent(0.0, 5.0), new Object[0]);
         panelComponent = new PanelComponent(d2, 40.0);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.setShowDisabledOverlay(false);
         this.gg.h(panelComponent, new Object[0]);
         String[] stringArray3 = new String[]{"Positive reviews", "Last updated", "Downloads"};
@@ -152,7 +152,7 @@ extends PublicProfileSnapshotPanelBase {
         this.reviewsList = new PagedResultListComponent(d2, 50.0, 2);
         this.reviewsList.setLoadThreshold(6);
         this.reviewsList.N(new WrappingFlowLayout(this.reviewsList));
-        this.reviewsList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.reviewsList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.reviewsList.setShowDisabledOverlay(false);
         this.reviewsList.N(false);
         this.reviewsList.setScrollContainer(this.gg);
@@ -206,7 +206,7 @@ extends PublicProfileSnapshotPanelBase {
         this.getClass();
         PanelComponent panelComponent = new PanelComponent(d - (double)(5.0f * 2.0f), this.getRightPanel().L());
         panelComponent.setShowDisabledOverlay(false);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.getRightPanel().h(panelComponent, new Object[0]);
         panelComponent.h(new SkeletonPlaceholderComponent(30.0, 10.0), new Object[0]);
         panelComponent.h(new SpacerComponent(0.0, 2.0), new Object[0]);
@@ -236,7 +236,7 @@ extends PublicProfileSnapshotPanelBase {
     private void setupFooter() {
         Object object;
         this.s$src$V$1l7a8uk();
-        this.gb.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.gb.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.gb.h(new SpacerComponent(0.0, 8.0), "wrap");
         this.gb.h(new SpacerComponent(5.0, 0.0), new Object[0]);
         if (OnlineConnectionManager.INSTANCE.isCurrentUser(this.publicProfile.getOwner())) {
@@ -399,14 +399,14 @@ extends PublicProfileSnapshotPanelBase {
         }
         if (this.publicProfile.getViewerReview() != null) {
             if (this.publicProfile.getViewerReview().isLiked() == positive) {
-                ConfirmationDialogComponent.showStandard(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to delete your review?", "Delete", "newtrash", this::deleteOwnReview);
+                ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to delete your review?", "Delete", "newtrash", this::deleteOwnReview);
             } else {
-                ConfirmationDialogComponent.showStandard(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to change your review?", "Confirm", "reset_circle", () -> this.changeOwnReview(positive));
+                ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to change your review?", "Confirm", "reset_circle", () -> this.changeOwnReview(positive));
             }
             return;
         }
         this.s$src$V$1l7a8uk();
-        this.gb.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.gb.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.gb.h(new SpacerComponent(0.0, 8.0), "wrap");
         this.gb.h(new SpacerComponent(5.0, 0.0), new Object[0]);
         PublicProfileReviewComposerComponent publicProfileReviewComposerComponent = new PublicProfileReviewComposerComponent(this.publicProfile, positive, this.publicProfile.getViewerReview() != null, this::setupFooter, this::rebuildReviews);
@@ -435,12 +435,12 @@ extends PublicProfileSnapshotPanelBase {
     private void rebuildReviews() {
         this.reviewsList.removeMarkedChildren();
         PanelComponent panelComponent = new PanelComponent(this.reviewsList.A(), 8.0);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.setShowDisabledOverlay(false);
         this.reviewsList.h(panelComponent, new Object[0]);
         panelComponent.h(new DualTextLabelRowComponent("Reviews", String.valueOf(this.publicProfile.getReviewCount()), 8.0, 0.8), new Object[0]);
         PanelComponent panelComponent2 = new PanelComponent(65.0, panelComponent.L());
-        panelComponent2.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent2.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent2.setShowDisabledOverlay(false);
         panelComponent.h(panelComponent2, "alignright");
         SimpleTextLabelComponent simpleTextLabelComponent = new SimpleTextLabelComponent(this.publicProfile.getApprovalPercentage() + "% positive reviews", 0.8, PublicProfileListingDetailsPanel.J.B);
@@ -456,7 +456,7 @@ extends PublicProfileSnapshotPanelBase {
             this.reviewsList.h(new PublicProfileReviewComponent(this.publicProfile, publicProfileReview2, this.reviewsList.A(), PublicProfileReviewDisplayType.OTHER), new Object[0]);
             this.reviewsList.h(new SpacerComponent(0.0, 2.0), new Object[0]);
         }
-        this.reviewsList.setExplicitHeight(this.reviewsList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y());
+        this.reviewsList.setExplicitHeight(this.reviewsList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y());
         this.reviewsList.t(this.reviewsList.getExplicitHeight());
         this.updateVoteButtonColors();
     }

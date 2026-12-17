@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
 import com.google.gson.JsonObject;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemSplashPotion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.PotionEffect;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemSplashPotion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.PotionEffect;
 import java.util.List;
 
 public class HotbarSlotRule {

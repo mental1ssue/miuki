@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.utils.RotationUtil;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.World;
+import miuki.su.utils.RotationUtil;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.World;
 
 public class InventoryActionGuard {
     protected int remainingCooldownTicks;

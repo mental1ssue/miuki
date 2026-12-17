@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
 
 @Deprecated
 public class DeprecatedNoopMappingTask

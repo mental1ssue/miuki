@@ -1,14 +1,14 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.input.KeyboardInput;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.ThreadBoundExecutor;
-import gg.vape.utils.render.shader.ShaderProgram;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.input.KeyboardInput;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.ThreadBoundExecutor;
+import miuki.su.utils.render.shader.ShaderProgram;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class EventTickBase
 extends Event {
@@ -45,14 +45,14 @@ extends Event {
     public boolean fire() {
         try {
             if (Vape.INSTANCE.isTickActionPending()) {
-                gg.vape.module.none.ClientSettings.INSTANCE.openGui();
+                miuki.su.module.none.ClientSettings.INSTANCE.openGui();
                 Vape.INSTANCE.setPendingTickAction(false);
             }
             if (Minecraft.theWorld().isNotNull()) {
                 ClientSettings.pendingSanityReset = true;
             }
             if ((KeyboardInput.isKeyDown(163) || KeyboardInput.isKeyDown(162) || KeyboardInput.isKeyDown(161)) && KeyboardInput.isKeyDown(36) && this instanceof EventPostTick && Minecraft.currentScreen().isNull()) {
-                Vape.INSTANCE.getModManager().getMod(gg.vape.module.none.ClientSettings.class).toggle();
+                Vape.INSTANCE.getModManager().getMod(miuki.su.module.none.ClientSettings.class).toggle();
             }
             ShaderProgram.setCurrentProgramId(-1);
         }

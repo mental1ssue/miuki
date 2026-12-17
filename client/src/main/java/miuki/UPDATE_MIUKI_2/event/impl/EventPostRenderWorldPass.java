@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventRenderWorldPassBase;
+import miuki.su.event.impl.EventRenderWorldPassBase;
 
 public class EventPostRenderWorldPass
 extends EventRenderWorldPassBase {

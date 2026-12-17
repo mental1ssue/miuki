@@ -1,4 +1,4 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
 public class FishingRodMacro extends ItemMacro {
     private static final String ITEM_NAME = "fishing rod";

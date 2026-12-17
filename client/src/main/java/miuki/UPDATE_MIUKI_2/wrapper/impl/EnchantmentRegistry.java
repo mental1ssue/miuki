@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.EnchantmentRegistryLookup;
+import miuki.su.wrapper.impl.EnchantmentRegistryLookup;
 
 public class EnchantmentRegistry
 extends EnchantmentRegistryLookup {

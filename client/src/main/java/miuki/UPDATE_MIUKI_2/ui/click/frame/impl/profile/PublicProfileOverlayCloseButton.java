@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.AnimatedTextButtonComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayPanelBase;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.AnimatedTextButtonComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayPanelBase;
 
 public class PublicProfileOverlayCloseButton
 extends AnimatedTextButtonComponent {

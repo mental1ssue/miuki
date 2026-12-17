@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import org.jetbrains.annotations.Nullable;
 
 public class InventoryCleanerClickableRowComponentBase

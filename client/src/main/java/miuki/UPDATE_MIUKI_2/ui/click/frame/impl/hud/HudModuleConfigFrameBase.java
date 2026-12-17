@@ -1,26 +1,26 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.input.KeyboardInput;
-import gg.vape.module.MinecraftVersionConstraint;
-import gg.vape.module.Mod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.AnimatedIconButtonComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.value.ValueComponentFactory;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.utils.render.BlurRegionRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.Value;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.ScaledResolution;
+import miuki.su.Vape;
+import miuki.su.input.KeyboardInput;
+import miuki.su.module.MinecraftVersionConstraint;
+import miuki.su.module.Mod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.AnimatedIconButtonComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.value.ValueComponentFactory;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.utils.render.BlurRegionRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.Value;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.ScaledResolution;
 import java.awt.Color;
 
 public abstract class HudModuleConfigFrameBase<T extends HudModule>
@@ -164,8 +164,8 @@ extends HudModuleFrameBase {
         this.N(true);
         this.setVisible(false);
         this.setDisabledOverlayColor(HudModuleConfigFrameBase.J.t);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.renderBackgroundSetting = BooleanValue.create(this.module, "Render background", true);
         ((Mod)this.module).P(this.renderBackgroundSetting, new MinecraftVersionConstraint[0]);
         this.initializeEditorControls();

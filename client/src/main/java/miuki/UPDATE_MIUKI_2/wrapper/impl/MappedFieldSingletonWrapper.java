@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.mapping.mappings.MMappedFieldSingletonWrapper;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.Vape;
+import miuki.su.mapping.mappings.MMappedFieldSingletonWrapper;
+import miuki.su.wrapper.Wrapper;
 
 public class MappedFieldSingletonWrapper
 extends Wrapper {

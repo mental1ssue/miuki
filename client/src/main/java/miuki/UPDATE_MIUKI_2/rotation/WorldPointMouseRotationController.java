@@ -1,10 +1,10 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.rotation.MouseRotationController;
-import gg.vape.rotation.WorldPointRotationTarget;
-import gg.vape.utils.RotationUtil;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.rotation.MouseRotationController;
+import miuki.su.rotation.WorldPointRotationTarget;
+import miuki.su.utils.RotationUtil;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Vec3;
 
 public class WorldPointMouseRotationController
 extends MouseRotationController

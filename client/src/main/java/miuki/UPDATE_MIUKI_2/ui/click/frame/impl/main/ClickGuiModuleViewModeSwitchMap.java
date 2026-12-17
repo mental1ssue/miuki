@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.frame.impl.main.ClickGuiModuleViewMode;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModuleViewMode;
 
 public class ClickGuiModuleViewModeSwitchMap {
     public static final int[] C = new int[ClickGuiModuleViewMode.values().length];

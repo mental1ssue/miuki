@@ -1,4 +1,4 @@
-package gg.vape.inventory;
+package miuki.su.inventory;
 
 public enum InventoryClickAction {
     MOVE,

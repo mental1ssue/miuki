@@ -1,4 +1,4 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
 public class SleepUtil {
     public static void sleep(long millis) {

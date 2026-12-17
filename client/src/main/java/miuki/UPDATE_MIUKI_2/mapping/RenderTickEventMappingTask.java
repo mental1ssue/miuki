@@ -1,15 +1,15 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.asm.ITramsformNode;
-import gg.vape.asm.helper.DescUtils;
-import gg.vape.asm.helper.TypedIndexedLocal;
-import gg.vape.asm.transform.ClassTransformer;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.asm.ITramsformNode;
+import miuki.su.asm.helper.DescUtils;
+import miuki.su.asm.helper.TypedIndexedLocal;
+import miuki.su.asm.transform.ClassTransformer;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class RenderTickEventMappingTask
 extends ClassTransformer {

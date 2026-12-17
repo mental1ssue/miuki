@@ -1,4 +1,4 @@
-package gg.vape.module.world.cheststeal;
+package miuki.su.module.world.cheststeal;
 
 public class ChestStealSlotScore {
     private double score;

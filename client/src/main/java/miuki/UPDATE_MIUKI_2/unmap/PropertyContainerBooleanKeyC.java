@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.PropertyKey;
+import miuki.su.unmap.PropertyKey;
 
 public final class PropertyContainerBooleanKeyC
 extends PropertyKey<Boolean> {

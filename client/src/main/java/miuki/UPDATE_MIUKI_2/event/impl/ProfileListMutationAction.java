@@ -1,4 +1,4 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
 public enum ProfileListMutationAction {
     ADD,

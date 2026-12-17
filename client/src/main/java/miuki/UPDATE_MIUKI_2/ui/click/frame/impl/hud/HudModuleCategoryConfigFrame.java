@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.render.hud.HudModuleCategoryEntry;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.module.render.hud.HudModuleCategoryEntry;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
 
 public class HudModuleCategoryConfigFrame
 extends HudModuleConfigFrameBase {

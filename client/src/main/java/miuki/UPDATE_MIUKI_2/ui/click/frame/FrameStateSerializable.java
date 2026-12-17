@@ -1,4 +1,4 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
 import com.google.gson.JsonObject;
 

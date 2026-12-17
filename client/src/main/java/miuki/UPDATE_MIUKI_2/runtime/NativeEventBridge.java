@@ -1,6 +1,6 @@
-package gg.vape.runtime;
+package miuki.su.runtime;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 
 public class NativeEventBridge {
     public static void reg(Class<?> eventClass, int eventId) {

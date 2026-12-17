@@ -1,29 +1,29 @@
-package gg.vape.module.utility;
+package miuki.su.module.utility;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.UtilityMod;
-import gg.vape.module.utility.armorswitch.ArmorMaterialType;
-import gg.vape.unmap.ModeOption;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.Container;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Slot;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.UtilityMod;
+import miuki.su.module.utility.armorswitch.ArmorMaterialType;
+import miuki.su.unmap.ModeOption;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.Container;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Slot;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import gg.vape.module.utility.inventory.ArmorItemMappingEntry;
+import miuki.su.module.utility.inventory.ArmorItemMappingEntry;
 
 public class ArmorSwitch
 extends UtilityMod {

@@ -1,13 +1,13 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.config.Profile;
-import gg.vape.event.EventListeners;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.module.Mod;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.KeyBinding;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.config.Profile;
+import miuki.su.event.EventListeners;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.module.Mod;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.KeyBinding;
 
 public class EventMouseButton
 extends EventKeyInputBase {

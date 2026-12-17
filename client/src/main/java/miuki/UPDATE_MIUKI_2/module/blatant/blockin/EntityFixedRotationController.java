@@ -1,10 +1,10 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.module.blatant.BlockIn;
-import gg.vape.rotation.FixedRotationController;
-import gg.vape.rotation.PlayerMouseRotationApplier;
-import gg.vape.rotation.RotationAngles;
-import gg.vape.wrapper.impl.EntityPlayer;
+import miuki.su.module.blatant.BlockIn;
+import miuki.su.rotation.FixedRotationController;
+import miuki.su.rotation.PlayerMouseRotationApplier;
+import miuki.su.rotation.RotationAngles;
+import miuki.su.wrapper.impl.EntityPlayer;
 
 public class EntityFixedRotationController
 extends FixedRotationController {

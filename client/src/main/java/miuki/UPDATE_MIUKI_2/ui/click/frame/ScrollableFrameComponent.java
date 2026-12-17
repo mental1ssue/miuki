@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.layout.WrappingFlowLayout;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.layout.WrappingFlowLayout;
 import org.jetbrains.annotations.Nullable;
 
 public class ScrollableFrameComponent
@@ -35,7 +35,7 @@ extends FrameComponent {
 
     @Override
     public double x() {
-        double d = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C();
+        double d = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C();
         Double d2 = this.qE;
         if (d2 != null) {
             return Math.min(this.u$src$D$ba5a9m(), Math.max(d2, d));
@@ -51,7 +51,7 @@ extends FrameComponent {
     public ScrollableFrameComponent(double d) {
         this.qP.o(d);
         this.N(this.qP);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(eb);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(eb);
     }
 
     public double u$src$D$ba5a9m() {
@@ -65,7 +65,7 @@ extends FrameComponent {
     }
 
     private double R$src$D$aqwhhz() {
-        double d = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        double d = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         Double d2 = this.qb;
         if (d2 != null) {
             return Math.max(d2, d);

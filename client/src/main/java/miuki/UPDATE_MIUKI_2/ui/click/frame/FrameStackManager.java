@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.PopupFrame;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;

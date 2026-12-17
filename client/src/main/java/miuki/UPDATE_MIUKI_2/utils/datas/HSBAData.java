@@ -1,6 +1,6 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
-import gg.vape.utils.datas.HSBData;
+import miuki.su.utils.datas.HSBData;
 import java.awt.Color;
 
 public class HSBAData

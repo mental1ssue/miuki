@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.input.ClientSettingsSearchInputComponent;
-import gg.vape.ui.click.component.input.ModuleSearchInputComponent;
-import gg.vape.ui.click.frame.CloseableFrameHeaderComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeaderInputChangeListener;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeaderManualSyncClickHandler;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeaderSearchFocusClickHandler;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeaderSettingsToggleClickHandler;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.value.ModuleNameSuggestionProvider;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.input.ClientSettingsSearchInputComponent;
+import miuki.su.ui.click.component.input.ModuleSearchInputComponent;
+import miuki.su.ui.click.frame.CloseableFrameHeaderComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeaderInputChangeListener;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeaderManualSyncClickHandler;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeaderSearchFocusClickHandler;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeaderSettingsToggleClickHandler;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.value.ModuleNameSuggestionProvider;
 import java.awt.Color;
 
 public class ClientSettingsSearchFrameHeader

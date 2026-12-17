@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MVec3I;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MVec3I;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.Wrapper;
 
 public class Vec3i
 extends Wrapper {

@@ -1,4 +1,4 @@
-package gg.vape.value;
+package miuki.su.value;
 
 public interface ToggleableListEntry {
     public void toggleEnabled();

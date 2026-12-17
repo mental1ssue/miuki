@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.module.blatant.BlockIn;
-import gg.vape.rotation.ThresholdFixedRotationController;
-import gg.vape.wrapper.impl.EntityPlayerSP;
+import miuki.su.module.blatant.BlockIn;
+import miuki.su.rotation.ThresholdFixedRotationController;
+import miuki.su.wrapper.impl.EntityPlayerSP;
 
 public class BlockInThresholdRotationController
 extends ThresholdFixedRotationController {

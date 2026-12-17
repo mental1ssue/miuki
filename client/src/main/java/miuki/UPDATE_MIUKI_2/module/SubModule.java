@@ -1,7 +1,7 @@
-package gg.vape.module;
+package miuki.su.module;
 
-import gg.vape.event.IEvent;
-import gg.vape.value.SubModuleValue;
+import miuki.su.event.IEvent;
+import miuki.su.value.SubModuleValue;
 import java.util.function.Predicate;
 
 public class SubModule<T extends Mod>

@@ -1,4 +1,4 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;

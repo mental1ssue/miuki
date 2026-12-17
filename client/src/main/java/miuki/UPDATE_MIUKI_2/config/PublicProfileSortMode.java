@@ -1,4 +1,4 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import java.util.Arrays;
 import java.util.List;

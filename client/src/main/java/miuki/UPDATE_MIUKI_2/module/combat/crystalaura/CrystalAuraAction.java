@@ -1,4 +1,4 @@
-package gg.vape.module.combat.crystalaura;
+package miuki.su.module.combat.crystalaura;
 
 public enum CrystalAuraAction {
     PLACING_OBSIDIAN,

@@ -1,18 +1,18 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.account.MinecraftSessionWrapper;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.impl.SessionSpoofApplyButtonComponent;
-import gg.vape.ui.click.frame.impl.SessionSpoofApplyClickHandler;
-import gg.vape.ui.click.frame.impl.SessionSpoofUsernameInputComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.account.MinecraftSessionWrapper;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.impl.SessionSpoofApplyButtonComponent;
+import miuki.su.ui.click.frame.impl.SessionSpoofApplyClickHandler;
+import miuki.su.ui.click.frame.impl.SessionSpoofUsernameInputComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class SessionSpoofFrame
@@ -46,10 +46,10 @@ extends Frame {
         this.nR = new SessionSpoofApplyButtonComponent(this, "Reset", 0.9, SessionSpoofFrame.J.m, SessionSpoofFrame.J.l);
         this.o(150.0);
         this.Y(56.0);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().t(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().U(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().t(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().U(false);
         this.Y(false);
         this.setVisible(true);
         this.L(false, true);

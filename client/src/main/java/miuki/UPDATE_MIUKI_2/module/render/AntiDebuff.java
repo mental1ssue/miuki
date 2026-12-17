@@ -1,19 +1,19 @@
-package gg.vape.module.render;
+package miuki.su.module.render;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.event.impl.EventPotionEffectCheck;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.BooleanValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Potion;
-import gg.vape.wrapper.impl.PotionEffect;
-import gg.vape.wrapper.impl.PotionEntry;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.event.impl.EventPotionEffectCheck;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.BooleanValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Potion;
+import miuki.su.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.PotionEntry;
+import miuki.su.wrapper.impl.PotionRegistry;
 
 public class AntiDebuff
 extends Mod {

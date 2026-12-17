@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.module.utility.AutoHotbar;
-import gg.vape.wrapper.impl.Slot;
+import miuki.su.config.ClientSettings;
+import miuki.su.module.utility.AutoHotbar;
+import miuki.su.wrapper.impl.Slot;
 import java.util.Comparator;
 
 public class InventoryManagerSecondaryItemScoreComparator

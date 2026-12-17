@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MMatrix4fTransformVariantBridge;
+import miuki.su.mapping.mappings.MMatrix4fTransformVariantBridge;
 
 public class Matrix4fTransformBridge
 extends Matrix4f {

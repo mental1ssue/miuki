@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.profile.ProfilesSettingsFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.profile.ProfilesSettingsFrame;
 
 public class ProfilesShowAllRowsClickHandler
 implements GuiClickListener {

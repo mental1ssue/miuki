@@ -1,6 +1,6 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.GuiComponent;
 
 public abstract class InventoryFilterRuleRowBase
 extends GuiComponent {

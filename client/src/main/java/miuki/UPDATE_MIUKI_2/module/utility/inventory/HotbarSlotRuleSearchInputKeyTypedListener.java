@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemSearchComponent;
-import gg.vape.ui.click.component.GuiKeyTypedListener;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemSearchComponent;
+import miuki.su.ui.click.component.GuiKeyTypedListener;
 
 public class HotbarSlotRuleSearchInputKeyTypedListener
 implements GuiKeyTypedListener {

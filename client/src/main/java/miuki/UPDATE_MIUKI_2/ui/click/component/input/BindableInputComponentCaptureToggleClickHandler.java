@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.input.BindableInputComponent;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.input.BindableInputComponent;
 
 class BindableInputComponentCaptureToggleClickHandler
 implements GuiClickListener {

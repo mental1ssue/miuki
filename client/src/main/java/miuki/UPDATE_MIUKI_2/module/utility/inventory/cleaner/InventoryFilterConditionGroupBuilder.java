@@ -1,7 +1,7 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
 import java.util.ArrayList;
 import java.util.List;
 

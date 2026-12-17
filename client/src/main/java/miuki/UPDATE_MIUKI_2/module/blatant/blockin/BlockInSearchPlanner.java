@@ -1,10 +1,10 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.module.blatant.BlockIn;
-import gg.vape.module.utility.clutch.BlockPathSearchStrategy;
-import gg.vape.module.utility.clutch.PlacementTarget;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.EnumFacing;
+import miuki.su.module.blatant.BlockIn;
+import miuki.su.module.utility.clutch.BlockPathSearchStrategy;
+import miuki.su.module.utility.clutch.PlacementTarget;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.EnumFacing;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;

@@ -1,8 +1,8 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GlScissorRect;
-import gg.vape.utils.render.OpenGlBackend;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GlScissorRect;
+import miuki.su.utils.render.OpenGlBackend;
 import org.lwjgl.opengl.GL11;
 
 public class BufferedOpenGlBackend

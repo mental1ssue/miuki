@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterPresetData;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterPresetData;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.List;
 
 public abstract class AbstractInventoryFilterPreset

@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
 import func.skidline.RectData;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.render.RenderUtils;
 
 public abstract class SliderComponentBase
 extends GuiComponent {

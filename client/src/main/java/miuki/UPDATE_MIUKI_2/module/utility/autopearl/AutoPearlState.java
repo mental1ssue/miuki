@@ -1,4 +1,4 @@
-package gg.vape.module.utility.autopearl;
+package miuki.su.module.utility.autopearl;
 
 public enum AutoPearlState {
     ACQUIRING_PEARL,

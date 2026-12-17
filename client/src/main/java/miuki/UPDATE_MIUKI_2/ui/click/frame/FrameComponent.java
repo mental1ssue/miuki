@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.input.MouseInput;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.FrameScrollbarPlacement;
-import gg.vape.ui.click.layout.ComponentLayout;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.Util;
+import miuki.su.Vape;
+import miuki.su.input.MouseInput;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.FrameScrollbarPlacement;
+import miuki.su.ui.click.layout.ComponentLayout;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.Util;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
@@ -64,7 +64,7 @@ extends GuiComponent {
     public void T(double d) {
         for (GuiComponent guiComponent : this.f()) {
             if (guiComponent instanceof FrameHeaderComponent) continue;
-            guiComponent.S(this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().m().get(guiComponent).W() + d);
+            guiComponent.S(this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().m().get(guiComponent).W() + d);
         }
     }
 
@@ -113,8 +113,8 @@ extends GuiComponent {
             this.F(bl);
             return;
         }
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().L();
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().p();
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().L();
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().p();
         this.D$src$V$htqy5s();
         if (this.NS) {
             this.W(this.J$src$D$hx1pag());
@@ -226,7 +226,7 @@ extends GuiComponent {
     public void F() {
     }
 
-    public ComponentLayout l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij() {
+    public ComponentLayout l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij() {
         return this.NI;
     }
 
@@ -248,7 +248,7 @@ extends GuiComponent {
     }
 
     private void D$src$V$htqy5s() {
-        this.NS = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y() >= this.K && this.NU;
+        this.NS = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y() >= this.K && this.NU;
     }
 
     public void w(boolean bl) {
@@ -268,7 +268,7 @@ extends GuiComponent {
             this.Nk = false;
             return;
         }
-        double d = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        double d = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         MousePosition mousePosition = RenderUtils.h();
         double d2 = mousePosition.H - this.NA.H;
         this.NA = mousePosition;
@@ -406,7 +406,7 @@ extends GuiComponent {
     }
 
     public void b(double d) {
-        double d2 = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        double d2 = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         if (this.NK) {
             if (d < 0.0) {
                 d = 0.0;
@@ -432,7 +432,7 @@ extends GuiComponent {
         this.b = d;
         for (GuiComponent guiComponent : this.f()) {
             if (guiComponent instanceof FrameHeaderComponent) continue;
-            double d3 = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().m().get(guiComponent).W();
+            double d3 = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().m().get(guiComponent).W();
             double d4 = d3 + d;
             guiComponent.S(d4);
         }
@@ -508,7 +508,7 @@ extends GuiComponent {
     }
 
     private boolean M$src$Z$hyp3lh() {
-        double d = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y() - this.K;
+        double d = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y() - this.K;
         if (d <= 0.0) {
             return false;
         }
@@ -621,14 +621,14 @@ extends GuiComponent {
                 if (this.NK) {
                     double d6 = this.Ni == FrameScrollbarPlacement.INSIDE ? 3.0 : 0.0;
                     d4 = this.N5 != null ? this.N5.L() : 0.0;
-                    d3 = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+                    d3 = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
                     d2 = (this.K - d4) / d3 * this.K;
                     d = this.n() + this.K - d2 - this.b / d3 * (this.K - d4);
                     this.No = new RectData(this.G$src$D$1b2f02a() + this.A() - d6, d, 2.0, d2);
                     this.NH = new RectData(this.G$src$D$1b2f02a() + this.A() - d6, this.n() + d4, 2.0, this.K - d4);
                 } else {
                     double d7 = this.N5 != null ? this.N5.L() : 0.0;
-                    d4 = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+                    d4 = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
                     d3 = this.n() + d7 - this.b / d4 * (this.K - d7);
                     d2 = (this.K - d7) / d4 * this.K;
                     d = this.Ni == FrameScrollbarPlacement.INSIDE ? 3.0 : 0.0;
@@ -675,7 +675,7 @@ extends GuiComponent {
     }
 
     public void W(double d) {
-        double d2 = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        double d2 = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         if (ClientSettings.activeComponent != null || d2 < this.K || !this.NU) {
             // empty if block
         }

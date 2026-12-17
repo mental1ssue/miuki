@@ -1,7 +1,7 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.Value;
-import gg.vape.value.ValueDisplayNameMode;
+import miuki.su.value.Value;
+import miuki.su.value.ValueDisplayNameMode;
 
 public class ValueDisplayDescriptor {
     private final Value<?, ?> value;

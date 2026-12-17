@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.frame.ToggleableFrameHeaderComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfilesHeaderApplyPendingProfileClickHandler;
-import gg.vape.ui.click.frame.impl.profile.ProfilesHeaderShowActiveRowsClickHandler;
-import gg.vape.ui.click.frame.impl.profile.ProfilesHeaderShowAllRowsClickHandler;
-import gg.vape.ui.click.frame.impl.profile.ProfilesSettingsFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.frame.ToggleableFrameHeaderComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfilesHeaderApplyPendingProfileClickHandler;
+import miuki.su.ui.click.frame.impl.profile.ProfilesHeaderShowActiveRowsClickHandler;
+import miuki.su.ui.click.frame.impl.profile.ProfilesHeaderShowAllRowsClickHandler;
+import miuki.su.ui.click.frame.impl.profile.ProfilesSettingsFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 public class ProfilesSettingsHeaderComponent
@@ -41,7 +41,7 @@ extends ToggleableFrameHeaderComponent {
         SmoothFontRenderer font = this.getFontRenderer(0.9);
         if (this.profilesFrame.getActivePopup() != null) {
             this.Y(false);
-            this.L$src$Lgg_vape_ui_click_component_IconButtonComponent_$1i7gwfq().setVisible(false);
+            this.l$src$Lmiuki_su_ui_click_component_IconButtonComponent_$1i7gwfq().setVisible(false);
             this.editHiddenProfilesButton.setVisible(false);
             this.doneButton.setVisible(false);
             this.backButton.setOverrideColor(ProfilesSettingsHeaderComponent.J.A);
@@ -54,7 +54,7 @@ extends ToggleableFrameHeaderComponent {
         this.Y(true);
         this.backButton.setVisible(false);
         if (this.profilesFrame.isShowingAllProfiles()) {
-            this.L$src$Lgg_vape_ui_click_component_IconButtonComponent_$1i7gwfq().setVisible(false);
+            this.l$src$Lmiuki_su_ui_click_component_IconButtonComponent_$1i7gwfq().setVisible(false);
             this.profilesFrame.closePopupAndDiscardDraft();
             this.editHiddenProfilesButton.setVisible(false);
             this.doneButton.setVisible(true);
@@ -63,7 +63,7 @@ extends ToggleableFrameHeaderComponent {
             this.doneButton.S(this.n());
             this.doneButton.Y(this.L());
         } else {
-            this.L$src$Lgg_vape_ui_click_component_IconButtonComponent_$1i7gwfq().setVisible(true);
+            this.l$src$Lmiuki_su_ui_click_component_IconButtonComponent_$1i7gwfq().setVisible(true);
             this.doneButton.setVisible(false);
             this.editHiddenProfilesButton.setVisible(true);
             this.editHiddenProfilesButton.setOverrideColor((Color)null);

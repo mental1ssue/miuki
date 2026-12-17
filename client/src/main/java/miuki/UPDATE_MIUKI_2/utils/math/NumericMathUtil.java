@@ -1,6 +1,6 @@
-package gg.vape.utils.math;
+package miuki.su.utils.math;
 
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.wrapper.impl.Vec3;
 import java.util.function.Consumer;
 
 public class NumericMathUtil {

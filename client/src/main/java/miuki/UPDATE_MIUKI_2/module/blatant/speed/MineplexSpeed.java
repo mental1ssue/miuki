@@ -1,13 +1,13 @@
-package gg.vape.module.blatant.speed;
+package miuki.su.module.blatant.speed;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreMove;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.blatant.Speed;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreMove;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.blatant.Speed;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PotionRegistry;
 
 public class MineplexSpeed
 extends SubModule<Speed> {

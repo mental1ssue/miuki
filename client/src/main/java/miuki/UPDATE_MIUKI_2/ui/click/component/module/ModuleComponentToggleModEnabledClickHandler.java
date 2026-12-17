@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component.module;
+package miuki.su.ui.click.component.module;
 
-import gg.vape.module.Mod;
-import gg.vape.ui.click.component.GuiClickListener;
+import miuki.su.module.Mod;
+import miuki.su.ui.click.component.GuiClickListener;
 
 class ModuleComponentToggleModEnabledClickHandler
 implements GuiClickListener {

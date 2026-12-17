@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.config.Profile;
-import gg.vape.event.EventListeners;
-import gg.vape.event.IEvent;
-import gg.vape.event.impl.ProfileListMutationAction;
+import miuki.su.config.Profile;
+import miuki.su.event.EventListeners;
+import miuki.su.event.IEvent;
+import miuki.su.event.impl.ProfileListMutationAction;
 
 public class ProfileListMutationEvent
 implements IEvent {

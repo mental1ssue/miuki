@@ -1,16 +1,16 @@
-package gg.vape.ui.notification;
+package miuki.su.ui.notification;
 
 import func.skidline.RectData;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.gui.WrappedTextComponent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.notification.NotificationMessage;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.gui.WrappedTextComponent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.notification.NotificationMessage;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
 import java.awt.Color;
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;

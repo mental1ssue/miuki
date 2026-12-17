@@ -1,20 +1,20 @@
-package gg.vape.module.utility;
+package miuki.su.module.utility;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.module.UtilityMod;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.rotation.FixedRotationController;
-import gg.vape.rotation.RotationControlClaim;
-import gg.vape.rotation.RotationManager;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.InventoryPlayer;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.module.UtilityMod;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.rotation.FixedRotationController;
+import miuki.su.rotation.RotationControlClaim;
+import miuki.su.rotation.RotationManager;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.InventoryPlayer;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class WindCharge
 extends UtilityMod {

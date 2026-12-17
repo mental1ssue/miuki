@@ -1,6 +1,6 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.unmap.INamed;
+import miuki.su.unmap.INamed;
 import java.util.Arrays;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

@@ -1,6 +1,6 @@
-package gg.vape.module.render.proj;
+package miuki.su.module.render.proj;
 
-import gg.vape.wrapper.impl.EntityEnderPearl;
+import miuki.su.wrapper.impl.EntityEnderPearl;
 import java.awt.Color;
 
 public interface IProjectile {

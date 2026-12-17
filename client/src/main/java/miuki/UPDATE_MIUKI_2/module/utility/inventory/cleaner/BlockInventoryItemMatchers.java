@@ -1,16 +1,16 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.inventory.cleaner.ClassInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatchContext;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
-import gg.vape.module.utility.inventory.cleaner.InventoryMatcherListMode;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.StringMatchOperator;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.inventory.cleaner.ClassInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatchContext;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
+import miuki.su.module.utility.inventory.cleaner.InventoryMatcherListMode;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.StringMatchOperator;
 import java.util.Map;
 
 public class BlockInventoryItemMatchers {

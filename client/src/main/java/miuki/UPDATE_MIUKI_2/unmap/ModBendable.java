@@ -1,8 +1,8 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.input.BindActivationMode;
-import gg.vape.module.Mod;
+import miuki.su.config.ClientSettings;
+import miuki.su.input.BindActivationMode;
+import miuki.su.module.Mod;
 
 public class ModBendable
 extends Bendable {

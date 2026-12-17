@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.Vape;
-import gg.vape.friend.ui.UsernameEditorPanel;
-import gg.vape.notification.NotificationType;
-import gg.vape.ui.click.component.input.DebouncedTextInputComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineAccountSettingsPageComponent;
+import miuki.su.Vape;
+import miuki.su.friend.ui.UsernameEditorPanel;
+import miuki.su.notification.NotificationType;
+import miuki.su.ui.click.component.input.DebouncedTextInputComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineAccountSettingsPageComponent;
 
 public class OnlineAccountSettingsTextInputComponent
 extends DebouncedTextInputComponent {

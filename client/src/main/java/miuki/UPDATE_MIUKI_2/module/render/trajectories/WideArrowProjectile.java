@@ -1,6 +1,6 @@
-package gg.vape.module.render.trajectories;
+package miuki.su.module.render.trajectories;
 
-import gg.vape.module.render.proj.ArrowProjectile;
+import miuki.su.module.render.proj.ArrowProjectile;
 
 public class WideArrowProjectile extends ArrowProjectile {
     @Override

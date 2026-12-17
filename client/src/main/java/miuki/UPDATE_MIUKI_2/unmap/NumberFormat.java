@@ -1,4 +1,4 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
 public class NumberFormat {
     private final int precision;

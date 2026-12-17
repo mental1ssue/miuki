@@ -1,25 +1,25 @@
-package gg.vape.click;
+package miuki.su.click;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.input.AttackKeyController;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.input.KeyBindingInputState;
-import gg.vape.module.Mod;
-import gg.vape.rotation.PlayerMouseRotationApplier;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.MathUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.LimitValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.input.AttackKeyController;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.input.KeyBindingInputState;
+import miuki.su.module.Mod;
+import miuki.su.rotation.PlayerMouseRotationApplier;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.MathUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.LimitValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.WorldClient;
 import java.util.Random;
 
 public class ClickEngine {

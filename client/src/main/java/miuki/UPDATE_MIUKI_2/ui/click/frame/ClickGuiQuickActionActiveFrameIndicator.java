@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.Frame;
 
 public class ClickGuiQuickActionActiveFrameIndicator {
     public String y;

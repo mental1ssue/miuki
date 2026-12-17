@@ -1,18 +1,18 @@
-package gg.vape.movement;
+package miuki.su.movement;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.RotationUtil;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.EnumFacing;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.RotationUtil;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.EnumFacing;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.ArrayList;
 import java.util.Arrays;
 

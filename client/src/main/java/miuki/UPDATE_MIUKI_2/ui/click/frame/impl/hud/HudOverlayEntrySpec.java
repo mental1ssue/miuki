@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.Frame;
 import java.util.Objects;
 import java.util.function.BooleanSupplier;
 import org.jetbrains.annotations.Nullable;

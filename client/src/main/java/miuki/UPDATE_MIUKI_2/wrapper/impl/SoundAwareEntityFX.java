@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MSoundAwareEntityFX;
+import miuki.su.mapping.mappings.MSoundAwareEntityFX;
 
 public class SoundAwareEntityFX
 extends EntityFX {

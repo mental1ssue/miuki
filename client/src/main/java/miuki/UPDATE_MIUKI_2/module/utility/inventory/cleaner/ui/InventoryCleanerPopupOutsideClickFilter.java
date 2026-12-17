@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerPopupFrame;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.frame.PopupFrame;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerPopupFrame;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.frame.PopupFrame;
 import java.awt.Point;
 
 class InventoryCleanerPopupOutsideClickFilter
@@ -17,7 +17,7 @@ implements GuiMouseListener {
 
     @Override
     public boolean Q(Point point) {
-        if (this.owner.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa().getBounds().R(point) && !this.popup.getBounds().R(point)) {
+        if (this.owner.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa().getBounds().R(point) && !this.popup.getBounds().R(point)) {
             return true;
         }
         return GuiMouseListener.super.Q(point);

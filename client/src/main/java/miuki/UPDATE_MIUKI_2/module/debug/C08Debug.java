@@ -1,7 +1,7 @@
-package gg.vape.module.debug;
+package miuki.su.module.debug;
 
-import gg.vape.utils.MutableFloatTriple;
-import gg.vape.utils.datas.DirectionalPosition;
+import miuki.su.utils.MutableFloatTriple;
+import miuki.su.utils.datas.DirectionalPosition;
 
 public class C08Debug {
     private int sequence = -1;

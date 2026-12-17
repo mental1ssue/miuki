@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.killaura;
+package miuki.su.module.blatant.killaura;
 
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.blatant.KillAura;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.blatant.KillAura;
 
 public class KillAuraSubModuleBase
 extends SubModule<KillAura> {

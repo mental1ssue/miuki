@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.ImageParser$Format;
+import miuki.su.unmap.ImageParser$Format;
 import java.io.EOFException;
 import java.io.IOException;
 import java.io.InputStream;

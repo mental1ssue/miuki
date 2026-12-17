@@ -1,13 +1,13 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PotionEffect;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.PotionRegistry;
 import java.util.Comparator;
 
 public class EntityArmorValueComparator

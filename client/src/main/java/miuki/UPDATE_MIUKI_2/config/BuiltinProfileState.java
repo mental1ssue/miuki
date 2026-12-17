@@ -1,12 +1,12 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.module.blatant.Backtrack;
-import gg.vape.module.combat.AimAssist;
-import gg.vape.module.combat.LeftClicker;
-import gg.vape.module.combat.Sprint;
-import gg.vape.module.combat.velocity.VelocityPacketReceiveMode;
-import gg.vape.module.combat.HitSelect;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.module.blatant.Backtrack;
+import miuki.su.module.combat.AimAssist;
+import miuki.su.module.combat.LeftClicker;
+import miuki.su.module.combat.Sprint;
+import miuki.su.module.combat.velocity.VelocityPacketReceiveMode;
+import miuki.su.module.combat.HitSelect;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class BuiltinProfileState
 extends BuiltinProfile {

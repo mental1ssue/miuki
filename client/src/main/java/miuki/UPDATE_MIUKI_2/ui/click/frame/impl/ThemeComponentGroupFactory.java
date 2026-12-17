@@ -1,20 +1,20 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.Vape;
-import gg.vape.manager.client.FriendManager;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.manager.client.OnlineSettings;
-import gg.vape.notification.FriendNotificationSettings;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.InsetFilledSpacerComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.input.BindValueRowComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.ColorValueEditorComponent;
-import gg.vape.ui.click.frame.impl.ThemeComponentGroupKey;
-import gg.vape.ui.theme.ThemeColors;
+import miuki.su.Vape;
+import miuki.su.manager.client.FriendManager;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.manager.client.OnlineSettings;
+import miuki.su.notification.FriendNotificationSettings;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.InsetFilledSpacerComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.input.BindValueRowComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.ColorValueEditorComponent;
+import miuki.su.ui.click.frame.impl.ThemeComponentGroupKey;
+import miuki.su.ui.theme.ThemeColors;
 import java.util.LinkedHashMap;
 
 public final class ThemeComponentGroupFactory {

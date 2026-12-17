@@ -1,6 +1,6 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.ui.font.BaseFontOption;
+import miuki.su.ui.font.BaseFontOption;
 
 public class IdentityFontOption
 extends BaseFontOption {

@@ -1,13 +1,13 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class EventRender2D
 extends Event {

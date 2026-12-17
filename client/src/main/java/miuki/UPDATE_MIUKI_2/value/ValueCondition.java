@@ -1,7 +1,7 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.ConditionalValue;
-import gg.vape.value.Value;
+import miuki.su.value.ConditionalValue;
+import miuki.su.value.Value;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Predicate;

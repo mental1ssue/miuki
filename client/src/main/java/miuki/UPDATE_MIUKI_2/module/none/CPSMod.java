@@ -1,7 +1,7 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
 
 public class CPSMod
 extends Mod {

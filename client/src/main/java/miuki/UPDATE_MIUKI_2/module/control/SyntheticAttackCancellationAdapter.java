@@ -1,6 +1,6 @@
-package gg.vape.module.control;
+package miuki.su.module.control;
 
-import gg.vape.event.impl.SyntheticAttackRequestEvent;
+import miuki.su.event.impl.SyntheticAttackRequestEvent;
 
 public class SyntheticAttackCancellationAdapter
 implements AttackCancellationAdapter {

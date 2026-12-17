@@ -1,7 +1,7 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import gg.vape.value.Value;
+import miuki.su.value.Value;
 import java.util.Arrays;
 import java.util.Objects;
 

@@ -1,14 +1,14 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerPopupFrame;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerProfileRow;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerPopupFrame;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerProfileRow;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
 import java.awt.Point;
 
 public class InventoryCleanerProfileRowClickHandler

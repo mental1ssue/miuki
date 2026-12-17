@@ -1,7 +1,7 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventListenerTiming;
-import gg.vape.event.IEvent;
+import miuki.su.event.EventListenerTiming;
+import miuki.su.event.IEvent;
 import java.util.ArrayList;
 import java.util.List;
 

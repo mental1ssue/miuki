@@ -1,7 +1,7 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryItemCategoryBuilder;
-import gg.vape.module.utility.inventory.cleaner.MatcherBackedInventoryItemCategory;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemCategoryBuilder;
+import miuki.su.module.utility.inventory.cleaner.MatcherBackedInventoryItemCategory;
 
 public class MatcherBackedInventoryItemCategoryBuilder
 extends InventoryItemCategoryBuilder<MatcherBackedInventoryItemCategoryBuilder> {

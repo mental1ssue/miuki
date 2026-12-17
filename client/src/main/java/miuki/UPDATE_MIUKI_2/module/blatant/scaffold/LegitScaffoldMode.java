@@ -1,24 +1,24 @@
-package gg.vape.module.blatant.scaffold;
+package miuki.su.module.blatant.scaffold;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostTick;
-import gg.vape.event.impl.EventPreEntityUpdate;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.module.blatant.Scaffold;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.MovementInput;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostTick;
+import miuki.su.event.impl.EventPreEntityUpdate;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.module.blatant.Scaffold;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.MovementInput;
 
 public class LegitScaffoldMode
 extends SubModule<Scaffold> {

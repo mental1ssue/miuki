@@ -1,13 +1,13 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventBlockLayerOverride;
-import gg.vape.event.impl.EventBlockRenderLayerGate;
-import gg.vape.event.impl.EventBlockShouldRender;
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventBlockLayerOverride;
+import miuki.su.event.impl.EventBlockRenderLayerGate;
+import miuki.su.event.impl.EventBlockShouldRender;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
 
 public class BlockRenderLayerEventMappingTask
 extends JavassistMappingTask {

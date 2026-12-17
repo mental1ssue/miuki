@@ -1,19 +1,19 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerProfileRow;
-import gg.vape.notification.NotificationType;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.FrameComponent;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerProfileRow;
+import miuki.su.notification.NotificationType;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.FrameComponent;
 import java.util.List;
 
 public class InventoryCleanerProfileValueComponent

@@ -1,4 +1,4 @@
-package gg.vape.click;
+package miuki.su.click;
 
 import java.util.SplittableRandom;
 

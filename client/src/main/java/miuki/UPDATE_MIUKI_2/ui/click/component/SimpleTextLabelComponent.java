@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 import java.util.function.Supplier;
 import org.jetbrains.annotations.Nullable;

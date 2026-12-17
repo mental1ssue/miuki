@@ -1,18 +1,18 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.value.StringMapEntryComponent;
-import gg.vape.ui.click.component.value.StringMapEntryListFrame;
-import gg.vape.ui.click.component.value.StringMapEntryRemoveHandler;
-import gg.vape.ui.click.component.value.StringMapKeyInputComponent;
-import gg.vape.ui.click.component.value.StringMapValueInputComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.value.StringMapValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.value.StringMapEntryComponent;
+import miuki.su.ui.click.component.value.StringMapEntryListFrame;
+import miuki.su.ui.click.component.value.StringMapEntryRemoveHandler;
+import miuki.su.ui.click.component.value.StringMapKeyInputComponent;
+import miuki.su.ui.click.component.value.StringMapValueInputComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.value.StringMapValue;
 import java.awt.Color;
 import java.util.Map;
 
@@ -104,10 +104,10 @@ extends GuiComponent {
         this.entriesFrame.setShowDisabledOverlay(false);
         this.entriesFrame.setDisabledOverlayColor(new Color(255, 255, 255, 0));
         this.entriesFrame.setUseExplicitWidth(true);
-        this.entriesFrame.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.entriesFrame.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.entriesFrame.N(true);
-        this.entriesFrame.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.entriesFrame.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.entriesFrame.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.entriesFrame.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
         this.entriesFrame.l$src$V$1mibm4x();
         if (this.refreshPending) {
             this.refreshEntries();

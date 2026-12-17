@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.PotionEffect;
 
 public interface PotionEffectIconRenderBackend {
     public void render(float x, float y, int width, int height, float opacity);

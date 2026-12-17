@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventNameFormat;
-import gg.vape.mapping.InsertedEventCallback;
-import gg.vape.module.render.entity.RenderEntityContextCache;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ITextComponent;
+import miuki.su.event.impl.EventNameFormat;
+import miuki.su.mapping.InsertedEventCallback;
+import miuki.su.module.render.entity.RenderEntityContextCache;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ITextComponent;
 
 public class PlayerNameFormatCallback
 implements InsertedEventCallback {

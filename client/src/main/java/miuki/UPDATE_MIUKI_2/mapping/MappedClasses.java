@@ -1,11 +1,11 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.asm.helper.DescUtils;
-import gg.vape.mapping.runtime.RuntimeNameMappingRegistry;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.asm.helper.DescUtils;
+import miuki.su.mapping.runtime.RuntimeNameMappingRegistry;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.lang.reflect.Array;
 import java.util.HashMap;
 import java.util.Map;

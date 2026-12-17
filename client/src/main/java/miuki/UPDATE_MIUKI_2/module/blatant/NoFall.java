@@ -1,19 +1,19 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventMotion;
-import gg.vape.event.impl.EventPostMotion;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ModeValue;
-import gg.vape.wrapper.impl.C03PacketPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventMotion;
+import miuki.su.event.impl.EventPostMotion;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ModeValue;
+import miuki.su.wrapper.impl.C03PacketPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class NoFall
 extends Mod {

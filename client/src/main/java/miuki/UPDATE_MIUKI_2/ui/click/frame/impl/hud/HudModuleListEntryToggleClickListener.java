@@ -1,13 +1,13 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.GuiComponentContract;
-import gg.vape.ui.click.component.input.BindValueRowComponent;
-import gg.vape.ui.click.component.value.ValueComponentFactory;
-import gg.vape.value.Value;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.GuiComponentContract;
+import miuki.su.ui.click.component.input.BindValueRowComponent;
+import miuki.su.ui.click.component.value.ValueComponentFactory;
+import miuki.su.value.Value;
 
 public class HudModuleListEntryToggleClickListener
 implements GuiClickListener {

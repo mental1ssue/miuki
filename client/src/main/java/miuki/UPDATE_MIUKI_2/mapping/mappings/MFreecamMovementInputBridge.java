@@ -1,10 +1,10 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.ui.click.component.GuiComponent;
 
 public class MFreecamMovementInputBridge
 extends Mapping {

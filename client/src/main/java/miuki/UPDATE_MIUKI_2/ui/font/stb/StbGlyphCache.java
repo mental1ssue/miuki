@@ -1,13 +1,13 @@
-package gg.vape.ui.font.stb;
+package miuki.su.ui.font.stb;
 
-import gg.vape.Vape;
-import gg.vape.ui.font.SmoothFontGlyph;
-import gg.vape.ui.font.stb.StbGlyphCacheEntry;
-import gg.vape.wrapper.impl.FontManager;
-import gg.vape.wrapper.impl.FontSet;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GlyphInfo;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.ui.font.SmoothFontGlyph;
+import miuki.su.ui.font.stb.StbGlyphCacheEntry;
+import miuki.su.wrapper.impl.FontManager;
+import miuki.su.wrapper.impl.FontSet;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GlyphInfo;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.HashMap;
 import java.util.Map;
 import org.lwjgl.opengl.GL11;

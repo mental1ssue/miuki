@@ -1,7 +1,7 @@
-package gg.vape.utils.network;
+package miuki.su.utils.network;
 
-import gg.vape.utils.network.PacketDispatchTask;
-import gg.vape.utils.network.TimedPacketDispatchTaskMarker;
+import miuki.su.utils.network.PacketDispatchTask;
+import miuki.su.utils.network.TimedPacketDispatchTaskMarker;
 
 public class TimedPacketDispatchTask {
     private final PacketDispatchTask X;

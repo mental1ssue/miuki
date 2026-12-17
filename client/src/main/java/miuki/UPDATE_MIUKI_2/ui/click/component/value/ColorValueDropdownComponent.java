@@ -1,13 +1,13 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.value.ColorPaletteSliderComponent;
-import gg.vape.ui.click.component.value.ColorValueDropdownHueSliderComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ColorValue;
-import gg.vape.value.ModeValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.value.ColorPaletteSliderComponent;
+import miuki.su.ui.click.component.value.ColorValueDropdownHueSliderComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ColorValue;
+import miuki.su.value.ModeValue;
 import java.awt.Color;
 
 public class ColorValueDropdownComponent

@@ -1,28 +1,28 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.input.MouseInput;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.value.ListValueDropdownLayer;
-import gg.vape.ui.click.component.value.SearchBlockListDropdownLayer;
-import gg.vape.ui.click.frame.DimmedCenteredPopupFrame;
-import gg.vape.ui.click.frame.FrameCloseButtonClickHandler;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.FrameStateSerializable;
-import gg.vape.ui.click.frame.FrameToolbarComponent;
-import gg.vape.ui.click.frame.FrameValueDropdownLayer;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayPopupFrame;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.input.MouseInput;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.value.ListValueDropdownLayer;
+import miuki.su.ui.click.component.value.SearchBlockListDropdownLayer;
+import miuki.su.ui.click.frame.DimmedCenteredPopupFrame;
+import miuki.su.ui.click.frame.FrameCloseButtonClickHandler;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.FrameStateSerializable;
+import miuki.su.ui.click.frame.FrameToolbarComponent;
+import miuki.su.ui.click.frame.FrameValueDropdownLayer;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayPopupFrame;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.ArrayList;
 
 public abstract class Frame
@@ -124,7 +124,7 @@ implements FrameStateSerializable {
 
     @Override
     public double C() {
-        return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
     }
 
     @Override
@@ -302,7 +302,7 @@ implements FrameStateSerializable {
 
     @Override
     public double x() {
-        return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C();
+        return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C();
     }
 
     public void L(boolean bl, boolean bl2) {

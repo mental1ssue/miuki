@@ -1,7 +1,7 @@
-package gg.vape.module.debug;
+package miuki.su.module.debug;
 
-import gg.vape.utils.Vec3d;
-import gg.vape.wrapper.impl.Entity;
+import miuki.su.utils.Vec3d;
+import miuki.su.wrapper.impl.Entity;
 
 public class C02Debug {
     private int entityId;

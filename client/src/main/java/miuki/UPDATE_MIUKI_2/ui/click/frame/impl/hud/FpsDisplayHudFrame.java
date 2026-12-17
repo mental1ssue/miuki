@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.render.hud.FpsDisplayHudModule;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.render.hud.FpsDisplayHudModule;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class FpsDisplayHudFrame

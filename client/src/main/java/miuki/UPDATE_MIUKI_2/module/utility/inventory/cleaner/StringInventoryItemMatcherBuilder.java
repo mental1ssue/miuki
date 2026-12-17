@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilderConstructorMarker;
-import gg.vape.module.utility.inventory.cleaner.StringMatchOperator;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilderConstructorMarker;
+import miuki.su.module.utility.inventory.cleaner.StringMatchOperator;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import org.jetbrains.annotations.UnmodifiableView;

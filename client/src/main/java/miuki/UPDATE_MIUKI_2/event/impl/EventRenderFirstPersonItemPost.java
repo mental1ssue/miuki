@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventRenderFirstPersonItemBase;
+import miuki.su.event.impl.EventRenderFirstPersonItemBase;
 
 public class EventRenderFirstPersonItemPost
 extends EventRenderFirstPersonItemBase {

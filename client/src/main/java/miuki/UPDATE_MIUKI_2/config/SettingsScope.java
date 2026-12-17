@@ -1,7 +1,7 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.config.GlobalSettingsPayload;
-import gg.vape.config.SettingsPayload;
+import miuki.su.config.GlobalSettingsPayload;
+import miuki.su.config.SettingsPayload;
 import java.util.Arrays;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

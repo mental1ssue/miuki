@@ -1,10 +1,10 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.unmap.ImageParser;
-import gg.vape.unmap.ImageParser$Format;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.TextureAtlasRegion;
+import miuki.su.Vape;
+import miuki.su.unmap.ImageParser;
+import miuki.su.unmap.ImageParser$Format;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.TextureAtlasRegion;
 import java.awt.Graphics2D;
 import java.awt.Image;
 import java.awt.Rectangle;

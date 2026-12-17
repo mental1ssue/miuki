@@ -1,12 +1,12 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
-import gg.vape.ui.click.frame.impl.ModuleSearchFrameHeader;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
+import miuki.su.ui.click.frame.impl.ModuleSearchFrameHeader;
 
 public class ModuleSearchInputComponent
 extends TextInputComponentBase {

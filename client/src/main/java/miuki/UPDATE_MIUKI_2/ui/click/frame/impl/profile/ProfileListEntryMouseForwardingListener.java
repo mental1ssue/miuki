@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.impl.profile.ProfileListEntryComponent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.impl.profile.ProfileListEntryComponent;
 import java.awt.Point;
 
 class ProfileListEntryMouseForwardingListener

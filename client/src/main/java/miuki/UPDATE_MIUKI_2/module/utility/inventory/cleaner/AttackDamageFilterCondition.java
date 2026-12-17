@@ -1,13 +1,13 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.NumericFilterCondition;
-import gg.vape.wrapper.impl.AttributeModifier;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ItemAttributeModifiers;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.NumericFilterCondition;
+import miuki.su.wrapper.impl.AttributeModifier;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ItemAttributeModifiers;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class AttackDamageFilterCondition
 implements NumericFilterCondition<AttackDamageFilterCondition> {

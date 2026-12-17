@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
 
 public class MappingMemberSnapshot {
     private Class[] t;

@@ -1,4 +1,4 @@
-package gg.vape.module;
+package miuki.su.module;
 
 import java.util.HashMap;
 import java.util.Map;

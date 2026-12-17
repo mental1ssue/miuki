@@ -1,21 +1,21 @@
-package gg.vape.module.world;
+package miuki.su.module.world;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.EnumHand;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.EnumHand;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class FastPlace
 extends Mod {

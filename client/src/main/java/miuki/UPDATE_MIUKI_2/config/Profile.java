@@ -1,13 +1,13 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.api.ApiHttpClient;
-import gg.vape.module.Mod;
-import gg.vape.unmap.Bendable;
-import gg.vape.utils.Base64Util;
+import miuki.su.Vape;
+import miuki.su.api.ApiHttpClient;
+import miuki.su.module.Mod;
+import miuki.su.unmap.Bendable;
+import miuki.su.utils.Base64Util;
 import java.time.Instant;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
@@ -76,7 +76,7 @@ implements Comparable<Profile> {
         serializedData.add("values", (JsonElement)Vape.INSTANCE.getValueManager().toJson());
         serializedData.add("macros", (JsonElement)Vape.INSTANCE.getMacrosManager().toJson());
         serializedData.add("search", (JsonElement)Vape.INSTANCE.getSearch().toJson());
-        serializedData.add("frames", (JsonElement)gg.vape.module.none.ClientSettings.INSTANCE.serializeFrameStates());
+        serializedData.add("frames", (JsonElement)miuki.su.module.none.ClientSettings.INSTANCE.serializeFrameStates());
         return serializedData;
     }
 
@@ -219,13 +219,13 @@ implements Comparable<Profile> {
             mod.syncSubModuleStates(true, true);
         }
         Vape.INSTANCE.getModManager().disableHiddenModules();
-        gg.vape.module.none.ClientSettings.refreshModuleCategoryHeaders();
-        gg.vape.module.none.ClientSettings.closeListDropdowns();
+        miuki.su.module.none.ClientSettings.refreshModuleCategoryHeaders();
+        miuki.su.module.none.ClientSettings.closeListDropdowns();
         if (this.data.get("frames") != null && !this.data.get("frames").isJsonNull() && Vape.INSTANCE.getPublicProfileSettings().framePositionsPerProfile.getEffectiveValue().booleanValue()) {
             array = this.data.get("frames").getAsJsonArray();
             JsonArray frameGroups = new JsonArray();
             frameGroups.add((JsonElement)array);
-            gg.vape.module.none.ClientSettings.INSTANCE.loadFrameStates(frameGroups);
+            miuki.su.module.none.ClientSettings.INSTANCE.loadFrameStates(frameGroups);
         }
         if (this.data.get("original_uuid") != null && !this.data.get("original_uuid").isJsonNull()) {
             this.originalUuid = this.data.get("original_uuid").getAsString();

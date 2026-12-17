@@ -1,15 +1,15 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GuiPlayerTabOverlayBridge;
-import gg.vape.wrapper.impl.ITextComponent;
-import gg.vape.wrapper.impl.PlayerInfo;
-import gg.vape.wrapper.impl.ScorePlayerTeam;
-import gg.vape.wrapper.impl.ScorePlayerTeamTextComponent;
-import gg.vape.wrapper.impl.TextComponent;
-import gg.vape.wrapper.impl.TextComponentBaseBridge;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GuiPlayerTabOverlayBridge;
+import miuki.su.wrapper.impl.ITextComponent;
+import miuki.su.wrapper.impl.PlayerInfo;
+import miuki.su.wrapper.impl.ScorePlayerTeam;
+import miuki.su.wrapper.impl.ScorePlayerTeamTextComponent;
+import miuki.su.wrapper.impl.TextComponent;
+import miuki.su.wrapper.impl.TextComponentBaseBridge;
 
 public class EventPlayerTabOverlayDisplayName
 extends Event {

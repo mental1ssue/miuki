@@ -1,10 +1,10 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
-import gg.vape.module.combat.SilentAura;
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.combat.SilentAura;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class SilentAuraRotationController
 extends AdaptiveRotationController {

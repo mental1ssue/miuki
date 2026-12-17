@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayer;
 
 public class EntityPlayerVariantBridge
 extends EntityPlayer {

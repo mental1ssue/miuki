@@ -1,14 +1,14 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.ui.theme.ThemeColors;
-import gg.vape.utils.render.BlurRegionRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.ui.theme.ThemeColors;
+import miuki.su.utils.render.BlurRegionRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 import org.lwjgl.opengl.GL11;
 

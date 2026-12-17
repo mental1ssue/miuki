@@ -1,11 +1,11 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.EventKeyPress;
-import gg.vape.event.impl.EventMouseButton;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.unmap.Bendable;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.EventKeyPress;
+import miuki.su.event.impl.EventMouseButton;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.unmap.Bendable;
 import java.util.ArrayList;
 
 public class BendableInputDispatcher

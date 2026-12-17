@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SpacerComponent;
 
 public class MirroredSpacerComponent
 extends SpacerComponent {

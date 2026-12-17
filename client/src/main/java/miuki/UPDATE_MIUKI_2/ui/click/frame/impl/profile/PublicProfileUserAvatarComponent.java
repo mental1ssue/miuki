@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.PublicProfileUser;
-import gg.vape.ui.click.component.ImageTextureComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileUserAvatarTextureCache;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.config.PublicProfileUser;
+import miuki.su.ui.click.component.ImageTextureComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileUserAvatarTextureCache;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

@@ -1,11 +1,11 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ResourceLocationKey;
-import gg.vape.wrapper.impl.ResourceLocationName;
+import miuki.su.Vape;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ResourceLocationKey;
+import miuki.su.wrapper.impl.ResourceLocationName;
 
 public class EventPreRenderLivingSpecials
 extends Event {

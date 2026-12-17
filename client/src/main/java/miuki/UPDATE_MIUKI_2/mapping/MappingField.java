@@ -1,17 +1,17 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.asm.helper.DescUtils;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingFieldBuilder;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.MappingProfileSnapshotRegistry;
-import gg.vape.mapping.NativeMappedMemberInvoker;
-import gg.vape.mapping.runtime.MemberLookupSignature;
-import gg.vape.mapping.runtime.RuntimeNameMappingRegistry;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.asm.helper.DescUtils;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingFieldBuilder;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.MappingProfileSnapshotRegistry;
+import miuki.su.mapping.NativeMappedMemberInvoker;
+import miuki.su.mapping.runtime.MemberLookupSignature;
+import miuki.su.mapping.runtime.RuntimeNameMappingRegistry;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.lang.reflect.Field;
 
 public class MappingField {

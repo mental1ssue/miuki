@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.ModeSelection;
+import miuki.su.unmap.ModeSelection;
 
 public class ModeOption
 extends ModeSelection {

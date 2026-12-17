@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEntityPlayerMacroBridge;
-import gg.vape.module.render.proj.EnderPearlProjectileBridge;
+import miuki.su.mapping.mappings.MEntityPlayerMacroBridge;
+import miuki.su.module.render.proj.EnderPearlProjectileBridge;
 
 public class EntityPlayerMacroBridge
 extends Entity {

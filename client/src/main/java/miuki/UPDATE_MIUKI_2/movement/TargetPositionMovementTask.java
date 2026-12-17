@@ -1,7 +1,7 @@
-package gg.vape.movement;
+package miuki.su.movement;
 
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class TargetPositionMovementTask
 extends PlayerMovementTask {

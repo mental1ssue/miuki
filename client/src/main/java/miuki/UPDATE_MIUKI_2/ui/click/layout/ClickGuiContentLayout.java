@@ -1,9 +1,9 @@
-package gg.vape.ui.click.layout;
+package miuki.su.ui.click.layout;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.layout.ComponentLayout;
-import gg.vape.ui.click.layout.LayoutConstraints;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.layout.ComponentLayout;
+import miuki.su.ui.click.layout.LayoutConstraints;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.LinkedHashMap;

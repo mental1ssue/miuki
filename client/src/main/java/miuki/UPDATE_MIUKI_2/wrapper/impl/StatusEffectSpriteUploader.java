@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MStatusEffectSpriteUploader;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MStatusEffectSpriteUploader;
+import miuki.su.wrapper.Wrapper;
 
 public class StatusEffectSpriteUploader
 extends Wrapper {

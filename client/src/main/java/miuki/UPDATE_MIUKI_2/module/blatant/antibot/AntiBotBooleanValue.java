@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.antibot;
+package miuki.su.module.blatant.antibot;
 
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.value.Value;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.value.Value;
 import java.awt.Color;
 
 public class AntiBotBooleanValue

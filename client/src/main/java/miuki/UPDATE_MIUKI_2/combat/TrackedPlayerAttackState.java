@@ -1,20 +1,20 @@
-package gg.vape.combat;
+package miuki.su.combat;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.utils.BlockUtil;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.EffectRenderer;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PotionEffect;
-import gg.vape.wrapper.impl.PotionRegistry;
-import gg.vape.wrapper.impl.SoundAwareEntityFX;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.utils.BlockUtil;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.EffectRenderer;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.PotionRegistry;
+import miuki.su.wrapper.impl.SoundAwareEntityFX;
 import java.util.List;
 
 public class TrackedPlayerAttackState {

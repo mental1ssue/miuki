@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendSourceMode;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendSourceMode;
 
 public class ClickGuiFriendSourceModeSwitchMap {
     public static final int[] Z = new int[ClickGuiFriendSourceMode.values().length];

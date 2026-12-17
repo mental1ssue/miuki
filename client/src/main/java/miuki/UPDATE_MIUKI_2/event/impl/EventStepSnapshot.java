@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventStep;
+import miuki.su.event.impl.EventStep;
 
 public class EventStepSnapshot
 extends EventStep {

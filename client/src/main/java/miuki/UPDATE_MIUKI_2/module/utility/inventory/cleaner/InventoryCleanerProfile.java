@@ -1,14 +1,14 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.module.utility.InventoryManager;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ModeValue;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.Vape;
+import miuki.su.module.utility.InventoryManager;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ModeValue;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.Collection;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;

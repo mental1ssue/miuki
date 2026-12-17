@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRuleEditorComponent;
-import gg.vape.module.utility.inventory.HotbarSlotRuleGroupComponent;
-import gg.vape.ui.click.component.GuiClickListener;
+import miuki.su.module.utility.inventory.HotbarSlotRuleEditorComponent;
+import miuki.su.module.utility.inventory.HotbarSlotRuleGroupComponent;
+import miuki.su.ui.click.component.GuiClickListener;
 
 class HotbarSlotRuleGroupSelectClickHandler
 implements GuiClickListener {

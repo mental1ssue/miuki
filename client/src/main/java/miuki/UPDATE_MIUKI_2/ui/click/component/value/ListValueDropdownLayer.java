@@ -1,12 +1,12 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.value.FloatingValueDropdownLayer;
-import gg.vape.ui.click.component.value.ListValueComponent;
-import gg.vape.ui.click.component.value.ListValueDropdownCloseClickHandler;
-import gg.vape.ui.click.component.value.ListValueOptionsPanel;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
+import miuki.su.ui.click.component.value.FloatingValueDropdownLayer;
+import miuki.su.ui.click.component.value.ListValueComponent;
+import miuki.su.ui.click.component.value.ListValueDropdownCloseClickHandler;
+import miuki.su.ui.click.component.value.ListValueOptionsPanel;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
 
 public class ListValueDropdownLayer
 extends FloatingValueDropdownLayer<ListValueComponent> {
@@ -28,7 +28,7 @@ extends FloatingValueDropdownLayer<ListValueComponent> {
         FrameComponent frameComponent;
         super.u();
         ListValueComponent listValueComponent = (ListValueComponent)this.getSourceComponent();
-        if (listValueComponent != null && (frameComponent = listValueComponent.getParentFrameComponent()).equals(frame = frameComponent.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa()) && !frame.f().contains(listValueComponent)) {
+        if (listValueComponent != null && (frameComponent = listValueComponent.getParentFrameComponent()).equals(frame = frameComponent.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa()) && !frame.f().contains(listValueComponent)) {
             ((ListValueComponent)this.getSourceComponent()).setExpanded(false);
         }
     }

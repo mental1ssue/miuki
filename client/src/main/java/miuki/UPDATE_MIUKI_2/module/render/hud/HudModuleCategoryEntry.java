@@ -1,8 +1,8 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.frame.impl.hud.HudModuleCategoryConfigFrame;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.frame.impl.hud.HudModuleCategoryConfigFrame;
 
 public class HudModuleCategoryEntry
 extends HudModule {

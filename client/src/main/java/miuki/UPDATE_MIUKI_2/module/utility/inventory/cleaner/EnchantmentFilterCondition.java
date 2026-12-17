@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.EnchantmentFilterMode;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.NumericFilterCondition;
-import gg.vape.utils.EnchantmentUtil;
-import gg.vape.utils.StringUtils;
-import gg.vape.wrapper.impl.Enchantment;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.EnchantmentFilterMode;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.NumericFilterCondition;
+import miuki.su.utils.EnchantmentUtil;
+import miuki.su.utils.StringUtils;
+import miuki.su.wrapper.impl.Enchantment;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.Map;
 
 public class EnchantmentFilterCondition

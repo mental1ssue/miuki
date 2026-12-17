@@ -1,9 +1,9 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.config.PublicProfileUser;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.config.PublicProfileUser;
 import java.util.ArrayList;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

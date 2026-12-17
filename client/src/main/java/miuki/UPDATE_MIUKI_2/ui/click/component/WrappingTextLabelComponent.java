@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 public class WrappingTextLabelComponent

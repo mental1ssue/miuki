@@ -1,9 +1,9 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.wrapper.impl.CPacketPlayerPosition;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.config.ClientSettings;
+import miuki.su.wrapper.impl.CPacketPlayerPosition;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class SelfDamagePacketUtil {
 

@@ -1,6 +1,6 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.Mapping;
+import miuki.su.mapping.Mapping;
 import java.util.HashMap;
 import java.util.Map;
 

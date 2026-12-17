@@ -1,6 +1,6 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.ui.font.FontOption;
+import miuki.su.ui.font.FontOption;
 
 public class FontOptionVariantA
 extends FontOption {

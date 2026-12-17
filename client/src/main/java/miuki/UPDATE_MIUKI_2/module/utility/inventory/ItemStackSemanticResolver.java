@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.Vape;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.utility.armorswitch.ArmorMaterialType;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.Vape;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.utility.armorswitch.ArmorMaterialType;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 import java.util.List;
-import gg.vape.module.utility.inventory.ArmorItemMappingEntry;
+import miuki.su.module.utility.inventory.ArmorItemMappingEntry;
 import org.jetbrains.annotations.Nullable;
 
 public class ItemStackSemanticResolver {

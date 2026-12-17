@@ -1,7 +1,7 @@
-package gg.vape.module.world.bedbreaker;
+package miuki.su.module.world.bedbreaker;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.RenderManager;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.RenderManager;
 import java.util.Objects;
 
 public class BedTargetRenderPosition {

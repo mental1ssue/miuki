@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MMainWindow;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MMainWindow;
+import miuki.su.wrapper.Wrapper;
 
 public class MainWindow
 extends Wrapper {

@@ -1,9 +1,9 @@
-package gg.vape.mapping.expr;
+package miuki.su.mapping.expr;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventRender2D;
-import gg.vape.mapping.EntityRendererEventMappingTask;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventRender2D;
+import miuki.su.mapping.EntityRendererEventMappingTask;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.util.concurrent.atomic.AtomicBoolean;
 import javassist.CannotCompileException;
 import javassist.expr.ExprEditor;

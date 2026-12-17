@@ -1,7 +1,7 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.annotations.SerializedName;
-import gg.vape.config.SettingsPayload;
+import miuki.su.config.SettingsPayload;
 
 public class GlobalSettingsPayload
 implements SettingsPayload {

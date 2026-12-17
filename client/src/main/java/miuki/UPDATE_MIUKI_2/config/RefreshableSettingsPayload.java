@@ -1,6 +1,6 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.config.SettingsPayload;
+import miuki.su.config.SettingsPayload;
 
 public interface RefreshableSettingsPayload
 extends SettingsPayload {

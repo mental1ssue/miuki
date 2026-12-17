@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.GuiComponent;
 import java.util.ArrayDeque;
 import java.util.Queue;
 import java.util.concurrent.Executor;

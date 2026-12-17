@@ -1,15 +1,15 @@
-package gg.vape.manager;
+package miuki.su.manager;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.module.Macro;
-import gg.vape.module.Mod;
-import gg.vape.module.UtilityMod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.none.ConfigSettingsModule;
-import gg.vape.value.Value;
+import miuki.su.Vape;
+import miuki.su.module.Macro;
+import miuki.su.module.Mod;
+import miuki.su.module.UtilityMod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.none.ConfigSettingsModule;
+import miuki.su.value.Value;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

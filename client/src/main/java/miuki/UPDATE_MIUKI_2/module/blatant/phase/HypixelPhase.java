@@ -1,13 +1,13 @@
-package gg.vape.module.blatant.phase;
+package miuki.su.module.blatant.phase;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.wrapper.impl.CPacketPlayerPosition;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.wrapper.impl.CPacketPlayerPosition;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class HypixelPhase
 extends SubModule {

@@ -1,7 +1,7 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
-import gg.vape.utils.datas.BlockCoordinate;
-import gg.vape.wrapper.impl.EnumFacing;
+import miuki.su.utils.datas.BlockCoordinate;
+import miuki.su.wrapper.impl.EnumFacing;
 import java.util.Objects;
 
 public class DirectionalPosition

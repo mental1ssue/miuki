@@ -1,12 +1,12 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.wrapper.impl.EntityRenderer;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.Matrix4f;
-import gg.vape.wrapper.impl.MatrixStack;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.wrapper.impl.EntityRenderer;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.Matrix4f;
+import miuki.su.wrapper.impl.MatrixStack;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class LocalPlayerRotationUtil {
 

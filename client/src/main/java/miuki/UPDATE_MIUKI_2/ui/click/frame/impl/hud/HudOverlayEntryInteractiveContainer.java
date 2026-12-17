@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

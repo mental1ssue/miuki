@@ -1,7 +1,7 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.EntityPlayer;
 import java.util.Comparator;
 
 public final class AxisAlignedBBDistanceComparator

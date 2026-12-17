@@ -1,9 +1,9 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.ConditionalValue;
-import gg.vape.value.ListValue;
-import gg.vape.value.Value;
-import gg.vape.value.ValueCondition;
+import miuki.su.value.ConditionalValue;
+import miuki.su.value.ListValue;
+import miuki.su.value.Value;
+import miuki.su.value.ValueCondition;
 import org.jetbrains.annotations.Nullable;
 
 public class BooleanValue

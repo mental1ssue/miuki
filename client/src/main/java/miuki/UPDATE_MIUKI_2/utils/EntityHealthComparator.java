@@ -1,7 +1,7 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityLivingBase;
 import java.util.Comparator;
 
 public class EntityHealthComparator

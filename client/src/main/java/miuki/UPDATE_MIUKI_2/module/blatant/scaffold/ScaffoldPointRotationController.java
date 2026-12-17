@@ -1,13 +1,13 @@
-package gg.vape.module.blatant.scaffold;
+package miuki.su.module.blatant.scaffold;
 
-import gg.vape.module.blatant.Scaffold;
-import gg.vape.rotation.PointRotationController;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.datas.BlockCoordinate;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.EnumFacing;
-import gg.vape.wrapper.impl.GuiScreen;
+import miuki.su.module.blatant.Scaffold;
+import miuki.su.rotation.PointRotationController;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.datas.BlockCoordinate;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.EnumFacing;
+import miuki.su.wrapper.impl.GuiScreen;
 
 public class ScaffoldPointRotationController
 extends PointRotationController {

@@ -1,8 +1,8 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.MappingMemberBuilder;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.module.MinecraftVersionConstraint;
+import miuki.su.mapping.MappingMemberBuilder;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.module.MinecraftVersionConstraint;
 import java.util.HashMap;
 import java.util.Map;
 

@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSectionFrameCloseSearchClickHandler;
-import gg.vape.ui.click.frame.impl.ClientSettingsSectionFrameCloseSettingsClickHandler;
-import gg.vape.ui.click.frame.impl.SettingsFrameHeaderComponent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSectionFrameCloseSearchClickHandler;
+import miuki.su.ui.click.frame.impl.ClientSettingsSectionFrameCloseSettingsClickHandler;
+import miuki.su.ui.click.frame.impl.SettingsFrameHeaderComponent;
 
 public class ClientSettingsSectionFrame
 extends Frame {
@@ -14,8 +14,8 @@ extends Frame {
 
     public ClientSettingsSectionFrame() {
         this.setDisabledOverlayColor(ClientSettingsSectionFrame.J.i);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         ClientSettingsSearchFrame clientSettingsSearchFrame = ClientSettings.getFrame(ClientSettingsSearchFrame.class);
         this.Y(clientSettingsSearchFrame.L());
         this.o(clientSettingsSearchFrame.A());

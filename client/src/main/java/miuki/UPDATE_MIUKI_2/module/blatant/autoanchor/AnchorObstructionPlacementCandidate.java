@@ -1,7 +1,7 @@
-package gg.vape.module.blatant.autoanchor;
+package miuki.su.module.blatant.autoanchor;
 
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.EnumFacing;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.EnumFacing;
 
 public class AnchorObstructionPlacementCandidate {
     private final BlockData block;

@@ -1,19 +1,19 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.EmptySlotInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatchContext;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
-import gg.vape.module.utility.inventory.cleaner.InventoryMatcherListMode;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.StringMatchOperator;
-import gg.vape.wrapper.impl.ItemSplashPotion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.PotionEffect;
+import miuki.su.config.ClientSettings;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.EmptySlotInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatchContext;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
+import miuki.su.module.utility.inventory.cleaner.InventoryMatcherListMode;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.StringMatchOperator;
+import miuki.su.wrapper.impl.ItemSplashPotion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.PotionEffect;
 import java.util.Comparator;
 import java.util.List;
 

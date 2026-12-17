@@ -1,7 +1,7 @@
-package gg.vape.ui.click.animation;
+package miuki.su.ui.click.animation;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.animation.ColorAnimation;
+import miuki.su.Vape;
+import miuki.su.ui.click.animation.ColorAnimation;
 import java.awt.Color;
 
 public class ThemeColorAnimation

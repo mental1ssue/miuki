@@ -1,4 +1,4 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
 public class FloatPair {
     public float second;

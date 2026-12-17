@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.frame.impl.profile.ProfilePublishEditorPanel;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.frame.impl.profile.ProfilePublishEditorPanel;
 
 public class ProfilePublishSecondFixedWidthNoSubmitInputComponent
 extends TextInputComponentBase {

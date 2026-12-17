@@ -1,13 +1,13 @@
-package gg.vape.module.render;
+package miuki.su.module.render;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.ModuleDisplayInfo;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.frame.impl.hud.ActiveModuleStackFrame;
-import gg.vape.unmap.NumberFormat;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.ModuleDisplayInfo;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.frame.impl.hud.ActiveModuleStackFrame;
+import miuki.su.unmap.NumberFormat;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class Health

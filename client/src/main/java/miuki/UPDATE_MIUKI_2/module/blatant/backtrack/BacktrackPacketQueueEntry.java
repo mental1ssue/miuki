@@ -1,6 +1,6 @@
-package gg.vape.module.blatant.backtrack;
+package miuki.su.module.blatant.backtrack;
 
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.Packet;
 import java.util.ArrayList;
 import java.util.List;
 

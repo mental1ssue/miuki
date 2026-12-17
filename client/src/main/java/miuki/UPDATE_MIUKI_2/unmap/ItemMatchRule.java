@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.ItemMatchRuleConstructorMarker;
+import miuki.su.unmap.ItemMatchRuleConstructorMarker;
 import java.util.function.Predicate;
 import org.jetbrains.annotations.Nullable;
 

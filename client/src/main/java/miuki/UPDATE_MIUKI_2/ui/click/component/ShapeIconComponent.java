@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.IconShape;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.IconShape;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import java.util.function.Supplier;
 import org.jetbrains.annotations.Nullable;

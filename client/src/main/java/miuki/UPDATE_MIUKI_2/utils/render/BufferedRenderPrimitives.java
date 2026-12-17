@@ -1,16 +1,16 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.ui.font.SmoothFontGlyph;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderUtil;
-import gg.vape.utils.render.VertexCoordinateMode;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderManager;
+import miuki.su.ui.font.SmoothFontGlyph;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderUtil;
+import miuki.su.utils.render.VertexCoordinateMode;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderManager;
 import java.awt.Color;
 import org.lwjgl.opengl.GL11;
 

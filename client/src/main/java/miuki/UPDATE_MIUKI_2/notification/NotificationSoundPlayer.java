@@ -1,7 +1,7 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
-import gg.vape.Vape;
-import gg.vape.notification.SoundClip;
+import miuki.su.Vape;
+import miuki.su.notification.SoundClip;
 import java.util.concurrent.atomic.AtomicReference;
 
 public class NotificationSoundPlayer {

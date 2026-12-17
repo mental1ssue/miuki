@@ -1,16 +1,16 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.ProfileModuleSnapshot;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.config.ProfileModuleSnapshot;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class ProfileModuleSnapshotRowComponent

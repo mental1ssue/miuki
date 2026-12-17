@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventRenderPlayerPre;
-import gg.vape.mapping.AbstractEventRenderPlayerCallback;
+import miuki.su.event.impl.EventRenderPlayerPre;
+import miuki.su.mapping.AbstractEventRenderPlayerCallback;
 
 public class EventRenderPlayerPreCallback
 extends AbstractEventRenderPlayerCallback {

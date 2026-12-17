@@ -1,6 +1,6 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
-import gg.vape.rotation.AdaptiveRotationController;
+import miuki.su.rotation.AdaptiveRotationController;
 
 public class SilentAuraAdaptiveRotationController
 extends AdaptiveRotationController {

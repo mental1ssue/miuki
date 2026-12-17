@@ -1,10 +1,10 @@
-package gg.vape.module.render.entity;
+package miuki.su.module.render.entity;
 
-import gg.vape.module.render.entity.RenderEntityContext;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ITextComponent;
+import miuki.su.module.render.entity.RenderEntityContext;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ITextComponent;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;

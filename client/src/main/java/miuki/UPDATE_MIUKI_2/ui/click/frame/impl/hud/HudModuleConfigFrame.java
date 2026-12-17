@@ -1,17 +1,17 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameCloseClickHandler;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameHeaderComponent;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSelectorFrame;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameCloseClickHandler;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameHeaderComponent;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSelectorFrame;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class HudModuleConfigFrame
@@ -126,8 +126,8 @@ extends Frame {
         this.I2 = false;
         this.D(false);
         this.setDisabledOverlayColor(HudModuleConfigFrame.J.i);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         HudModuleConfigFrameHeaderComponent hudModuleConfigFrameHeaderComponent = new HudModuleConfigFrameHeaderComponent(this);
         hudModuleConfigFrameHeaderComponent.getBackButton().addClickListener(new HudModuleConfigFrameCloseClickHandler(this));
         this.Y(hudModuleConfigFrameHeaderComponent);

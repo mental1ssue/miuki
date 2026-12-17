@@ -1,13 +1,13 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.friend.OnlineStatus;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsFriendListComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsRowActions;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RemoteImageTextureManager;
+import miuki.su.friend.OnlineStatus;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsFriendListComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsRowActions;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RemoteImageTextureManager;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

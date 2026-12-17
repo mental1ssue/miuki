@@ -1,18 +1,18 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.ConfirmationDialogComponent;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.ConfirmationDialogComponent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
 import org.jetbrains.annotations.Nullable;
 
 public class ProfileSnapshotApplyBarComponent
@@ -71,7 +71,7 @@ extends FlowLayoutComponent {
         this.actionLabel.addClickListener(() -> {
             ProfileSnapshotFrame profileSnapshotFrame = ClientSettings.getFrame(ProfileSnapshotFrame.class);
             if (resetAction) {
-                ConfirmationDialogComponent.showStandard(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to reset all settings?", "Reset", "reset_circle", () -> this.handleResetConfirmed(profileSnapshotFrame));
+                ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to reset all settings?", "Reset", "reset_circle", () -> this.handleResetConfirmed(profileSnapshotFrame));
             } else {
                 Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfileOrNull();
                 Profile snapshotProfile = this.getSnapshot().getProfile();

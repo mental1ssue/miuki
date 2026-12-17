@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.quickactions;
+package miuki.su.ui.click.frame.impl.quickactions;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionRowClickListener;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionRowClickListener;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 public class QuickActionRowComponent
 extends BooleanToggleComponent {

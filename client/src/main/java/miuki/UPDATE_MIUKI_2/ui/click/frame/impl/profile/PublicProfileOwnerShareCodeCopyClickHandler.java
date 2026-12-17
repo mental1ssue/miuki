@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.manager.client.PublicProfileManager;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOwnerDetailsPanel;
+import miuki.su.manager.client.PublicProfileManager;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOwnerDetailsPanel;
 import java.awt.Point;
 
 class PublicProfileOwnerShareCodeCopyClickHandler

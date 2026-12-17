@@ -1,11 +1,11 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.GlCapabilityState;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.GlScissorRect;
-import gg.vape.utils.render.PrimitiveTopology;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderMatrix4f;
+import miuki.su.utils.render.GlCapabilityState;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.GlScissorRect;
+import miuki.su.utils.render.PrimitiveTopology;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderMatrix4f;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Supplier;

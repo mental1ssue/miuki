@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.EventBus;
-import gg.vape.event.IEvent;
-import gg.vape.mapping.InsertedCallbackEventMarker;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.event.EventBus;
+import miuki.su.event.IEvent;
+import miuki.su.mapping.InsertedCallbackEventMarker;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.ui.click.component.GuiComponent;
 import java.lang.reflect.Method;
 
 public class EventInjectionSpec {

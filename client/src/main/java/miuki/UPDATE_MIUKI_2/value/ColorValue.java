@@ -1,12 +1,12 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.MutableColor;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.Value;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.MutableColor;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.Value;
 import java.awt.Color;
 import java.util.Arrays;
 import java.util.List;

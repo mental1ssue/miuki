@@ -1,8 +1,8 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.rotation.FixedRotationController;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.GuiScreen;
+import miuki.su.rotation.FixedRotationController;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.GuiScreen;
 
 public class ThresholdFixedRotationController
 extends FixedRotationController {

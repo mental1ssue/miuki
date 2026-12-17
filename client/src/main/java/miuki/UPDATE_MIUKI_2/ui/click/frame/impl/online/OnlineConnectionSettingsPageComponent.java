@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
 
 public abstract class OnlineConnectionSettingsPageComponent
 extends FlowLayoutComponent {

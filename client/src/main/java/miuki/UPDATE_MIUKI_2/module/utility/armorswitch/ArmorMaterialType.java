@@ -1,4 +1,4 @@
-package gg.vape.module.utility.armorswitch;
+package miuki.su.module.utility.armorswitch;
 
 
 public enum ArmorMaterialType {

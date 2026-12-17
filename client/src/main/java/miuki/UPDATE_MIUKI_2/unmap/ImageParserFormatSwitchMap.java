@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.ImageParser$Format;
+import miuki.su.unmap.ImageParser$Format;
 
 public class ImageParserFormatSwitchMap {
     public static final int[] FORMAT_SWITCH_MAP = new int[ImageParser$Format.values().length];

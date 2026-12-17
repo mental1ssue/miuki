@@ -1,10 +1,10 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
 import com.google.common.collect.ImmutableList;
-import gg.vape.Vape;
-import gg.vape.input.BindSet;
-import gg.vape.module.Mod;
-import gg.vape.unmap.ModBendable;
+import miuki.su.Vape;
+import miuki.su.input.BindSet;
+import miuki.su.module.Mod;
+import miuki.su.unmap.ModBendable;
 import java.util.Collections;
 import java.util.List;
 

@@ -1,8 +1,8 @@
-package gg.vape.ui.click.text;
+package miuki.su.ui.click.text;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.text.TextLabelFitSpec;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.ui.click.text.TextLabelFitSpec;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.math.BigDecimal;
 import java.util.LinkedHashMap;
 

@@ -1,23 +1,23 @@
-package gg.vape.module.combat.autoclicker;
+package miuki.su.module.combat.autoclicker;
 
-import gg.vape.Vape;
-import gg.vape.click.AutoClickerTimingState;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.input.KeyBindingInputState;
-import gg.vape.input.KeyboardInput;
-import gg.vape.input.MouseInput;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.GuiContainer;
-import gg.vape.wrapper.impl.GuiScreen;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Slot;
+import miuki.su.Vape;
+import miuki.su.click.AutoClickerTimingState;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.input.KeyBindingInputState;
+import miuki.su.input.KeyboardInput;
+import miuki.su.input.MouseInput;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.GuiContainer;
+import miuki.su.wrapper.impl.GuiScreen;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Slot;
 
 public class AutoClickerInputModule
 extends Mod {

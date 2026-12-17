@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.layout.WrappingFlowLayout;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.layout.WrappingFlowLayout;
 
 public class FlowLayoutComponent
 extends FrameComponent {
@@ -54,7 +54,7 @@ extends FrameComponent {
 
     @Override
     public double x() {
-        return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C();
+        return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C();
     }
 
     public void setLayoutWidth(double width) {
@@ -75,7 +75,7 @@ extends FrameComponent {
 
     @Override
     public double C() {
-        return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
     }
 
     public static void setLegacyState(String legacyState) {

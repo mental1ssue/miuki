@@ -1,6 +1,6 @@
-package gg.vape.reflect;
+package miuki.su.reflect;
 
-import gg.vape.reflect.Type;
+import miuki.su.reflect.Type;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
 

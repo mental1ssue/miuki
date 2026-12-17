@@ -1,10 +1,10 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.mappings.MEntity;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.mappings.MEntity;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class MEnderPearlProjectileBridge
 extends Mapping {

@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.animation.DoubleAnimation;
 import java.awt.Color;
 
 public class ProfileCardActionState {

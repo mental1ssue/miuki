@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MGuiContainer;
+import miuki.su.mapping.mappings.MGuiContainer;
 
 public class GuiContainer
 extends GuiScreen {

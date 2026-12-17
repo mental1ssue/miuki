@@ -1,13 +1,13 @@
-package gg.vape.event.forge;
+package miuki.su.event.forge;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventChat;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.ClientChatReceivedEvent;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventChat;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.ClientChatReceivedEvent;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class ForgeClientChatReceivedEvent
 implements EventListener {

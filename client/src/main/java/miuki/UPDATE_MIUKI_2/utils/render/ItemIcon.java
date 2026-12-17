@@ -1,12 +1,12 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.unmap.GLUtils;
-import gg.vape.utils.render.GlFramebuffer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ItemIconRenderBackend;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.unmap.GLUtils;
+import miuki.su.utils.render.GlFramebuffer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ItemIconRenderBackend;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.FloatBuffer;
@@ -37,12 +37,12 @@ implements ItemIconRenderBackend {
         }
         GlStateManager.depthMask(true);
         FloatBuffer previousClearColor = BufferUtils.createFloatBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.G(3106, previousClearColor);
+        miuki.su.wrapper.impl.GL11.G(3106, previousClearColor);
         Minecraft.m$src$Lgg_vape_wrapper_impl_EntityRenderer_$13begmf().B(1.0);
         ByteBuffer viewportBytes = ByteBuffer.allocateDirect(64);
         viewportBytes.order(ByteOrder.nativeOrder());
         IntBuffer viewport = viewportBytes.asIntBuffer();
-        gg.vape.wrapper.impl.GL11.X(2978, viewport);
+        miuki.su.wrapper.impl.GL11.X(2978, viewport);
         GL11.glPushMatrix();
         this.framebuffer = new GlFramebuffer(framebufferWidth, framebufferHeight, true);
         this.framebuffer.bind(true);

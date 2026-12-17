@@ -1,6 +1,6 @@
-package gg.vape.module.render.bedplates;
+package miuki.su.module.render.bedplates;
 
-import gg.vape.module.world.bedbreaker.BedTargetRenderPosition;
+import miuki.su.module.world.bedbreaker.BedTargetRenderPosition;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;

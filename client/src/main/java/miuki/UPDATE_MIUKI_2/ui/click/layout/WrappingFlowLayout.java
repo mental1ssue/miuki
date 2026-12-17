@@ -1,9 +1,9 @@
-package gg.vape.ui.click.layout;
+package miuki.su.ui.click.layout;
 
 import func.skidline.RectData;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.layout.ComponentLayout;
-import gg.vape.ui.click.layout.LayoutConstraints;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.layout.ComponentLayout;
+import miuki.su.ui.click.layout.LayoutConstraints;
 import java.util.ArrayList;
 import java.util.List;
 

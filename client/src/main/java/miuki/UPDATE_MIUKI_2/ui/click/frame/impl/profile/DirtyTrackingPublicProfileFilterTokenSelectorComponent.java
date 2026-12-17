@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileSearchFilterPanel;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileSearchFilterPanel;
 
 class DirtyTrackingPublicProfileFilterTokenSelectorComponent
 extends PublicProfileFilterTokenSelectorComponent {

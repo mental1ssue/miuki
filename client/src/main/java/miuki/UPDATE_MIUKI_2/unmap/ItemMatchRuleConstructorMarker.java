@@ -1,4 +1,4 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
 class ItemMatchRuleConstructorMarker {
     ItemMatchRuleConstructorMarker() {

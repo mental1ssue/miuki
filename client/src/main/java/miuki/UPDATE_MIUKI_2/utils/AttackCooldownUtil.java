@@ -1,8 +1,8 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.event.EventListener;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventListener;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class AttackCooldownUtil
 implements EventListener {

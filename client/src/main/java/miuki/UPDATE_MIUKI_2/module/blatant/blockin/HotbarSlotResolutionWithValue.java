@@ -1,4 +1,4 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
 import org.jetbrains.annotations.Nullable;
 

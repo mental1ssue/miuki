@@ -1,8 +1,8 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
-import gg.vape.module.Macro;
-import gg.vape.module.macro.CommandMacroAction;
-import gg.vape.module.macro.MacroAction;
+import miuki.su.module.Macro;
+import miuki.su.module.macro.CommandMacroAction;
+import miuki.su.module.macro.MacroAction;
 
 public class CommandMacro
 extends Macro {

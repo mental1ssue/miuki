@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.ProfileChangeEvent;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerProfileValueComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.ModuleCategoryFrame;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.ProfileChangeEvent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerProfileValueComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.ModuleCategoryFrame;
 
 public class InventoryCleanerProfileValueRefreshListener
 implements EventListener {

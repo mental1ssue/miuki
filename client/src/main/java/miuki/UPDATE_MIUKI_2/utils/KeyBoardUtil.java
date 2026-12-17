@@ -1,7 +1,7 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.input.InputEventDispatcher;
-import gg.vape.runtime.NativeBridge;
+import miuki.su.input.InputEventDispatcher;
+import miuki.su.runtime.NativeBridge;
 
 public class KeyBoardUtil {
     public static final int Q;

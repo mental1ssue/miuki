@@ -1,11 +1,11 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.Mod;
-import gg.vape.module.SubModule;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
+import miuki.su.module.Mod;
+import miuki.su.module.SubModule;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
 
 import java.util.ArrayList;
 import java.util.HashMap;

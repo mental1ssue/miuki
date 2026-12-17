@@ -1,14 +1,14 @@
-package gg.vape.module.render.search;
+package miuki.su.module.render.search;
 
-import gg.vape.ui.unmap.SearchBlock;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.Chunk;
-import gg.vape.wrapper.impl.ChunkSection;
-import gg.vape.wrapper.impl.ClientChunkProvider;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.ui.unmap.SearchBlock;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.Chunk;
+import miuki.su.wrapper.impl.ChunkSection;
+import miuki.su.wrapper.impl.ClientChunkProvider;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.WorldClient;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.LinkedList;

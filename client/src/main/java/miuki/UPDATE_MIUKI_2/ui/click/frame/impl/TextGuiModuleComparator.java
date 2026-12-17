@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.module.Mod;
-import gg.vape.ui.click.frame.impl.TextGuiOverlayComponent;
+import miuki.su.module.Mod;
+import miuki.su.ui.click.frame.impl.TextGuiOverlayComponent;
 import java.util.Comparator;
 
 public class TextGuiModuleComparator

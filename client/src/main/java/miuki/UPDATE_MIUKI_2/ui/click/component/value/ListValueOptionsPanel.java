@@ -1,18 +1,18 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SelectableTextRowComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.value.ListValueAddEntryInputComponent;
-import gg.vape.ui.click.component.value.RemoveLimitValueEntryHandler;
-import gg.vape.ui.click.component.value.RemoveOptionalLimitEntryHandler;
-import gg.vape.unmap.ItemLimitData;
-import gg.vape.value.LimitValue;
-import gg.vape.value.ListValue;
-import gg.vape.value.OptionalLimitEntry;
-import gg.vape.value.OptionalLimitValue;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SelectableTextRowComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.value.ListValueAddEntryInputComponent;
+import miuki.su.ui.click.component.value.RemoveLimitValueEntryHandler;
+import miuki.su.ui.click.component.value.RemoveOptionalLimitEntryHandler;
+import miuki.su.unmap.ItemLimitData;
+import miuki.su.value.LimitValue;
+import miuki.su.value.ListValue;
+import miuki.su.value.OptionalLimitEntry;
+import miuki.su.value.OptionalLimitValue;
 import java.awt.Color;
 import java.util.List;
 
@@ -30,7 +30,7 @@ extends PanelComponent {
         this.listValue = listValue;
         this.blockedList = blockedList;
         this.sidecarStyle = sidecarStyle;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         if (this.sidecarStyle) {
             this.setShowDisabledOverlay(false);
         }

@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.input.KeyboardCodeUtil;
+import miuki.su.input.KeyboardCodeUtil;
 import java.util.List;
 import java.util.UUID;
 import java.util.regex.Matcher;

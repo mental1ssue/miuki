@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.ToggleableFrameHeaderComponent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.ToggleableFrameHeaderComponent;
 
 class ToggleableFrameHeaderToggleClickHandler
 implements GuiClickListener {

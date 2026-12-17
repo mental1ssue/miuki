@@ -1,7 +1,7 @@
-package gg.vape.runtime.model;
+package miuki.su.runtime.model;
 
-import gg.vape.runtime.model.DetachedStringTree;
-import gg.vape.runtime.model.DetachedStringTreeEntry;
+import miuki.su.runtime.model.DetachedStringTree;
+import miuki.su.runtime.model.DetachedStringTreeEntry;
 import java.util.List;
 
 class DetachedStringTreeNode {

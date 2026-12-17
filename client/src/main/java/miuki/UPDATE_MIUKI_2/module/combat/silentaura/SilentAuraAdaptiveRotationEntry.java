@@ -1,6 +1,6 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
-import gg.vape.module.combat.silentaura.SilentAuraRotationMode;
+import miuki.su.module.combat.silentaura.SilentAuraRotationMode;
 
 public class SilentAuraAdaptiveRotationEntry {
     public static final int[] MODE_ORDINALS = new int[SilentAuraRotationMode.values().length];

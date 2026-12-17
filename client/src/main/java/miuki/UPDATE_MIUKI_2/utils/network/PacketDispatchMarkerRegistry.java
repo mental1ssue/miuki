@@ -1,6 +1,6 @@
-package gg.vape.utils.network;
+package miuki.su.utils.network;
 
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.Packet;
 import java.util.ArrayList;
 import java.util.List;
 

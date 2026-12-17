@@ -1,11 +1,11 @@
-package gg.vape.manager;
+package miuki.su.manager;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.module.Macro;
-import gg.vape.ui.click.frame.impl.FrameMacros;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.module.Macro;
+import miuki.su.ui.click.frame.impl.FrameMacros;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.LinkedHashSet;

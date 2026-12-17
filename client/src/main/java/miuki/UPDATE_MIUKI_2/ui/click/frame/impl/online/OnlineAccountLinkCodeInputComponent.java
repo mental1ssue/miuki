@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.friend.ui.OnlineFriendUiHelper;
-import gg.vape.ui.click.component.input.DebouncedTextInputComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineAccountLinkCodePageComponent;
-import gg.vape.ui.notification.NotificationType;
+import miuki.su.friend.ui.OnlineFriendUiHelper;
+import miuki.su.ui.click.component.input.DebouncedTextInputComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineAccountLinkCodePageComponent;
+import miuki.su.ui.notification.NotificationType;
 
 class OnlineAccountLinkCodeInputComponent
 extends DebouncedTextInputComponent {

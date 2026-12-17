@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.Profile;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
-import gg.vape.ui.click.frame.impl.profile.ProfileGlyphIconPanel;
-import gg.vape.unmap.Bendable;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
+import miuki.su.ui.click.frame.impl.profile.ProfileGlyphIconPanel;
+import miuki.su.unmap.Bendable;
 import org.jetbrains.annotations.Nullable;
 
 public class ProfilesPageOverlayController

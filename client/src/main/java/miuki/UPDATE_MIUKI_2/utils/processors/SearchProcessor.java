@@ -1,15 +1,15 @@
-package gg.vape.utils.processors;
+package miuki.su.utils.processors;
 
-import gg.vape.Vape;
-import gg.vape.ui.unmap.SearchBlock;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.datas.SearchResultData;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.Vape;
+import miuki.su.ui.unmap.SearchBlock;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.datas.SearchResultData;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.WorldClient;
 import java.util.Arrays;
 import java.util.List;
 

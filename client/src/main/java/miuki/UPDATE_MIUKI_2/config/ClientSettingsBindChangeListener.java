@@ -1,8 +1,8 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.unmap.BindChangeListener;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.unmap.BindChangeListener;
 
 class ClientSettingsBindChangeListener
 implements BindChangeListener {

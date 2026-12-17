@@ -1,4 +1,4 @@
-package gg.vape.ui.color;
+package miuki.su.ui.color;
 
 import java.awt.Color;
 import java.util.Arrays;

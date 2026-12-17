@@ -1,8 +1,8 @@
-package gg.vape.module.utility.clutch;
+package miuki.su.module.utility.clutch;
 
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.EnumFacing;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.EnumFacing;
+import miuki.su.wrapper.impl.Vec3;
 
 public class PlacementTarget {
     private BlockData cachedBlockData;

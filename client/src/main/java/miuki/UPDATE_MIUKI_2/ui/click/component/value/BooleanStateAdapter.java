@@ -1,4 +1,4 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
 public interface BooleanStateAdapter<T> {
     public T setReadOnly(boolean readOnly);

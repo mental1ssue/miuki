@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class DropdownSelectOptionComponent

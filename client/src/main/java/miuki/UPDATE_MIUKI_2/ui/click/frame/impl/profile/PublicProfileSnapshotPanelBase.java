@@ -1,24 +1,24 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.ProfileModuleSnapshot;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.config.PublicProfile;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.CenteredGlyphComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.InsetFilledSpacerComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SkeletonPlaceholderComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotApplyBarComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotModuleCountEmptyStateComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotValueRowComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayCloseButton;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayPanelBase;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
-import gg.vape.value.ValueSnapshot;
+import miuki.su.config.ProfileModuleSnapshot;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.config.PublicProfile;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.CenteredGlyphComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.InsetFilledSpacerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SkeletonPlaceholderComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotApplyBarComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotModuleCountEmptyStateComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotValueRowComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayCloseButton;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayPanelBase;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.value.ValueSnapshot;
 import java.util.List;
 import java.util.stream.Collectors;
 import org.jetbrains.annotations.Nullable;
@@ -50,7 +50,7 @@ extends PublicProfileOverlayPanelBase {
         this.getClass();
         PanelComponent panelComponent2 = new PanelComponent(d - 5.0, this.getLeftPanel().L());
         panelComponent2.setShowDisabledOverlay(false);
-        panelComponent2.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent2.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.getLeftPanel().h(panelComponent2, new Object[0]);
         panelComponent2.h(new SkeletonPlaceholderComponent(panelComponent2.A(), 20.0), new Object[0]);
         panelComponent2.h(new SpacerComponent(0.0, 2.0), new Object[0]);
@@ -111,7 +111,7 @@ extends PublicProfileOverlayPanelBase {
         panelComponent.h(new SpacerComponent(5.0, 0.0), "widthwrap");
         PanelComponent panelComponent2 = new PanelComponent(this.getLeftPanel().A(), 25.0);
         panelComponent2.setShowDisabledOverlay(false);
-        panelComponent2.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent2.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.getLeftPanel().h(panelComponent2, new Object[0]);
         this.getClass();
         panelComponent2.h(new SpacerComponent(5.0, 0.0), "widthwrap");
@@ -133,7 +133,7 @@ extends PublicProfileOverlayPanelBase {
         PanelComponent panelComponent3 = new PanelComponent(this.getLeftPanel().A(), this.getLeftPanel().L() - panelComponent2.L());
         this.getLeftPanel().h(panelComponent3, new Object[0]);
         panelComponent3.setShowDisabledOverlay(false);
-        panelComponent3.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent3.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         List<ProfileModuleSnapshot> list = this.snapshot.getSortedModules(false);
         if (this.editable && this.snapshot.getProfile() != null) {
             guiComponent = new ProfileSnapshotApplyBarComponent(this.snapshot, panelComponent3.A(), false);
@@ -148,7 +148,7 @@ extends PublicProfileOverlayPanelBase {
         panelComponent4.setShowDisabledOverlay(false);
         panelComponent4.setDisabledOverlayColor(this.getDisabledOverlayColor());
         panelComponent4.t(panelComponent4.L() - 6.0);
-        panelComponent4.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent4.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         for (ProfileModuleSnapshot profileModuleSnapshot : list) {
             PublicProfileOverlayCloseButton publicProfileOverlayCloseButton2 = new PublicProfileOverlayCloseButton(profileModuleSnapshot.getName(), 0.8, this, () -> this.openModuleDetails(profileModuleSnapshot));
             publicProfileOverlayCloseButton2.setUseExplicitWidth(true);
@@ -164,7 +164,7 @@ extends PublicProfileOverlayPanelBase {
         this.getClass();
         double d2 = d - 5.0;
         PanelComponent panelComponent = new PanelComponent(d2, 12.0);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.setShowDisabledOverlay(false);
         this.gg.h(panelComponent, new Object[0]);
         SimpleTextLabelComponent simpleTextLabelComponent = new SimpleTextLabelComponent(profileModuleSnapshot.getName(), 1.0);

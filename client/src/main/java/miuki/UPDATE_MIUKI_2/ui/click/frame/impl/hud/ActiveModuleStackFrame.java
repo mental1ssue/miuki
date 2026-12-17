@@ -1,17 +1,17 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.Mod;
-import gg.vape.module.ModuleDisplayInfo;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.FontRenderer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.ScaledResolution;
+import miuki.su.Vape;
+import miuki.su.module.Mod;
+import miuki.su.module.ModuleDisplayInfo;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.FontRenderer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.ScaledResolution;
 import java.util.ArrayList;
 import java.util.LinkedHashSet;
 

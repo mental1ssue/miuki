@@ -1,45 +1,45 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
 import com.google.gson.JsonArray;
-import gg.vape.Vape;
-import gg.vape.api.ApiHttpClient;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.api.PagedResult;
-import gg.vape.config.Profile;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.config.PublicProfile;
-import gg.vape.config.PublicProfileSortMode;
-import gg.vape.config.PublicProfileSummary;
-import gg.vape.event.EventBus;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.PublicProfileCreatedEvent;
-import gg.vape.event.impl.PublicProfileDeletedEvent;
-import gg.vape.friend.ui.OnlineConnectionStatusPanelBody;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.manager.client.OnlineConnectionState;
-import gg.vape.manager.client.PublicProfileManager;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.FilledSpacerComponent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.InsetFilledSpacerComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.component.publicprofiles.PublicProfileListEntryComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.FrameScrollbarPlacement;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.click.frame.impl.hud.HudSettingsFrameBase;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.ui.click.layout.WrappingFlowLayout;
+import miuki.su.Vape;
+import miuki.su.api.ApiHttpClient;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.api.PagedResult;
+import miuki.su.config.Profile;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.config.PublicProfile;
+import miuki.su.config.PublicProfileSortMode;
+import miuki.su.config.PublicProfileSummary;
+import miuki.su.event.EventBus;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.PublicProfileCreatedEvent;
+import miuki.su.event.impl.PublicProfileDeletedEvent;
+import miuki.su.friend.ui.OnlineConnectionStatusPanelBody;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.manager.client.OnlineConnectionState;
+import miuki.su.manager.client.PublicProfileManager;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.FilledSpacerComponent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.InsetFilledSpacerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.component.publicprofiles.PublicProfileListEntryComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.FrameScrollbarPlacement;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.frame.impl.hud.HudSettingsFrameBase;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.ui.click.layout.WrappingFlowLayout;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
@@ -94,7 +94,7 @@ implements EventListener {
         PanelComponent panelComponent2 = new PanelComponent(this.showingOwnedProfiles ? 92.0 : 8.0, panelComponent.L());
         this.profileListWrapper = new PaddedComponent(4.0, 4.0, 6.0, 6.0, panelComponent2);
         panelComponent.h(this.profileListWrapper, new Object[0]);
-        panelComponent2.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent2.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         PanelComponent panelComponent3 = new PanelComponent(panelComponent2.A(), 12.0);
         if (this.showingOwnedProfiles) {
             guiComponent = new SimpleTextLabelComponent("YOUR PUBLIC PROFILES");
@@ -112,7 +112,7 @@ implements EventListener {
         panelComponent2.h(panelComponent3, new Object[0]);
         if (this.showingOwnedProfiles) {
             PanelComponent panelComponent4 = new PanelComponent(panelComponent2.A(), panelComponent2.L() - panelComponent3.L());
-            panelComponent4.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+            panelComponent4.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
             panelComponent2.h(panelComponent4, "widthwrap");
             TextButton textButton = new TextButton("CREATE NEW", 0.8, PublicProfilesFrame.J.B, PublicProfilesFrame.J.O);
             textButton.o(panelComponent4.A());
@@ -130,7 +130,7 @@ implements EventListener {
             this.profileListPanel.setShowDisabledOverlay(false);
             this.profileListPanel.F(FrameScrollbarPlacement.OUTSIDE);
             this.profileListPanel.T(true);
-            this.profileListPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+            this.profileListPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
             panelComponent4.h(this.profileListPanel, new Object[0]);
             for (PublicProfile publicProfile : Vape.INSTANCE.getPublicProfileManager().getProfilesById().values()) {
                 this.e(publicProfile);
@@ -289,11 +289,11 @@ implements EventListener {
     public PublicProfilesFrame() {
         this.K(200.0);
         this.S(200.0);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().t(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().U(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().t(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().U(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.Y(new PublicProfilesFrameHeaderComponent(this, this, "newprofiles", "Public Profiles", 0.5).Q(PublicProfilesFrame::lambda$new$0));
         this.W();
         this.Y(false);
@@ -327,7 +327,7 @@ implements EventListener {
         this.h(new InsetFilledSpacerComponent(this.A(), 2.0, 0.5, 0.0, PublicProfilesFrame.J.l), new Object[0]);
         PanelComponent panelComponent = new PanelComponent(this.x(), 185.0);
         this.h(panelComponent, new Object[0]);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.t(panelComponent);
         FilledSpacerComponent filledSpacerComponent = new FilledSpacerComponent(1.0, panelComponent.L() + 2.0, PublicProfilesFrame.J.m);
         if (!this.showingOwnedProfiles) {
@@ -335,7 +335,7 @@ implements EventListener {
         }
         panelComponent.h(new InsetFilledSpacerComponent(4.0, 0.0, 0.5, 0.0, new Color(0, 0, 0, 0)), new Object[0]);
         this.D(panelComponent);
-        this.resultsList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.resultsList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.H(true);
     }
 
@@ -500,12 +500,12 @@ implements EventListener {
     private PanelComponent Z(@NotNull GuiComponent guiComponent, Runnable runnable) {
         PanelComponent panelComponent = new PanelComponent(guiComponent.A(), guiComponent.L() + 11.0);
         panelComponent.setDisabledOverlayColor(PublicProfilesFrame.J.m);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent.setOutlineColor(PublicProfilesFrame.J.l);
         panelComponent.setBorderWidth(1.0f);
         PanelComponent panelComponent2 = new PanelComponent(guiComponent.A(), 10.0);
         panelComponent2.setShowDisabledOverlay(false);
-        panelComponent2.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("alignright");
+        panelComponent2.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("alignright");
         panelComponent.h(panelComponent2, new Object[0]);
         SquareIconButtonComponent squareIconButtonComponent = new SquareIconButtonComponent("newclose", 1.2, new Color(0, 0, 0, 0), PublicProfilesFrame.J.h, 8.0, 8.0);
         squareIconButtonComponent.addClickListener(() -> PublicProfilesFrame.lambda$createCenteredOverlayNode$11(runnable));
@@ -624,7 +624,7 @@ implements EventListener {
     private void D(PanelComponent panelComponent) {
         this.resultsPanel = new PanelComponent(panelComponent.A() - this.profileListWrapper.A() - (double)(this.showingOwnedProfiles ? 5 : 6), panelComponent.L() + 10.0);
         this.resultsPanel.t(this.resultsPanel.L());
-        this.resultsPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.resultsPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent.h(this.resultsPanel, new Object[0]);
         this.resultsPanel.h(new SpacerComponent(0.0, 2.0), new Object[0]);
         SimpleTextLabelComponent simpleTextLabelComponent = new SimpleTextLabelComponent("ALL PUBLIC PROFILES");
@@ -647,7 +647,7 @@ implements EventListener {
         if (this.resultsList == null || this.layoutRebuildRequired) {
             this.resultsList = new PublicProfileResultsListComponent(this.resultsPanel.A() - 6.0, 50.0);
             this.resultsList.N(new WrappingFlowLayout(this.resultsList));
-            this.resultsList.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+            this.resultsList.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
             this.resultsList.N(false);
             this.resultsList.setComponentsPerRow(this.showingOwnedProfiles ? 3 : 4);
             this.resultsList.F(FrameScrollbarPlacement.OUTSIDE);

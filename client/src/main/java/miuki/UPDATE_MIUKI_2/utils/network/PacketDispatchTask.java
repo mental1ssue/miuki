@@ -1,11 +1,11 @@
-package gg.vape.utils.network;
+package miuki.su.utils.network;
 
-import gg.vape.Vape;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.utils.network.PacketDispatchMarkerRegistry;
-import gg.vape.wrapper.impl.NetworkManager;
-import gg.vape.wrapper.impl.NetworkPacketHandle;
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.Vape;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.utils.network.PacketDispatchMarkerRegistry;
+import miuki.su.wrapper.impl.NetworkManager;
+import miuki.su.wrapper.impl.NetworkPacketHandle;
+import miuki.su.wrapper.impl.Packet;
 
 public class PacketDispatchTask {
     private Packet n;

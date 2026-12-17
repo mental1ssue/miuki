@@ -1,7 +1,7 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
 
 public class InventoryCleanerProfileEditContext {
     public InventoryCleanerProfileValue profileValue;

@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.frame.impl.SessionSpoofFrame;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.frame.impl.SessionSpoofFrame;
 
 class SessionSpoofUsernameInputComponent
 extends TextInputComponentBase {

@@ -1,9 +1,9 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.account.MinecraftSessionWrapper;
-import gg.vape.mapping.mappings.MMinecraft;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.Vape;
+import miuki.su.account.MinecraftSessionWrapper;
+import miuki.su.mapping.mappings.MMinecraft;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.Map;
 

@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.ItemStack;
 
 public interface ItemIconRenderBackend {
     public void dispose();

@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.utils.TimerUtil;
+import miuki.su.utils.TimerUtil;
 
 public class NanoTimerUtil
 extends TimerUtil {

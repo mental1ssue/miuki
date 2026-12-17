@@ -1,11 +1,11 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.StringUtils;
-import gg.vape.value.Value;
+import miuki.su.Vape;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.StringUtils;
+import miuki.su.value.Value;
 import java.text.DecimalFormat;
 import java.util.Random;
 

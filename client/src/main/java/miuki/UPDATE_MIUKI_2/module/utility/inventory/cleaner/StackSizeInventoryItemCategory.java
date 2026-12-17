@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.AbstractInventoryItemCategory;
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.module.utility.inventory.cleaner.StackSizeInventoryItemCategoryBuilder;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.AbstractInventoryItemCategory;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.module.utility.inventory.cleaner.StackSizeInventoryItemCategoryBuilder;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class StackSizeInventoryItemCategory
 extends AbstractInventoryItemCategory {

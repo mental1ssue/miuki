@@ -1,7 +1,7 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;

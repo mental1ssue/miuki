@@ -1,17 +1,17 @@
-package gg.vape.module.render.animations;
+package miuki.su.module.render.animations;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventMouseButton;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.module.Mod;
-import gg.vape.combat.AttackPacketTimingTracker;
-import gg.vape.module.combat.LeftClicker;
-import gg.vape.module.combat.SilentAura;
-import gg.vape.module.render.Animations;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventMouseButton;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.module.Mod;
+import miuki.su.combat.AttackPacketTimingTracker;
+import miuki.su.module.combat.LeftClicker;
+import miuki.su.module.combat.SilentAura;
+import miuki.su.module.render.Animations;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class AnimationsBlockingState
 extends AnimationsMode {

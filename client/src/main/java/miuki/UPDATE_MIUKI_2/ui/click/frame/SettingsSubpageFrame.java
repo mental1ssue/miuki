@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.frame.CenteredPopupFrame;
-import gg.vape.ui.click.frame.CollapsibleFrame;
-import gg.vape.ui.click.frame.FrameToolbarComponent;
-import gg.vape.ui.click.frame.FrameToolbarEntry;
-import gg.vape.ui.click.frame.OutlinedFrameBase;
-import gg.vape.ui.click.frame.SettingsSectionComponent;
-import gg.vape.ui.click.frame.SettingsSectionPopupOpenClickHandler;
-import gg.vape.ui.click.frame.SettingsSubpageFrameCollapseClickHandler;
-import gg.vape.ui.click.frame.SettingsSubpageFrameRefreshClickHandler;
-import gg.vape.ui.click.layout.ComponentLayout;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.frame.CenteredPopupFrame;
+import miuki.su.ui.click.frame.CollapsibleFrame;
+import miuki.su.ui.click.frame.FrameToolbarComponent;
+import miuki.su.ui.click.frame.FrameToolbarEntry;
+import miuki.su.ui.click.frame.OutlinedFrameBase;
+import miuki.su.ui.click.frame.SettingsSectionComponent;
+import miuki.su.ui.click.frame.SettingsSectionPopupOpenClickHandler;
+import miuki.su.ui.click.frame.SettingsSubpageFrameCollapseClickHandler;
+import miuki.su.ui.click.frame.SettingsSubpageFrameRefreshClickHandler;
+import miuki.su.ui.click.layout.ComponentLayout;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -72,7 +72,7 @@ implements CollapsibleFrame {
 
     public SettingsSubpageFrame(String string, String string2, boolean bl, boolean bl2) {
         this.fW = string2;
-        ComponentLayout componentLayout = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij();
+        ComponentLayout componentLayout = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij();
         componentLayout.t(false);
         componentLayout.U(false);
         componentLayout.M(false);
@@ -196,7 +196,7 @@ implements CollapsibleFrame {
                 this.fu = ClientSettings.createPopup(this, this.fh, CenteredPopupFrame.class);
                 this.fu.n(18.0);
                 this.fu.o(d);
-                this.fh.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+                this.fh.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
                 this.fu.l$src$V$1mibm4x();
                 this.fh.h(new ColorDividerComponent(SettingsSubpageFrame.J.l, 0.5, d), new Object[0]);
                 this.fh.h(new SpacerComponent(0.0, 0.5), new Object[0]);

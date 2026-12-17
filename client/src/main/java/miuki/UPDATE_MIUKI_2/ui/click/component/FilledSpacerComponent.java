@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class FilledSpacerComponent

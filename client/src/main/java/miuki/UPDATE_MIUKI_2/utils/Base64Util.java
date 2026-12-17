@@ -1,4 +1,4 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;

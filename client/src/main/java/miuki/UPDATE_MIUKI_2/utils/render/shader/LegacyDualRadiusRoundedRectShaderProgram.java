@@ -1,6 +1,6 @@
-package gg.vape.utils.render.shader;
+package miuki.su.utils.render.shader;
 
-import gg.vape.utils.render.shader.ShaderProgram;
+import miuki.su.utils.render.shader.ShaderProgram;
 import org.lwjgl.opengl.GL20;
 
 public class LegacyDualRadiusRoundedRectShaderProgram

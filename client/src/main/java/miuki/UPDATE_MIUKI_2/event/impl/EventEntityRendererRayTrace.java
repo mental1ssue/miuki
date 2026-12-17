@@ -1,13 +1,13 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.blatant.BlockIn;
-import gg.vape.module.blatant.Scaffold;
-import gg.vape.module.none.MouseDelayFix;
-import gg.vape.module.utility.Clutch;
+import miuki.su.Vape;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.blatant.BlockIn;
+import miuki.su.module.blatant.Scaffold;
+import miuki.su.module.none.MouseDelayFix;
+import miuki.su.module.utility.Clutch;
 
 public class EventEntityRendererRayTrace
 extends Event {

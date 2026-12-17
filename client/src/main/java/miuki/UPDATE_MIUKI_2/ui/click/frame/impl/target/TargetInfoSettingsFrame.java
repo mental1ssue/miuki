@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.target;
+package miuki.su.ui.click.frame.impl.target;
 
-import gg.vape.event.EventListener;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.frame.impl.hud.HudSettingsFrameBase;
-import gg.vape.ui.click.frame.impl.target.TargetInfoPreviewComponent;
-import gg.vape.ui.click.frame.impl.target.TargetInfoSettings;
+import miuki.su.event.EventListener;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.frame.impl.hud.HudSettingsFrameBase;
+import miuki.su.ui.click.frame.impl.target.TargetInfoPreviewComponent;
+import miuki.su.ui.click.frame.impl.target.TargetInfoSettings;
 
 public class TargetInfoSettingsFrame
 extends HudSettingsFrameBase

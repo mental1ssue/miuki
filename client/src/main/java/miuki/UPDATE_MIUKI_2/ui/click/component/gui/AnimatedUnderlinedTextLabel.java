@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component.gui;
+package miuki.su.ui.click.component.gui;
 
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.gui.UnderlinedTextLabel;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.OpenGlBackendHolder;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.gui.UnderlinedTextLabel;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.OpenGlBackendHolder;
 import java.awt.Color;
 
 public class AnimatedUnderlinedTextLabel

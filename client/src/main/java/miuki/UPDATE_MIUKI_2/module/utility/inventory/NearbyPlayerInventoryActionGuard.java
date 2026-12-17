@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.inventory.InventoryActionGuard;
-import gg.vape.utils.RotationUtil;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityOtherPlayerMP;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.World;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.inventory.InventoryActionGuard;
+import miuki.su.utils.RotationUtil;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityOtherPlayerMP;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.World;
 
 public class NearbyPlayerInventoryActionGuard
 extends InventoryActionGuard {

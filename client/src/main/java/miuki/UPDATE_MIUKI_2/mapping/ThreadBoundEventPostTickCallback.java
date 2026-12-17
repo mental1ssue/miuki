@@ -1,8 +1,8 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventThreadBoundPostTick;
-import gg.vape.event.impl.EventTickBase;
-import gg.vape.mapping.ThreadBoundTickCallbackBase;
+import miuki.su.event.impl.EventThreadBoundPostTick;
+import miuki.su.event.impl.EventTickBase;
+import miuki.su.mapping.ThreadBoundTickCallbackBase;
 
 public class ThreadBoundEventPostTickCallback
 extends ThreadBoundTickCallbackBase {

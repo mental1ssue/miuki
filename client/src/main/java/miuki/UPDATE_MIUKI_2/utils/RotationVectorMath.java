@@ -1,10 +1,10 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.rotation.RotationAngles;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.FastAtanMath;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.rotation.RotationAngles;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.FastAtanMath;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.impl.Vec3;
 
 public class RotationVectorMath {
     public static final double T = Math.PI / 180;

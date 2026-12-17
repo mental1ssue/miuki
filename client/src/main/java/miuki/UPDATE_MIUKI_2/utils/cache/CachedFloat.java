@@ -1,6 +1,6 @@
-package gg.vape.utils.cache;
+package miuki.su.utils.cache;
 
-import gg.vape.utils.cache.CachedValue;
+import miuki.su.utils.cache.CachedValue;
 
 public class CachedFloat
 extends CachedValue<Float> {

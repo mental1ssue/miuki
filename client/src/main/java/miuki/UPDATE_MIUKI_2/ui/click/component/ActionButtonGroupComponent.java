@@ -1,12 +1,12 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.FilledSpacerComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.FilledSpacerComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -86,7 +86,7 @@ extends GuiComponent {
     }
 
     public ActionButtonGroupComponent(List<InteractiveComponent> buttons) {
-        this.buttonPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.buttonPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.buttonPanel.setShowDisabledOverlay(false);
         this.buttons = buttons;
         this.addChildren(this.buttonPanel);

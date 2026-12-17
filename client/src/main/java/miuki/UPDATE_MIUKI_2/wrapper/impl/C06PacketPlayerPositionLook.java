@@ -1,4 +1,4 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
 public class C06PacketPlayerPositionLook
 extends C03PacketPlayer {

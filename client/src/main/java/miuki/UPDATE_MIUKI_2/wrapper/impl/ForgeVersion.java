@@ -1,9 +1,9 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.module.MinecraftVersionComparisonOperator;
-import gg.vape.module.MinecraftVersionConstraint;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.module.MinecraftVersionComparisonOperator;
+import miuki.su.module.MinecraftVersionConstraint;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.ui.click.component.GuiComponent;
 
 public enum ForgeVersion {
     MC_1_7_10(13),

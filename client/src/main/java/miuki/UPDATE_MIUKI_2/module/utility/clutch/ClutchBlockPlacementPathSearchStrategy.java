@@ -1,15 +1,15 @@
-package gg.vape.module.utility.clutch;
+package miuki.su.module.utility.clutch;
 
-import gg.vape.module.utility.Clutch;
-import gg.vape.module.utility.clutch.BlockPathSearchStrategy;
-import gg.vape.module.utility.clutch.BlockPlacementNode;
-import gg.vape.module.utility.clutch.ClutchPlacementPathUtils;
-import gg.vape.module.utility.clutch.PlacementTarget;
-import gg.vape.utils.BlockUtil;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.World;
+import miuki.su.module.utility.Clutch;
+import miuki.su.module.utility.clutch.BlockPathSearchStrategy;
+import miuki.su.module.utility.clutch.BlockPlacementNode;
+import miuki.su.module.utility.clutch.ClutchPlacementPathUtils;
+import miuki.su.module.utility.clutch.PlacementTarget;
+import miuki.su.utils.BlockUtil;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.World;
 import java.util.HashSet;
 import java.util.Vector;
 

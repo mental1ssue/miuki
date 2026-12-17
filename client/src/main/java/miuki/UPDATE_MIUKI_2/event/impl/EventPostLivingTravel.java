@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventLivingTravelBase;
+import miuki.su.event.impl.EventLivingTravelBase;
 
 public class EventPostLivingTravel
 extends EventLivingTravelBase {

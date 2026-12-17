@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.layout.ComponentLayout;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.layout.ComponentLayout;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 
@@ -32,7 +32,7 @@ extends FrameComponent {
     public PanelComponent(double width, double height) {
         this.o(width);
         this.Y(height);
-        ComponentLayout componentLayout = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij();
+        ComponentLayout componentLayout = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij();
         componentLayout.t(false);
         componentLayout.M(false);
         componentLayout.U(false);

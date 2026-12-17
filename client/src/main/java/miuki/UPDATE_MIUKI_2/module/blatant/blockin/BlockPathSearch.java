@@ -1,9 +1,9 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.datas.BlockCoordinate;
-import gg.vape.wrapper.impl.BlockPos;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.datas.BlockCoordinate;
+import miuki.su.wrapper.impl.BlockPos;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;

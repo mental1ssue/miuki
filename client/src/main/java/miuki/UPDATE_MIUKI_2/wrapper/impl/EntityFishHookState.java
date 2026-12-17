@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEntityFishHook;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MEntityFishHook;
+import miuki.su.wrapper.Wrapper;
 
 public class EntityFishHookState
 extends Wrapper {

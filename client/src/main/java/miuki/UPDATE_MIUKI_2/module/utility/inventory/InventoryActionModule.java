@@ -1,4 +1,4 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
 public interface InventoryActionModule {
     boolean isPerformingInventoryAction();

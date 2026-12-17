@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterLogicalOperator;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterLogicalOperator;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 class InventoryFilterLogicalOperatorDividerComponent

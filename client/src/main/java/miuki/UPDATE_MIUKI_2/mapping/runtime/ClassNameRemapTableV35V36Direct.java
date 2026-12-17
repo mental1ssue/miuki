@@ -1,6 +1,6 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.runtime.ClassNameRemapTable;
+import miuki.su.mapping.runtime.ClassNameRemapTable;
 
 public class ClassNameRemapTableV35V36Direct
 extends ClassNameRemapTable {

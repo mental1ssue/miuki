@@ -1,14 +1,14 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MFontRenderer;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GlScissorRect;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.utils.render.VertexCoordinateMode;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MFontRenderer;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GlScissorRect;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.utils.render.VertexCoordinateMode;
+import miuki.su.wrapper.Wrapper;
 
 import java.awt.Color;
 import java.lang.invoke.CallSite;

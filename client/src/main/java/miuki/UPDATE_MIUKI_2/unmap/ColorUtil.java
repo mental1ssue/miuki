@@ -1,8 +1,8 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.Vape;
-import gg.vape.unmap.ColorContrastUtil;
-import gg.vape.utils.MathUtil;
+import miuki.su.Vape;
+import miuki.su.unmap.ColorContrastUtil;
+import miuki.su.utils.MathUtil;
 import java.awt.Color;
 import java.util.HashMap;
 import java.util.LinkedHashMap;

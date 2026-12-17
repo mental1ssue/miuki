@@ -1,24 +1,24 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventRenderItemInFirstPerson;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.ItemRenderer;
-import gg.vape.wrapper.impl.ItemRendererBridge;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.RayTraceResult_type;
-import gg.vape.wrapper.impl.RenderHelper;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventRenderItemInFirstPerson;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.ItemRenderer;
+import miuki.su.wrapper.impl.ItemRendererBridge;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.RayTraceResult_type;
+import miuki.su.wrapper.impl.RenderHelper;
 import org.lwjgl.opengl.GL11;
 
 public class BlockhitAnimationHudModule

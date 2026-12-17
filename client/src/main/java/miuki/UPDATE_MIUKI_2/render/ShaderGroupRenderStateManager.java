@@ -1,13 +1,13 @@
-package gg.vape.render;
+package miuki.su.render;
 
-import gg.vape.Vape;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.wrapper.impl.EntityRenderer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.ResourceLocation;
-import gg.vape.wrapper.impl.ShaderGroup;
+import miuki.su.Vape;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.wrapper.impl.EntityRenderer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.ResourceLocation;
+import miuki.su.wrapper.impl.ShaderGroup;
 
 public class ShaderGroupRenderStateManager {
     private boolean active;

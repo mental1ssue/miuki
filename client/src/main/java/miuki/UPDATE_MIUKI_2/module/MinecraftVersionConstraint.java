@@ -1,7 +1,7 @@
-package gg.vape.module;
+package miuki.su.module;
 
-import gg.vape.module.MinecraftVersionComparisonOperator;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.module.MinecraftVersionComparisonOperator;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

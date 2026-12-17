@@ -1,30 +1,30 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPostEntityRendererMouseUpdate;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.event.impl.EventPostRenderWorldPass;
-import gg.vape.event.impl.EventPostTick;
-import gg.vape.event.impl.EventPreEntityRendererMouseUpdate;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.event.impl.EventPreRenderWorldPass;
-import gg.vape.event.impl.EventRenderPlayerPost;
-import gg.vape.event.impl.EventRenderPlayerPre;
-import gg.vape.event.impl.EventTickBase;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.rotation.RotationManager;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.utils.MathUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPostEntityRendererMouseUpdate;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.event.impl.EventPostRenderWorldPass;
+import miuki.su.event.impl.EventPostTick;
+import miuki.su.event.impl.EventPreEntityRendererMouseUpdate;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.event.impl.EventPreRenderWorldPass;
+import miuki.su.event.impl.EventRenderPlayerPost;
+import miuki.su.event.impl.EventRenderPlayerPre;
+import miuki.su.event.impl.EventTickBase;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.rotation.RotationManager;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.utils.MathUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class FreeLookHudModule
 extends HudModule {

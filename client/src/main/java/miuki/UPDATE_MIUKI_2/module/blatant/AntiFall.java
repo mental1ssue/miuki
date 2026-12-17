@@ -1,23 +1,23 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.manager.ModManager;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.render.Freecam;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.Blocks;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.MovementInput;
-import gg.vape.wrapper.impl.World;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.manager.ModManager;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.render.Freecam;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.Blocks;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.MovementInput;
+import miuki.su.wrapper.impl.World;
 
 public class AntiFall
 extends Mod {

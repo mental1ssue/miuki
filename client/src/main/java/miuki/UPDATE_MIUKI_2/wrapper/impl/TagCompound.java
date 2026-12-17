@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MNBTTagCompound;
+import miuki.su.mapping.mappings.MNBTTagCompound;
 
 import java.util.Map;
 import java.util.Set;

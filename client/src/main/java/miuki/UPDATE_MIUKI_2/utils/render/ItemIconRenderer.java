@@ -1,15 +1,15 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ItemIcon;
-import gg.vape.utils.render.ItemIconKey;
-import gg.vape.utils.render.ItemIconRenderBackend;
-import gg.vape.utils.render.Post117ItemIconFramebufferRenderer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemArmor;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ItemIcon;
+import miuki.su.utils.render.ItemIconKey;
+import miuki.su.utils.render.ItemIconRenderBackend;
+import miuki.su.utils.render.Post117ItemIconFramebufferRenderer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemArmor;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.HashMap;
 
 public class ItemIconRenderer {

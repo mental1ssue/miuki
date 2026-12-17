@@ -1,13 +1,13 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventDispatchTrace;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventListenerRegistration;
-import gg.vape.event.EventListenerTiming;
-import gg.vape.event.EventListeners;
-import gg.vape.event.EventPriority;
-import gg.vape.event.EventTimingHistory;
-import gg.vape.event.IEvent;
+import miuki.su.event.EventDispatchTrace;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventListenerRegistration;
+import miuki.su.event.EventListenerTiming;
+import miuki.su.event.EventListeners;
+import miuki.su.event.EventPriority;
+import miuki.su.event.EventTimingHistory;
+import miuki.su.event.IEvent;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;

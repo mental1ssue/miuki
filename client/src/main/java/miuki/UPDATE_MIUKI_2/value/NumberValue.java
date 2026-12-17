@@ -1,9 +1,9 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.Vape;
-import gg.vape.utils.MathUtil;
-import gg.vape.value.ColorValue;
-import gg.vape.value.Value;
+import miuki.su.Vape;
+import miuki.su.utils.MathUtil;
+import miuki.su.value.ColorValue;
+import miuki.su.value.Value;
 import java.text.DecimalFormat;
 
 public class NumberValue

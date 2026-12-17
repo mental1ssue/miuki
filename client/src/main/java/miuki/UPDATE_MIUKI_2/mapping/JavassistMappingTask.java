@@ -1,15 +1,15 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.asm.transform.ClassTransformer;
-import gg.vape.event.EventBus;
-import gg.vape.event.IEvent;
-import gg.vape.mapping.expr.MethodCallInjectionExprEditor;
-import gg.vape.mapping.expr.MethodCallLineCaptureExprEditor;
-import gg.vape.mapping.expr.MethodCallReplacementExprEditor;
-import gg.vape.runtime.ClassBytecodeCache;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.LaunchClassLoader;
+import miuki.su.Vape;
+import miuki.su.asm.transform.ClassTransformer;
+import miuki.su.event.EventBus;
+import miuki.su.event.IEvent;
+import miuki.su.mapping.expr.MethodCallInjectionExprEditor;
+import miuki.su.mapping.expr.MethodCallLineCaptureExprEditor;
+import miuki.su.mapping.expr.MethodCallReplacementExprEditor;
+import miuki.su.runtime.ClassBytecodeCache;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.LaunchClassLoader;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileOutputStream;

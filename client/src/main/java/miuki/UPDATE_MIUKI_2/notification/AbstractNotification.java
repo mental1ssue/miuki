@@ -1,6 +1,6 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 import java.awt.Color;
 
 public abstract class AbstractNotification implements INotification {

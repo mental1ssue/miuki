@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingMemberSnapshot;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.utils.StringPair;
+import miuki.su.Vape;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingMemberSnapshot;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.utils.StringPair;
 import java.util.ArrayList;
 
 public class MappingProfileSnapshotRegistry {

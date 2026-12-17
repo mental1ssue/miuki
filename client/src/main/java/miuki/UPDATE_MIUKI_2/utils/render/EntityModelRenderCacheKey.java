@@ -1,8 +1,8 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.EntityOtherPlayerMP;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.EntityOtherPlayerMP;
 import java.util.Objects;
 
 public class EntityModelRenderCacheKey {

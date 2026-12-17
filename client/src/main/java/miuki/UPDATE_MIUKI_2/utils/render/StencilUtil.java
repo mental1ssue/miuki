@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.unmap.Stencil;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.wrapper.impl.Framebuffer;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.unmap.Stencil;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.wrapper.impl.Framebuffer;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.HashMap;
 import org.lwjgl.opengl.EXTFramebufferObject;
 import org.lwjgl.opengl.GL11;

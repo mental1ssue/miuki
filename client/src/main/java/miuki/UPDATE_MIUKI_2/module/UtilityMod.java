@@ -1,7 +1,7 @@
-package gg.vape.module;
+package miuki.su.module;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
 
 public class UtilityMod
 extends Mod {

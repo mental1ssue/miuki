@@ -1,4 +1,4 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
 import java.awt.Color;
 import java.lang.invoke.CallSite;

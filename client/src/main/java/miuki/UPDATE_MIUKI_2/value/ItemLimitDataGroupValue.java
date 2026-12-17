@@ -1,7 +1,7 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.ItemLimitDataGroup;
-import gg.vape.value.Value;
+import miuki.su.value.ItemLimitDataGroup;
+import miuki.su.value.Value;
 import java.util.ArrayList;
 import java.util.List;
 

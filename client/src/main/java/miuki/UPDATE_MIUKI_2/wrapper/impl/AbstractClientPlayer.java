@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.module.render.freecam.FreecamPlayerBridge;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.module.render.freecam.FreecamPlayerBridge;
+import miuki.su.ui.click.component.GuiComponent;
 
 public class AbstractClientPlayer
 extends EntityPlayer {

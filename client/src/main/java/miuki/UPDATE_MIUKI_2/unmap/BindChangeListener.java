@@ -1,4 +1,4 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
 public interface BindChangeListener {
     public void onBindChanged();

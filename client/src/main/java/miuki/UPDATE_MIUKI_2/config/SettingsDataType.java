@@ -1,9 +1,9 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.config.GlobalSettingsPayload;
-import gg.vape.config.OnlineSettingsPayload;
-import gg.vape.config.SettingsPayload;
-import gg.vape.config.SettingsScope;
+import miuki.su.config.GlobalSettingsPayload;
+import miuki.su.config.OnlineSettingsPayload;
+import miuki.su.config.SettingsPayload;
+import miuki.su.config.SettingsScope;
 
 public enum SettingsDataType {
     GLOBAL(SettingsScope.GLOBAL, GlobalSettingsPayload.class),

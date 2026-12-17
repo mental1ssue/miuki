@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerSearchCloseClickHandler;
-import gg.vape.module.utility.inventory.HotbarSlotRuleSearchInputKeyTypedListener;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.component.gui.TextButton;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerSearchCloseClickHandler;
+import miuki.su.module.utility.inventory.HotbarSlotRuleSearchInputKeyTypedListener;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.component.gui.TextButton;
 
 public class HotbarSlotRuleItemSearchComponent
 extends GuiComponent {

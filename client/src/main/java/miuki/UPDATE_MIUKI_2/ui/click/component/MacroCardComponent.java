@@ -1,19 +1,19 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
 import func.skidline.RectData;
-import gg.vape.module.Macro;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.module.Macro;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

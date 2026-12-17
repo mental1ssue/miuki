@@ -1,12 +1,12 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
 import func.skidline.RectData;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.value.ColorValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.value.ColorValue;
 
 public class ColorPreviewSwatchComponent
 extends InteractiveComponent {

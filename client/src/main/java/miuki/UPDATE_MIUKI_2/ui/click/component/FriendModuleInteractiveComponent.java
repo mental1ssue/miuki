@@ -1,13 +1,13 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.IconShape;
-import gg.vape.ui.click.component.ShapeIconComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.IconShape;
+import miuki.su.ui.click.component.ShapeIconComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import java.util.Objects;
 import java.util.function.Supplier;

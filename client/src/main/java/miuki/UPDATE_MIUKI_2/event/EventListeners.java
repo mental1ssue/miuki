@@ -1,6 +1,6 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.GuiComponent;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public class EventListeners {

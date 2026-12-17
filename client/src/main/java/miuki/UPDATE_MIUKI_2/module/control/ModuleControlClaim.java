@@ -1,6 +1,6 @@
-package gg.vape.module.control;
+package miuki.su.module.control;
 
-import gg.vape.module.Mod;
+import miuki.su.module.Mod;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;

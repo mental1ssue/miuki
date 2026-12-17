@@ -1,6 +1,6 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.ListValueSuggestionProvider;
+import miuki.su.value.ListValueSuggestionProvider;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;

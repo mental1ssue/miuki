@@ -1,6 +1,6 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.ui.font.FontFamily;
+import miuki.su.ui.font.FontFamily;
 
 public class FontFamilySwitchMap {
     public static final int[] d = new int[FontFamily.values().length];

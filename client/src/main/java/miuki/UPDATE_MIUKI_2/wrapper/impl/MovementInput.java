@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MMovementInput;
-import gg.vape.module.render.freecam.FreecamMovementInputBridge;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MMovementInput;
+import miuki.su.module.render.freecam.FreecamMovementInputBridge;
+import miuki.su.wrapper.Wrapper;
 
 public class MovementInput
 extends Wrapper {

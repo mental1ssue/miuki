@@ -1,4 +1,4 @@
-package gg.vape.click;
+package miuki.su.click;
 
 public class ClickRegionBounds {
     private int lowerBound;

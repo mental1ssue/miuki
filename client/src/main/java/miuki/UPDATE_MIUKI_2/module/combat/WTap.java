@@ -1,18 +1,18 @@
-package gg.vape.module.combat;
+package miuki.su.module.combat;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPreAttack;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPreAttack;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
 
 public class WTap
 extends Mod {

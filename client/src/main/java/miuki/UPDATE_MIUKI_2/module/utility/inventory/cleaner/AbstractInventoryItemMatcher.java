@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatchContext;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatchContext;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
 import java.util.Comparator;
 import org.jetbrains.annotations.Nullable;
 

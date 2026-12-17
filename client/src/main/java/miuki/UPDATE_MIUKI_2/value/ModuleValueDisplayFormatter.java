@@ -1,15 +1,15 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.ui.click.frame.impl.main.ClickGuiModuleCardRenderState;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ColorValue;
-import gg.vape.value.EntityTargetFilterValue;
-import gg.vape.value.LimitValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.SubModuleValue;
-import gg.vape.value.Value;
-import gg.vape.value.ValueDisplayDescriptor;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModuleCardRenderState;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ColorValue;
+import miuki.su.value.EntityTargetFilterValue;
+import miuki.su.value.LimitValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.SubModuleValue;
+import miuki.su.value.Value;
+import miuki.su.value.ValueDisplayDescriptor;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.HashSet;

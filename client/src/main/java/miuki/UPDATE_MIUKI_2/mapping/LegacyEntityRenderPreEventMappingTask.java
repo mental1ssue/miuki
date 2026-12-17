@@ -1,9 +1,9 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.EventPreRenderEntityForgeCallback;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
+import miuki.su.Vape;
+import miuki.su.mapping.EventPreRenderEntityForgeCallback;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
 
 public class LegacyEntityRenderPreEventMappingTask
 extends JavassistMappingTask {

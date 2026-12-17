@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerClickableRowComponentBase;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryItemPreviewComponent;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerClickableRowComponentBase;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryItemPreviewComponent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.wrapper.impl.ItemStack;
 import org.jetbrains.annotations.Nullable;
 
 public class InventoryItemStackSelectionRowComponent

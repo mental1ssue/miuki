@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MInventoryListBridge;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MInventoryListBridge;
+import miuki.su.wrapper.Wrapper;
 import java.util.List;
 
 public class InventoryListBridge

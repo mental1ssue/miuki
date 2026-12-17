@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.component.GuiClickListener;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.component.GuiClickListener;
 
 class HudModuleConfigFrameToggleSelectedModuleClickHandler
 implements GuiClickListener {

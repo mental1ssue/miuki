@@ -1,7 +1,7 @@
-package gg.vape.mapping.expr;
+package miuki.su.mapping.expr;
 
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappingMethod;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappingMethod;
 import javassist.CannotCompileException;
 import javassist.expr.ExprEditor;
 import javassist.expr.MethodCall;

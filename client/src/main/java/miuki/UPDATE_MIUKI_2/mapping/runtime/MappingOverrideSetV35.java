@@ -1,8 +1,8 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.mappings.MMinecraft;
-import gg.vape.mapping.mappings.MVertexFormat;
-import gg.vape.mapping.runtime.MappingOverrideSet;
+import miuki.su.mapping.mappings.MMinecraft;
+import miuki.su.mapping.mappings.MVertexFormat;
+import miuki.su.mapping.runtime.MappingOverrideSet;
 
 public class MappingOverrideSetV35
 extends MappingOverrideSet {

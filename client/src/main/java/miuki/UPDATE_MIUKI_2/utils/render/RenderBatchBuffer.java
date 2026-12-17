@@ -1,21 +1,21 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.FloatBufferObject;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.GlTextureUnitState;
-import gg.vape.utils.render.IntBufferObject;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.PrimitiveTopology;
-import gg.vape.utils.render.RenderBatch;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderBatchShaderProgram;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.utils.render.VertexArrayObject;
-import gg.vape.utils.render.VertexAttributeType;
-import gg.vape.wrapper.impl.GlStateManager;
+import miuki.su.Vape;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.FloatBufferObject;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.GlTextureUnitState;
+import miuki.su.utils.render.IntBufferObject;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.PrimitiveTopology;
+import miuki.su.utils.render.RenderBatch;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderBatchShaderProgram;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.utils.render.VertexArrayObject;
+import miuki.su.utils.render.VertexAttributeType;
+import miuki.su.wrapper.impl.GlStateManager;
 import java.nio.FloatBuffer;
 import java.nio.IntBuffer;
 import org.lwjgl.BufferUtils;
@@ -63,7 +63,7 @@ public class RenderBatchBuffer {
         if (vertexFloatCount == 0 || indexCount == 0) {
             throw new IllegalStateException("Number of vertices can't be 0");
         }
-        gg.vape.wrapper.impl.GL20.w(this.shaderProgram.modelUniformLocation, false, this.modelMatrix.toFloatBuffer());
+        miuki.su.wrapper.impl.GL20.w(this.shaderProgram.modelUniformLocation, false, this.modelMatrix.toFloatBuffer());
         if (this.topology == PrimitiveTopology.LINES || this.topology == PrimitiveTopology.LINES_LOOP) {
             OpenGlBackendHolder.backend.enableCapability(2848);
         }
@@ -130,8 +130,8 @@ public class RenderBatchBuffer {
         this.shaderProgram.bind();
         this.vertexBufferObject.bind();
         this.indexBufferObject.bind();
-        gg.vape.wrapper.impl.GL20.w(this.shaderProgram.projectionUniformLocation, false, BufferedGuiRenderPrimitives.projectionMatrix.toFloatBuffer());
-        gg.vape.wrapper.impl.GL20.w(this.shaderProgram.viewUniformLocation, false, BufferedGuiRenderPrimitives.viewMatrix.toFloatBuffer());
+        miuki.su.wrapper.impl.GL20.w(this.shaderProgram.projectionUniformLocation, false, BufferedGuiRenderPrimitives.projectionMatrix.toFloatBuffer());
+        miuki.su.wrapper.impl.GL20.w(this.shaderProgram.viewUniformLocation, false, BufferedGuiRenderPrimitives.viewMatrix.toFloatBuffer());
     }
 
     public int getVertexStride() {

@@ -1,7 +1,7 @@
-package gg.vape.module;
+package miuki.su.module;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.unmap.INamed;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.unmap.INamed;
 import java.util.ArrayList;
 import java.util.List;
 

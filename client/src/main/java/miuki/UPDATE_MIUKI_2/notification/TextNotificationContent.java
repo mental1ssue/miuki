@@ -1,8 +1,8 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.gui.WrappedTextComponent;
-import gg.vape.ui.theme.ThemeColors;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.gui.WrappedTextComponent;
+import miuki.su.ui.theme.ThemeColors;
 
 public class TextNotificationContent
 implements NotificationContent {

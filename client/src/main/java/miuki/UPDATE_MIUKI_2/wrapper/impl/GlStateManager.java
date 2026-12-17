@@ -1,11 +1,11 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MGlStateManager;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MGlStateManager;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.wrapper.Wrapper;
 
 import java.nio.IntBuffer;
 import java.util.ArrayList;

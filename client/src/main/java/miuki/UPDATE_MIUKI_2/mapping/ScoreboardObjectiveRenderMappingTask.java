@@ -1,12 +1,12 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.asm.helper.DescUtils;
-import gg.vape.asm.helper.TypedIndexedLocal;
-import gg.vape.asm.transform.ClassTransformer;
-import gg.vape.event.impl.EventScoreboardObjectiveRender;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.asm.helper.DescUtils;
+import miuki.su.asm.helper.TypedIndexedLocal;
+import miuki.su.asm.transform.ClassTransformer;
+import miuki.su.event.impl.EventScoreboardObjectiveRender;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class ScoreboardObjectiveRenderMappingTask
 extends ClassTransformer {

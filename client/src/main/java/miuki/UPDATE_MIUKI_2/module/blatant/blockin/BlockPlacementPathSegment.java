@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.utils.Vec3d;
-import gg.vape.utils.datas.BlockCoordinate;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.utils.Vec3d;
+import miuki.su.utils.datas.BlockCoordinate;
+import miuki.su.wrapper.impl.Vec3;
 import java.util.ArrayList;
 import java.util.Vector;
 

@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.unmap.ImageParser$Format;
-import gg.vape.utils.render.GlImageTexture;
+import miuki.su.Vape;
+import miuki.su.unmap.ImageParser$Format;
+import miuki.su.utils.render.GlImageTexture;
 import java.awt.Color;
 import java.awt.image.BufferedImage;
 import java.awt.image.RenderedImage;

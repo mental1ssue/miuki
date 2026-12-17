@@ -1,13 +1,13 @@
-package gg.vape.module.blatant.antibot;
+package miuki.su.module.blatant.antibot;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.unmap.ModeOption;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameProfile;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PlayerInfo;
-import gg.vape.wrapper.impl.ScorePlayerTeam;
+import miuki.su.config.ClientSettings;
+import miuki.su.unmap.ModeOption;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameProfile;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PlayerInfo;
+import miuki.su.wrapper.impl.ScorePlayerTeam;
 import java.util.Map;
 import java.util.UUID;
 

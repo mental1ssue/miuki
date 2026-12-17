@@ -1,7 +1,7 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
-import gg.vape.ui.unmap.SearchBlock;
-import gg.vape.utils.datas.HSBData;
+import miuki.su.ui.unmap.SearchBlock;
+import miuki.su.utils.datas.HSBData;
 import java.awt.Color;
 import java.util.concurrent.atomic.AtomicBoolean;
 

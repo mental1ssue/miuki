@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayPopupFrame;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayPopupFrame;
 import java.awt.Point;
 
 class PublicProfileOverlayOutsideClickCloseHandler

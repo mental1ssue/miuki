@@ -1,15 +1,15 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;
-import gg.vape.config.ClientSettings;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.input.BindActivationMode;
-import gg.vape.input.KeyboardInput;
-import gg.vape.input.MouseInput;
-import gg.vape.unmap.BendableBindList;
-import gg.vape.unmap.BindChangeListener;
-import gg.vape.utils.StringUtils;
+import miuki.su.config.ClientSettings;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.input.BindActivationMode;
+import miuki.su.input.KeyboardInput;
+import miuki.su.input.MouseInput;
+import miuki.su.unmap.BendableBindList;
+import miuki.su.unmap.BindChangeListener;
+import miuki.su.utils.StringUtils;
 import java.util.ArrayList;
 import java.util.List;
 

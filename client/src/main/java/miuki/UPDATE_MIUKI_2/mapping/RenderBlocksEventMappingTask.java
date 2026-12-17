@@ -1,18 +1,18 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventBlockFluidRender;
-import gg.vape.event.impl.EventBlockRenderBounds;
-import gg.vape.event.impl.EventLegacyXRayRenderFaceXNeg;
-import gg.vape.event.impl.EventLegacyXRayRenderFaceXPos;
-import gg.vape.event.impl.EventLegacyXRayRenderFaceYNeg;
-import gg.vape.event.impl.EventLegacyXRayRenderFaceYPos;
-import gg.vape.event.impl.EventLegacyXRayRenderFaceZNeg;
-import gg.vape.event.impl.EventLegacyXRayRenderFaceZPos;
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventBlockFluidRender;
+import miuki.su.event.impl.EventBlockRenderBounds;
+import miuki.su.event.impl.EventLegacyXRayRenderFaceXNeg;
+import miuki.su.event.impl.EventLegacyXRayRenderFaceXPos;
+import miuki.su.event.impl.EventLegacyXRayRenderFaceYNeg;
+import miuki.su.event.impl.EventLegacyXRayRenderFaceYPos;
+import miuki.su.event.impl.EventLegacyXRayRenderFaceZNeg;
+import miuki.su.event.impl.EventLegacyXRayRenderFaceZPos;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
 
 public class RenderBlocksEventMappingTask
 extends JavassistMappingTask {

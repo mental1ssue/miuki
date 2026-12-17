@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventRenderHandBase;
+import miuki.su.event.impl.EventRenderHandBase;
 
 public class EventPreRenderHand
 extends EventRenderHandBase {

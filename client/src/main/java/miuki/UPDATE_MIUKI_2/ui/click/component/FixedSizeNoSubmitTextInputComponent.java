@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.TextInputComponentBase;
 
 public class FixedSizeNoSubmitTextInputComponent
 extends TextInputComponentBase {

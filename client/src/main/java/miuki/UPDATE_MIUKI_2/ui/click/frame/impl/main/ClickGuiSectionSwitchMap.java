@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.frame.impl.main.ClickGuiSection;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSection;
 
 class ClickGuiSectionSwitchMap {
     static final int[] y = new int[ClickGuiSection.values().length];

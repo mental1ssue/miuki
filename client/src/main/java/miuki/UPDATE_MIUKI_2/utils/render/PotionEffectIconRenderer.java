@@ -1,12 +1,12 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.PotionEffectIcon;
-import gg.vape.utils.render.PotionEffectIconKey;
-import gg.vape.utils.render.PotionEffectIconRenderBackend;
-import gg.vape.utils.render.PotionEffectIconTexture;
-import gg.vape.wrapper.impl.PotionEffect;
+import miuki.su.Vape;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.PotionEffectIcon;
+import miuki.su.utils.render.PotionEffectIconKey;
+import miuki.su.utils.render.PotionEffectIconRenderBackend;
+import miuki.su.utils.render.PotionEffectIconTexture;
+import miuki.su.wrapper.impl.PotionEffect;
 import java.util.HashMap;
 
 public class PotionEffectIconRenderer {

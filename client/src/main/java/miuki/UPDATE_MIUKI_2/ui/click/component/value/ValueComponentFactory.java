@@ -1,28 +1,28 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.module.blatant.antibot.AntiBotBooleanValue;
-import gg.vape.module.blatant.antibot.AntiBotModeValue;
-import gg.vape.module.utility.inventory.HotbarSlotRuleEditorComponent;
-import gg.vape.module.utility.inventory.HotbarSlotRuleValue;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryCleanerProfileValueComponent;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.input.BindValueRowComponent;
-import gg.vape.unmap.ItemLimitData;
-import gg.vape.value.BindValue;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ColorValue;
-import gg.vape.value.EntityTargetFilterValue;
-import gg.vape.value.ListValue;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.OptionalLimitEntry;
-import gg.vape.value.RandomValue;
-import gg.vape.value.SnapshotValueAccessor;
-import gg.vape.value.StringMapValue;
-import gg.vape.value.Value;
-import gg.vape.value.ValueSnapshot;
+import miuki.su.module.blatant.antibot.AntiBotBooleanValue;
+import miuki.su.module.blatant.antibot.AntiBotModeValue;
+import miuki.su.module.utility.inventory.HotbarSlotRuleEditorComponent;
+import miuki.su.module.utility.inventory.HotbarSlotRuleValue;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryCleanerProfileValueComponent;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.input.BindValueRowComponent;
+import miuki.su.unmap.ItemLimitData;
+import miuki.su.value.BindValue;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ColorValue;
+import miuki.su.value.EntityTargetFilterValue;
+import miuki.su.value.ListValue;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.OptionalLimitEntry;
+import miuki.su.value.RandomValue;
+import miuki.su.value.SnapshotValueAccessor;
+import miuki.su.value.StringMapValue;
+import miuki.su.value.Value;
+import miuki.su.value.ValueSnapshot;
 
 public class ValueComponentFactory {
     public static GuiComponent createValueComponent(Value<?, ?> value, boolean snapshotEditor, ValueComponentMode componentMode) {

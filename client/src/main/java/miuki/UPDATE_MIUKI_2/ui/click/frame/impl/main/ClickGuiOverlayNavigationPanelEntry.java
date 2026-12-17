@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanelBase;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanelBase;
 import org.jetbrains.annotations.Nullable;
 
 public class ClickGuiOverlayNavigationPanelEntry

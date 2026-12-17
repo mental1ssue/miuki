@@ -1,11 +1,11 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.value.Value;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.value.Value;
 import java.util.ArrayList;
 import java.util.List;
 

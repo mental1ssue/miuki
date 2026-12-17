@@ -1,15 +1,15 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.module.blatant.BlockIn;
-import gg.vape.module.utility.clutch.BlockPathSearchStrategy;
-import gg.vape.module.utility.clutch.ClutchPlacementPathUtils;
-import gg.vape.module.utility.clutch.PlacementTarget;
-import gg.vape.utils.BlockUtil;
-import gg.vape.utils.Vec3d;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.World;
+import miuki.su.module.blatant.BlockIn;
+import miuki.su.module.utility.clutch.BlockPathSearchStrategy;
+import miuki.su.module.utility.clutch.ClutchPlacementPathUtils;
+import miuki.su.module.utility.clutch.PlacementTarget;
+import miuki.su.utils.BlockUtil;
+import miuki.su.utils.Vec3d;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.World;
 import java.util.ArrayList;
 import java.util.Vector;
 

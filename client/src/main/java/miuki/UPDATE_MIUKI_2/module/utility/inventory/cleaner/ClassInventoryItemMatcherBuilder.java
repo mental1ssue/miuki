@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.ClassInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilderConstructorMarker;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
-import gg.vape.module.utility.inventory.cleaner.InventoryMatcherListMode;
+import miuki.su.module.utility.inventory.cleaner.ClassInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.ClassInventoryItemMatcherBuilderConstructorMarker;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
+import miuki.su.module.utility.inventory.cleaner.InventoryMatcherListMode;
 import java.util.ArrayList;
 import java.util.List;
 

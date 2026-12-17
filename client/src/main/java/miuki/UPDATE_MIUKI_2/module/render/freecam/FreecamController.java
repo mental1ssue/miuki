@@ -1,8 +1,8 @@
-package gg.vape.module.render.freecam;
+package miuki.su.module.render.freecam;
 
-import gg.vape.Vape;
-import gg.vape.event.EventListener;
-import gg.vape.module.Mod;
+import miuki.su.Vape;
+import miuki.su.event.EventListener;
+import miuki.su.module.Mod;
 
 public abstract class FreecamController<T extends Mod>
 implements EventListener {

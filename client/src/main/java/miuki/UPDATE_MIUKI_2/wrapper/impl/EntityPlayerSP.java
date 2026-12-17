@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEntityPlayerSP;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.mapping.mappings.MEntityPlayerSP;
+import miuki.su.ui.click.component.GuiComponent;
 
 public class EntityPlayerSP
 extends AbstractClientPlayer {

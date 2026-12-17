@@ -1,17 +1,17 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventMotion;
-import gg.vape.event.impl.EventMove;
-import gg.vape.event.impl.EventPreMotion;
-import gg.vape.event.impl.EventPreMove;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventMotion;
+import miuki.su.event.impl.EventMove;
+import miuki.su.event.impl.EventPreMotion;
+import miuki.su.event.impl.EventPreMove;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PotionRegistry;
 
 public class Fly
 extends Mod {

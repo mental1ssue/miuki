@@ -1,20 +1,20 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.event.EventBus;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.ProfileChangeEvent;
-import gg.vape.module.Macro;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.CloseableFrameHeaderComponent;
-import gg.vape.ui.click.frame.CollapsibleFrame;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.OutlinedFrameBase;
-import gg.vape.ui.click.frame.impl.FrameMacrosAddMacroInputComponent;
-import gg.vape.ui.click.frame.impl.FrameMacrosEditor;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.event.EventBus;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.ProfileChangeEvent;
+import miuki.su.module.Macro;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.CloseableFrameHeaderComponent;
+import miuki.su.ui.click.frame.CollapsibleFrame;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.OutlinedFrameBase;
+import miuki.su.ui.click.frame.impl.FrameMacrosAddMacroInputComponent;
+import miuki.su.ui.click.frame.impl.FrameMacrosEditor;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.util.function.Predicate;
 
 public class FrameMacros
@@ -49,8 +49,8 @@ EventListener {
         this.S(100.0);
         this.jm = true;
         this.setVisible(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.Y(new CloseableFrameHeaderComponent(this, "newmacros", "Macros"));
         this.addChildren(new FrameMacrosAddMacroInputComponent(this));
         jo = this;
@@ -62,7 +62,7 @@ EventListener {
         this.jg = null;
     }
 
-    public FrameMacrosEditor l$src$Lgg_vape_ui_click_frame_impl_FrameMacrosEditor_$1712c36() {
+    public FrameMacrosEditor l$src$Lmiuki_su_ui_click_frame_impl_FrameMacrosEditor_$1712c36() {
         return this.jg;
     }
 

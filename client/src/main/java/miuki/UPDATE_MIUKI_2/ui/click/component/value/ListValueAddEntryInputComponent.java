@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.value.ListValueEntryInputComponentBase;
-import gg.vape.ui.click.component.value.ListValueOptionsPanel;
-import gg.vape.value.ListValue;
+import miuki.su.ui.click.component.value.ListValueEntryInputComponentBase;
+import miuki.su.ui.click.component.value.ListValueOptionsPanel;
+import miuki.su.value.ListValue;
 
 public class ListValueAddEntryInputComponent
 extends ListValueEntryInputComponentBase {

@@ -1,6 +1,6 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.IEvent;
+import miuki.su.event.IEvent;
 
 public class EventTimingRecord {
     private final int count;

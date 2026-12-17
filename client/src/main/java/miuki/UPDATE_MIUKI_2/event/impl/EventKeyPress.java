@@ -1,16 +1,16 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.Vape;
-import gg.vape.config.ClientSettings;
-import gg.vape.config.Profile;
-import gg.vape.event.EventBus;
-import gg.vape.event.EventListeners;
-import gg.vape.event.impl.EventKeyInputBase;
-import gg.vape.input.KeyboardInput;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.module.Mod;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.config.ClientSettings;
+import miuki.su.config.Profile;
+import miuki.su.event.EventBus;
+import miuki.su.event.EventListeners;
+import miuki.su.event.impl.EventKeyInputBase;
+import miuki.su.input.KeyboardInput;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.module.Mod;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class EventKeyPress
 extends EventKeyInputBase {
@@ -27,11 +27,11 @@ extends EventKeyInputBase {
 
     @Override
     public boolean fire() {
-        if (!gg.vape.module.none.ClientSettings.INSTANCE.isInputEnabled() && KeyboardInput.isKeyDown(9) && KeyboardInput.isKeyDown(114)) {
+        if (!miuki.su.module.none.ClientSettings.INSTANCE.isInputEnabled() && KeyboardInput.isKeyDown(9) && KeyboardInput.isKeyDown(114)) {
             boolean timingEnabled = EventBus.timingEnabled = !EventBus.timingEnabled;
         }
-        if (!gg.vape.module.none.ClientSettings.INSTANCE.isInputEnabled() && this.getKey() != 27) {
-            boolean handled = gg.vape.module.none.ClientSettings.INSTANCE.handleSearchShortcut(this);
+        if (!miuki.su.module.none.ClientSettings.INSTANCE.isInputEnabled() && this.getKey() != 27) {
+            boolean handled = miuki.su.module.none.ClientSettings.INSTANCE.handleSearchShortcut(this);
             return handled;
         }
         if (this.getKey() > 0 && this.isDown() && Minecraft.currentScreen().getObject() == null) {

@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEnumFacing;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MEnumFacing;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.Wrapper;
 
 public class EnumFacing
 extends Wrapper {

@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MNetHandlerPlayClient;
+import miuki.su.mapping.mappings.MNetHandlerPlayClient;
 
 public class NetHandlerPlayClient
 extends NetworkPacketHandle {

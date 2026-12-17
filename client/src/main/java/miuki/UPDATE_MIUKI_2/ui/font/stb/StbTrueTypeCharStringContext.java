@@ -1,6 +1,6 @@
-package gg.vape.ui.font.stb;
+package miuki.su.ui.font.stb;
 
-import gg.vape.ui.font.stb.StbTrueTypeVertex;
+import miuki.su.ui.font.stb.StbTrueTypeVertex;
 
 public class StbTrueTypeCharStringContext {
     public int Z;

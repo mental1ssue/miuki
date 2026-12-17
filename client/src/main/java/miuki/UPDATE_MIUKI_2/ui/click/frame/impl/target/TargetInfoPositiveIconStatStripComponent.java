@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.target;
+package miuki.su.ui.click.frame.impl.target;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.frame.impl.target.TargetInfoStatStripComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.Vape;
+import miuki.su.ui.click.frame.impl.target.TargetInfoStatStripComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 
 public class TargetInfoPositiveIconStatStripComponent

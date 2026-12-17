@@ -1,10 +1,10 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.SoundEvent;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.SoundEvent;
 
 @Deprecated
 public class EventPlaySoundAtEntity

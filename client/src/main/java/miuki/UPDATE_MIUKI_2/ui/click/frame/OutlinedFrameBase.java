@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 public abstract class OutlinedFrameBase
 extends Frame {

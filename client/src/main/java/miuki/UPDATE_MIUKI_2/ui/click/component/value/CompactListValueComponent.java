@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.value.ListValueComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.value.ListValue;
+import miuki.su.ui.click.component.value.ListValueComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.value.ListValue;
 import java.awt.Color;
 
 public class CompactListValueComponent

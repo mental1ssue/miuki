@@ -1,6 +1,6 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
-import gg.vape.value.BooleanValue;
+import miuki.su.value.BooleanValue;
 
 public class FriendNotificationSettings {
     public final BooleanValue friendOnline;

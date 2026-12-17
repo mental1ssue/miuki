@@ -1,6 +1,6 @@
-package gg.vape.runtime;
+package miuki.su.runtime;
 
-import gg.vape.runtime.NativeBridge;
+import miuki.su.runtime.NativeBridge;
 
 public class NativeBridgeLifecycleAdapter {
     public void handlePrimaryClassLoaderPhase(ClassLoader classLoader) throws Exception {

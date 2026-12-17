@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.target;
+package miuki.su.ui.click.frame.impl.target;
 
-import gg.vape.ui.click.frame.impl.target.TargetInfoEntityPreviewComponent;
-import gg.vape.ui.click.frame.impl.target.TargetInfoPreviewComponent;
-import gg.vape.wrapper.impl.EntityLivingBase;
+import miuki.su.ui.click.frame.impl.target.TargetInfoEntityPreviewComponent;
+import miuki.su.ui.click.frame.impl.target.TargetInfoPreviewComponent;
+import miuki.su.wrapper.impl.EntityLivingBase;
 
 public class TargetInfoLiveEntityPreviewComponent
 extends TargetInfoEntityPreviewComponent {

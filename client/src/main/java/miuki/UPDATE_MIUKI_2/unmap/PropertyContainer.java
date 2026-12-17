@@ -1,9 +1,9 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.PropertyContainerBooleanKeyA;
-import gg.vape.unmap.PropertyContainerBooleanKeyB;
-import gg.vape.unmap.PropertyContainerBooleanKeyC;
-import gg.vape.unmap.PropertyKey;
+import miuki.su.unmap.PropertyContainerBooleanKeyA;
+import miuki.su.unmap.PropertyContainerBooleanKeyB;
+import miuki.su.unmap.PropertyContainerBooleanKeyC;
+import miuki.su.unmap.PropertyKey;
 import java.util.HashMap;
 
 public class PropertyContainer {

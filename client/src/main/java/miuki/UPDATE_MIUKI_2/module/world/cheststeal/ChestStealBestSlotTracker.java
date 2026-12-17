@@ -1,11 +1,11 @@
-package gg.vape.module.world.cheststeal;
+package miuki.su.module.world.cheststeal;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.world.ChestSteal;
-import gg.vape.module.world.cheststeal.ChestStealSlotScore;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.world.ChestSteal;
+import miuki.su.module.world.cheststeal.ChestStealSlotScore;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 
 public class ChestStealBestSlotTracker {

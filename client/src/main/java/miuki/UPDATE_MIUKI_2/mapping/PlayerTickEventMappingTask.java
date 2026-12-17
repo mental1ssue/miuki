@@ -1,14 +1,14 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventPostPlayerTick;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.PlayerNameFormatCallback;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventPostPlayerTick;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.PlayerNameFormatCallback;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class PlayerTickEventMappingTask
 extends JavassistMappingTask {

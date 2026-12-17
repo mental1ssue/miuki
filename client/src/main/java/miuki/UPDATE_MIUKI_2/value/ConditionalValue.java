@@ -1,7 +1,7 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.Value;
-import gg.vape.value.ValueCondition;
+import miuki.su.value.Value;
+import miuki.su.value.ValueCondition;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

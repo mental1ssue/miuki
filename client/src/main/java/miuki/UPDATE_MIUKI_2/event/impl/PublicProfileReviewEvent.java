@@ -1,8 +1,8 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.config.PublicProfileReview;
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
+import miuki.su.config.PublicProfileReview;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
 
 public class PublicProfileReviewEvent
 extends Event {

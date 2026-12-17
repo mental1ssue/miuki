@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.animation.ThemeColorAnimation;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.animation.ThemeColorAnimation;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

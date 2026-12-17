@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.IconTextActionRowForwardClickMouseListener;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.IconTextActionRowForwardClickMouseListener;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class IconTextActionRowComponent

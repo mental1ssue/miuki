@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.module;
+package miuki.su.ui.click.component.module;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.utils.render.RenderUtils;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.utils.render.RenderUtils;
 
 class ModuleComponentDragStartClickHandler
 implements GuiClickListener {

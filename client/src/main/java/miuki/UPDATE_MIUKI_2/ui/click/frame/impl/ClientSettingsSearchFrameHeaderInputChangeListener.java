@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiKeyTypedListener;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiKeyTypedListener;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
 
 public class ClientSettingsSearchFrameHeaderInputChangeListener
 implements GuiKeyTypedListener {

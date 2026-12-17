@@ -1,9 +1,9 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.mappings.MPacket;
-import gg.vape.module.blatant.backtrack.BacktrackPacketQueueEntry;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.mappings.MPacket;
+import miuki.su.module.blatant.backtrack.BacktrackPacketQueueEntry;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.function.Consumer;
 

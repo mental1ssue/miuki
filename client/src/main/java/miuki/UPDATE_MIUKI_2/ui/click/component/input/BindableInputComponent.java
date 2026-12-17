@@ -1,17 +1,17 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.input.BindActivationMode;
-import gg.vape.input.BindCaptureTask;
-import gg.vape.input.KeyboardInput;
-import gg.vape.ui.click.component.ToolTips;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.input.BindableInputComponentCaptureToggleClickHandler;
-import gg.vape.ui.click.component.input.BindableInputComponentSavingBindCaptureTask;
-import gg.vape.unmap.Bendable;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.input.BindActivationMode;
+import miuki.su.input.BindCaptureTask;
+import miuki.su.input.KeyboardInput;
+import miuki.su.ui.click.component.ToolTips;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.input.BindableInputComponentCaptureToggleClickHandler;
+import miuki.su.ui.click.component.input.BindableInputComponentSavingBindCaptureTask;
+import miuki.su.unmap.Bendable;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

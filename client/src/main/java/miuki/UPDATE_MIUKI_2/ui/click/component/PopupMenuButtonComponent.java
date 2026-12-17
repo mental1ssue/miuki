@@ -1,18 +1,18 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.gui.InteractivePopupOutsideCloseMouseListener;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.gui.InteractivePopupOutsideCloseMouseListener;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;
@@ -112,7 +112,7 @@ extends InteractiveComponent {
             this.setDisabledOverlayColor(baseBackgroundColor);
         }
         this.menuPanel = new PanelComponent(110.0, 20.0);
-        this.menuPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.menuPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.menuPanel.t(120.0);
         this.menuPanel.setShowDisabledOverlay(false);
         this.menuPanel.I(true);
@@ -246,7 +246,7 @@ extends InteractiveComponent {
                 guiComponent.setExplicitHeight(12.0);
                 this.menuPanel.h(new PaddedComponent(0.0, 0.5, 0.0, 0.0, guiComponent), "wrap");
             }
-            this.menuPanel.setExplicitHeight(Math.min(this.menuPanel.d$src$D$ibccpu(), this.menuPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y()));
+            this.menuPanel.setExplicitHeight(Math.min(this.menuPanel.d$src$D$ibccpu(), this.menuPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y()));
             this.menuPanel.H(true);
             this.popupFrame = ClientSettings.createPopup(this, this.menuPanel, PopupFrame.class);
             this.popupFrame.addGlobalMouseListener(new InteractivePopupOutsideCloseMouseListener(this));

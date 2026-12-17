@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.SlotInventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryFilterRuleRowBase;
-import gg.vape.module.utility.inventory.cleaner.ui.SlotInventoryFilterRuleRowContent;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.SlotInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryFilterRuleRowBase;
+import miuki.su.module.utility.inventory.cleaner.ui.SlotInventoryFilterRuleRowContent;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

@@ -1,13 +1,13 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventHandlerEntry;
-import gg.vape.event.EventHandlerInvoker;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.ICancelableEvent;
-import gg.vape.event.IEvent;
-import gg.vape.event.impl.EventPreTick;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventHandlerEntry;
+import miuki.su.event.EventHandlerInvoker;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.ICancelableEvent;
+import miuki.su.event.IEvent;
+import miuki.su.event.impl.EventPreTick;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Collection;

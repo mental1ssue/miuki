@@ -1,4 +1,4 @@
-package gg.vape.ui.click.layout;
+package miuki.su.ui.click.layout;
 
 public class LayoutParseException
 extends Exception {

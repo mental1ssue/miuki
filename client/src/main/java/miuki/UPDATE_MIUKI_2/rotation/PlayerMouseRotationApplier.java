@@ -1,11 +1,11 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.Vape;
-import gg.vape.module.render.hud.FreeLookHudModule;
-import gg.vape.rotation.RotationManager;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.render.hud.FreeLookHudModule;
+import miuki.su.rotation.RotationManager;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class PlayerMouseRotationApplier {
     public static void applyMouseDelta(EntityPlayer player, float yawDelta, float pitchDelta) {

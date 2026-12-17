@@ -1,9 +1,9 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventBus;
-import gg.vape.event.EventListener;
-import gg.vape.event.forge.ForgeClientChatReceivedEvent;
-import gg.vape.event.listener.ClientListenerBootstrapEventListener;
+import miuki.su.event.EventBus;
+import miuki.su.event.EventListener;
+import miuki.su.event.forge.ForgeClientChatReceivedEvent;
+import miuki.su.event.listener.ClientListenerBootstrapEventListener;
 import java.util.Arrays;
 import java.util.List;
 import java.util.function.Predicate;

@@ -1,9 +1,9 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.mapping.mappings.MBuiltInRegistries;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.Registry;
+import miuki.su.Vape;
+import miuki.su.mapping.mappings.MBuiltInRegistries;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.Registry;
 
 public class BuiltInRegistries {
     private static GuiComponent[] N;

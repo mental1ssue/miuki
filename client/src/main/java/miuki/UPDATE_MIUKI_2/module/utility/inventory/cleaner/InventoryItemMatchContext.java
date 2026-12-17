@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.Vape;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.Vape;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import org.jetbrains.annotations.Nullable;
 
 public class InventoryItemMatchContext {

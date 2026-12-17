@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.Vape;
-import gg.vape.manager.client.OnlineAccountState;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.manager.client.OnlineConnectionState;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.SettingsSubpageFrame;
-import gg.vape.ui.click.frame.impl.ThemeComponentGroupFactory;
-import gg.vape.ui.click.layout.ComponentLayout;
+import miuki.su.Vape;
+import miuki.su.manager.client.OnlineAccountState;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.manager.client.OnlineConnectionState;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.SettingsSubpageFrame;
+import miuki.su.ui.click.frame.impl.ThemeComponentGroupFactory;
+import miuki.su.ui.click.layout.ComponentLayout;
 
 public class OnlineConnectionSettingsFrame
 extends SettingsSubpageFrame {
@@ -110,7 +110,7 @@ extends SettingsSubpageFrame {
             this.o(104.0);
             this.Y(160.0);
             this.xN.setShowDisabledOverlay(false);
-            ComponentLayout componentLayout = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij();
+            ComponentLayout componentLayout = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij();
             componentLayout.t(false);
             componentLayout.M(false);
             componentLayout.U(false);

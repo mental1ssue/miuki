@@ -1,11 +1,11 @@
-package gg.vape.event.listener;
+package miuki.su.event.listener;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.event.impl.EventWorldChange;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.event.impl.EventWorldChange;
+import miuki.su.wrapper.impl.WorldClient;
 
 public class WorldChangeEventDispatcher
 implements EventListener {

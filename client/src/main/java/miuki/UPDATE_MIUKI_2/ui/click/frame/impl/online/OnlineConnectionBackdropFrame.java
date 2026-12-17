@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.utils.render.BlurRegionRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.utils.render.BlurRegionRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class OnlineConnectionBackdropFrame

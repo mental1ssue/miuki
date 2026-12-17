@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.AnchoredPopupFrame;
-import gg.vape.ui.click.frame.FrameComponent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.AnchoredPopupFrame;
+import miuki.su.ui.click.frame.FrameComponent;
 import org.jetbrains.annotations.Nullable;
 
 public class PopupSelectorComponent

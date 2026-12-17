@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MMatrix4f;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MMatrix4f;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.wrapper.Wrapper;
 
 import java.nio.FloatBuffer;
 import org.lwjgl.BufferUtils;

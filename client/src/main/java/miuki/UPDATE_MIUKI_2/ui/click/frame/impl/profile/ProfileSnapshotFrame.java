@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.config.ProfileModuleSnapshot;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.ConfirmationDialogComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFrameManager;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotModuleDetailsPanel;
-import gg.vape.ui.click.frame.impl.profile.ProfileSnapshotModuleListPanel;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.config.ProfileModuleSnapshot;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.ConfirmationDialogComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFrameManager;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotModuleDetailsPanel;
+import miuki.su.ui.click.frame.impl.profile.ProfileSnapshotModuleListPanel;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 
@@ -62,7 +62,7 @@ extends Frame {
         this.rootPanel.h(paddedComponent2, new Object[0]);
         this.rootPanel.h(new SpacerComponent(2.0, 0.0), new Object[0]);
         this.rootPanel.h(this.detailsContainer, new Object[0]);
-        this.detailsContainer.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.detailsContainer.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.detailsContainer.h(panelComponent, "alignright");
         this.detailsContainer.h(this.moduleDetailsPanel, new Object[0]);
         this.closeButton.addClickListener(this::showCloseConfirmation);
@@ -126,7 +126,7 @@ extends Frame {
     }
 
     private void showCloseConfirmation() {
-        ConfirmationDialogComponent.show(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Do you want to apply changes to profile?", "Apply", null, this::applyChangesAndClose, 80.0, "Discard", this::discardChangesAndClose);
+        ConfirmationDialogComponent.show(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Do you want to apply changes to profile?", "Apply", null, this::applyChangesAndClose, 80.0, "Discard", this::discardChangesAndClose);
     }
 
     public void resetAllSettings() {

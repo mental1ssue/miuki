@@ -1,12 +1,12 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.input.KeyboardInput;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.value.StringValue;
-import gg.vape.value.Value;
+import miuki.su.input.KeyboardInput;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.value.StringValue;
+import miuki.su.value.Value;
 
 public class StringValueTextInputComponent
 extends TextInputComponentBase {

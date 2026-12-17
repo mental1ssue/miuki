@@ -1,14 +1,14 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.EntityModelFramebufferRenderer;
-import gg.vape.utils.render.EntityModelRenderBackend;
-import gg.vape.utils.render.EntityModelRenderCacheKey;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.Post117EntityModelFramebufferRenderer;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ResourceLocation;
+import miuki.su.Vape;
+import miuki.su.utils.render.EntityModelFramebufferRenderer;
+import miuki.su.utils.render.EntityModelRenderBackend;
+import miuki.su.utils.render.EntityModelRenderCacheKey;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.Post117EntityModelFramebufferRenderer;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ResourceLocation;
 import java.awt.Color;
 import java.util.HashMap;
 

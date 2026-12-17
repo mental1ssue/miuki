@@ -1,6 +1,6 @@
-package gg.vape.ui.click.text;
+package miuki.su.ui.click.text;
 
-import gg.vape.ui.click.text.TextTruncationIndexCache;
+import miuki.su.ui.click.text.TextTruncationIndexCache;
 import java.util.LinkedHashMap;
 import java.util.Map;
 

@@ -1,13 +1,13 @@
-package gg.vape.mapping.access;
+package miuki.su.mapping.access;
 
-import gg.vape.asm.helper.DescUtils;
-import gg.vape.event.GeneratedEventHandlerInvokerMarker;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.access.FieldAccessor;
-import gg.vape.mapping.access.GeneratedAccessorClassDefiner;
-import gg.vape.mapping.access.MethodInvoker;
+import miuki.su.asm.helper.DescUtils;
+import miuki.su.event.GeneratedEventHandlerInvokerMarker;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.access.FieldAccessor;
+import miuki.su.mapping.access.GeneratedAccessorClassDefiner;
+import miuki.su.mapping.access.MethodInvoker;
 import java.lang.reflect.Field;
 import java.lang.reflect.Member;
 import java.lang.reflect.Method;

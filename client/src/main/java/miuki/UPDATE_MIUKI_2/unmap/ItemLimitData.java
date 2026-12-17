@@ -1,12 +1,12 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.utils.Base64Util;
-import gg.vape.value.ToggleableListEntry;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.utils.Base64Util;
+import miuki.su.value.ToggleableListEntry;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.Arrays;
 import java.util.List;
 

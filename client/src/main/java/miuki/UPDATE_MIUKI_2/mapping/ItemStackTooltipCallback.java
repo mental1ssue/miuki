@@ -1,15 +1,15 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.InsertedEventCallback;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.TagBase;
-import gg.vape.wrapper.impl.TagCompound;
-import gg.vape.wrapper.impl.TextComponentString;
+import miuki.su.Vape;
+import miuki.su.mapping.InsertedEventCallback;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.TagBase;
+import miuki.su.wrapper.impl.TagCompound;
+import miuki.su.wrapper.impl.TextComponentString;
 import java.util.ArrayList;
 import java.util.List;
 

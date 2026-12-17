@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
 import com.google.common.base.Predicate;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.wrapper.Wrapper;
 
 public class EntitySelectors
 extends Wrapper {

@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionInputComponent;
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionRow;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionInputComponent;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionRow;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
 import java.awt.Point;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.Consumer;

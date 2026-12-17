@@ -1,4 +1,4 @@
-package gg.vape.utils.datas;
+package miuki.su.utils.datas;
 
 import java.awt.Color;
 import java.util.concurrent.atomic.AtomicBoolean;

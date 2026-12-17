@@ -1,17 +1,17 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.hud.FreeLookHudModule;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.datas.BlockData;
-import gg.vape.wrapper.impl.BlockPos;
-import gg.vape.wrapper.impl.BlockState;
-import gg.vape.wrapper.impl.EnchantmentHelper;
-import gg.vape.wrapper.impl.EntityOtherPlayerMP;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.World;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.hud.FreeLookHudModule;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.datas.BlockData;
+import miuki.su.wrapper.impl.BlockPos;
+import miuki.su.wrapper.impl.BlockState;
+import miuki.su.wrapper.impl.EnchantmentHelper;
+import miuki.su.wrapper.impl.EntityOtherPlayerMP;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.World;
 
 public class PlayerSimulationUtil {
     public static EntityOtherPlayerMP I(EntityPlayer entityPlayer) {

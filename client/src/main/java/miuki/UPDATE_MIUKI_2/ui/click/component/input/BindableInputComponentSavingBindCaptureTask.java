@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component.input;
+package miuki.su.ui.click.component.input;
 
-import gg.vape.Vape;
-import gg.vape.input.BindCaptureTask;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.unmap.Bendable;
+import miuki.su.Vape;
+import miuki.su.input.BindCaptureTask;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.unmap.Bendable;
 
 public class BindableInputComponentSavingBindCaptureTask
 extends BindCaptureTask {

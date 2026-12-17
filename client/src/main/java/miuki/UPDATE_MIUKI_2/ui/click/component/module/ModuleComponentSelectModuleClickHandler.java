@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.module;
+package miuki.su.ui.click.component.module;
 
-import gg.vape.Vape;
-import gg.vape.module.Mod;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.module.ModuleComponent;
-import gg.vape.ui.click.frame.impl.ModuleCategoryFrame;
+import miuki.su.Vape;
+import miuki.su.module.Mod;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.module.ModuleComponent;
+import miuki.su.ui.click.frame.impl.ModuleCategoryFrame;
 
 class ModuleComponentSelectModuleClickHandler
 implements GuiClickListener {

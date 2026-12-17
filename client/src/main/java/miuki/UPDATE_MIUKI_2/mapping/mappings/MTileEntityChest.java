@@ -1,14 +1,14 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.MappingMethodBuilder;
-import gg.vape.mapping.mappings.MTileEntityMobSpawner;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.config.ClientSettings;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.MappingMethodBuilder;
+import miuki.su.mapping.mappings.MTileEntityMobSpawner;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class MTileEntityChest
 extends Mapping {

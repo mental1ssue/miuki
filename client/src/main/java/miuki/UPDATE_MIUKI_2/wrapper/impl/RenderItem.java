@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MRenderItem;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MRenderItem;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.wrapper.Wrapper;
 
 import java.lang.invoke.CallSite;
 import java.lang.invoke.MethodHandle;

@@ -1,11 +1,11 @@
-package gg.vape.module.utility.autopearl;
+package miuki.su.module.utility.autopearl;
 
-import gg.vape.module.utility.autopearl.AutoPearlRotationController;
-import gg.vape.module.utility.autopearl.AutoPearlTrackedPearl;
-import gg.vape.rotation.FixedRotationController;
-import gg.vape.wrapper.impl.EntityEnderPearl;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.module.utility.autopearl.AutoPearlRotationController;
+import miuki.su.module.utility.autopearl.AutoPearlTrackedPearl;
+import miuki.su.rotation.FixedRotationController;
+import miuki.su.wrapper.impl.EntityEnderPearl;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.Vec3;
 import org.jetbrains.annotations.Nullable;
 
 public class AutoPearlAimLock

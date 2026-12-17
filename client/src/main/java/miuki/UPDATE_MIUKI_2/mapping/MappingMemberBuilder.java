@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.Mapping;
-import gg.vape.module.MinecraftVersionConstraint;
+import miuki.su.mapping.Mapping;
+import miuki.su.module.MinecraftVersionConstraint;
 import java.util.LinkedHashMap;
 import java.util.Map;
 

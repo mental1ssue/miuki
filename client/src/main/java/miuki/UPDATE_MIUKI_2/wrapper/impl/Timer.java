@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MTimer;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MTimer;
+import miuki.su.wrapper.Wrapper;
 
 public class Timer
 extends Wrapper {

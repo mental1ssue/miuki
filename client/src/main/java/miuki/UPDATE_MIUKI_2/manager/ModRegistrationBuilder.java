@@ -1,8 +1,8 @@
-package gg.vape.manager;
+package miuki.su.manager;
 
-import gg.vape.manager.ModManager;
-import gg.vape.module.MinecraftVersionConstraint;
-import gg.vape.module.Mod;
+import miuki.su.manager.ModManager;
+import miuki.su.module.MinecraftVersionConstraint;
+import miuki.su.module.Mod;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;

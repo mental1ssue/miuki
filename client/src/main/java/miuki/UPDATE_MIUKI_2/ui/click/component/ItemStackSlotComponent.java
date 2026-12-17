@@ -1,14 +1,14 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.ToolTips;
-import gg.vape.utils.EnchantmentUtil;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ItemIconRenderer;
-import gg.vape.wrapper.impl.Enchantment;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.ToolTips;
+import miuki.su.utils.EnchantmentUtil;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ItemIconRenderer;
+import miuki.su.wrapper.impl.Enchantment;
+import miuki.su.wrapper.impl.ItemStack;
 import java.awt.Color;
 import java.math.BigDecimal;
 import java.util.Map;

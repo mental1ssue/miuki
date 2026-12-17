@@ -1,14 +1,14 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
-import gg.vape.Vape;
-import gg.vape.click.ClickButton;
-import gg.vape.click.ClickEngine;
-import gg.vape.module.Category;
-import gg.vape.module.combat.ClickerMod;
-import gg.vape.module.combat.SilentAura;
-import gg.vape.module.render.Animations;
-import gg.vape.value.BooleanValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
+import miuki.su.Vape;
+import miuki.su.click.ClickButton;
+import miuki.su.click.ClickEngine;
+import miuki.su.module.Category;
+import miuki.su.module.combat.ClickerMod;
+import miuki.su.module.combat.SilentAura;
+import miuki.su.module.render.Animations;
+import miuki.su.value.BooleanValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
 
 public class SilentAuraClicker
 extends ClickerMod {

@@ -1,15 +1,15 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventStepHeightOverride;
-import gg.vape.event.impl.EventStepSnapshot;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.threads.ResetTimerThread;
-import gg.vape.wrapper.impl.CPacketPlayerPosition;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventStepHeightOverride;
+import miuki.su.event.impl.EventStepSnapshot;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.threads.ResetTimerThread;
+import miuki.su.wrapper.impl.CPacketPlayerPosition;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class Step

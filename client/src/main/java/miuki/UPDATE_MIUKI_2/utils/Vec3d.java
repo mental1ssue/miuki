@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.wrapper.impl.Vec3;
 
 public class Vec3d {
     private double z;

@@ -1,6 +1,6 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.AbstractListValueSuggestionProvider;
+import miuki.su.value.AbstractListValueSuggestionProvider;
 import java.util.ArrayList;
 import java.util.List;
 import org.jetbrains.annotations.NotNull;

@@ -1,14 +1,14 @@
-package gg.vape.ui.click.layout;
+package miuki.su.ui.click.layout;
 
 import com.google.common.collect.ImmutableList;
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.layout.LayoutAnchor;
-import gg.vape.ui.click.layout.LayoutConstraints;
-import gg.vape.ui.click.layout.LayoutDock;
-import gg.vape.ui.click.layout.LayoutManager;
-import gg.vape.ui.click.layout.LayoutParseException;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.layout.LayoutAnchor;
+import miuki.su.ui.click.layout.LayoutConstraints;
+import miuki.su.ui.click.layout.LayoutDock;
+import miuki.su.ui.click.layout.LayoutManager;
+import miuki.su.ui.click.layout.LayoutParseException;
 import java.util.AbstractMap;
 import java.util.ArrayList;
 import java.util.HashMap;

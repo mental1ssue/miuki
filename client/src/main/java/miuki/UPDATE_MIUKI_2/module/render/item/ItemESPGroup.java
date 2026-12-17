@@ -1,9 +1,9 @@
-package gg.vape.module.render.item;
+package miuki.su.module.render.item;
 
-import gg.vape.module.render.ItemESP;
-import gg.vape.wrapper.impl.EntityItem;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.render.ItemESP;
+import miuki.su.wrapper.impl.EntityItem;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

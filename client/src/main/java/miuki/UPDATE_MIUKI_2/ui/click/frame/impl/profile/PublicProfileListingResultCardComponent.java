@@ -1,16 +1,16 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.PublicProfileSummary;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.IconGlyphComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SkeletonPlaceholderComponent;
-import gg.vape.ui.click.component.gui.WrappedTextComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.config.PublicProfileSummary;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.IconGlyphComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SkeletonPlaceholderComponent;
+import miuki.su.ui.click.component.gui.WrappedTextComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import org.jetbrains.annotations.Nullable;
 
 public class PublicProfileListingResultCardComponent

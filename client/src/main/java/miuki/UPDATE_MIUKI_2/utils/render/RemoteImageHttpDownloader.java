@@ -1,6 +1,6 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;

@@ -1,10 +1,10 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.unmap.ImageParser;
-import gg.vape.unmap.ImageParser$Format;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.GlStateManager;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.unmap.ImageParser;
+import miuki.su.unmap.ImageParser$Format;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.GlStateManager;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -14,7 +14,7 @@ import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL13;
 import org.lwjgl.opengl.GL30;
 import org.lwjgl.opengl.GLContext;
-import gg.vape.utils.render.GlPixelStoreState;
+import miuki.su.utils.render.GlPixelStoreState;
 
 public class GlImageTexture {
     private static final int GL_TEXTURE_2D = 3553;

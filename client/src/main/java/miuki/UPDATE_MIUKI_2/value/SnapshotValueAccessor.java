@@ -1,8 +1,8 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.value.Value;
-import gg.vape.value.ValueAccessor;
-import gg.vape.value.ValueSnapshot;
+import miuki.su.value.Value;
+import miuki.su.value.ValueAccessor;
+import miuki.su.value.ValueSnapshot;
 
 public class SnapshotValueAccessor<K, T extends Value<K, T>>
 extends ValueAccessor {

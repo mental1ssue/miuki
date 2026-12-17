@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventRender2D;
-import gg.vape.mapping.InsertedCallbackMarker;
+import miuki.su.event.impl.EventRender2D;
+import miuki.su.mapping.InsertedCallbackMarker;
 
 public class EventRender2DStaticCallback
 extends InsertedCallbackMarker {

@@ -1,7 +1,7 @@
-package gg.vape.reflect;
+package miuki.su.reflect;
 
-import gg.vape.reflect.MappingRegistry;
-import gg.vape.reflect.ParameterResolver;
+import miuki.su.reflect.MappingRegistry;
+import miuki.su.reflect.ParameterResolver;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;

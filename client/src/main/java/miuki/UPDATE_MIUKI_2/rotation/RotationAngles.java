@@ -1,6 +1,6 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.utils.MathUtil;
+import miuki.su.utils.MathUtil;
 
 public class RotationAngles {
     private float pitch;

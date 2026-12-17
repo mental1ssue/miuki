@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 public class HudModuleConfigFrameHeaderComponent

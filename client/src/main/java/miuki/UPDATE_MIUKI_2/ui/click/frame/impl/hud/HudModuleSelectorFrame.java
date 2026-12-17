@@ -1,19 +1,19 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrame;
-import gg.vape.ui.click.frame.impl.hud.HudModuleGroupTabClickHandler;
-import gg.vape.ui.click.frame.impl.hud.HudModuleListPanel;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSearchBox;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSelectorHeaderComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrame;
+import miuki.su.ui.click.frame.impl.hud.HudModuleGroupTabClickHandler;
+import miuki.su.ui.click.frame.impl.hud.HudModuleListPanel;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSearchBox;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSelectorHeaderComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 import java.util.ArrayList;
 
@@ -128,10 +128,10 @@ extends Frame {
         this.categoryLabels = new ArrayList();
         this.categoryBar = new PanelComponent(this.A(), 18.0);
         moduleListPanel = new HudModuleListPanel(this);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().t(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().U(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().t(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().U(false);
         this.setDisabledOverlayColor(HudModuleSelectorFrame.J.i);
         this.Y(new HudModuleSelectorHeaderComponent(this));
         this.setVisible(true);
@@ -139,7 +139,7 @@ extends Frame {
         this.g(true);
         this.Y(false);
         this.addChildren(new GuiComponent[0]);
-        this.categoryBar.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.categoryBar.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         SpacerComponent spacerComponent = new SpacerComponent(12.5, 0.0);
         this.categoryBar.h(spacerComponent, new Object[0]);
         PanelComponent panelComponent = new PanelComponent((this.categoryBar.A() - spacerComponent.A()) / 2.0, this.categoryBar.L());

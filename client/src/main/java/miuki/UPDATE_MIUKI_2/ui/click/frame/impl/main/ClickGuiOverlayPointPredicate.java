@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayController;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayController;
 import java.awt.Point;
 
 class ClickGuiOverlayPointPredicate

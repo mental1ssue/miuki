@@ -1,21 +1,21 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SquareIconButtonComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.ColorChannelSliderComponent;
-import gg.vape.ui.click.component.value.ColorChannelType;
-import gg.vape.ui.click.component.value.SearchBlockEditorEnabledSyncMouseListener;
-import gg.vape.ui.click.component.value.SearchBlockEditorMouseListener;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.ui.unmap.SearchBlock;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ColorValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SquareIconButtonComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.ColorChannelSliderComponent;
+import miuki.su.ui.click.component.value.ColorChannelType;
+import miuki.su.ui.click.component.value.SearchBlockEditorEnabledSyncMouseListener;
+import miuki.su.ui.click.component.value.SearchBlockEditorMouseListener;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.ui.unmap.SearchBlock;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ColorValue;
 import java.awt.Color;
 
 public class SearchBlockEditorComponent

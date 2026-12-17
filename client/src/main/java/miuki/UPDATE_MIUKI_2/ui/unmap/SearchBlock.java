@@ -1,10 +1,10 @@
-package gg.vape.ui.unmap;
+package miuki.su.ui.unmap;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.utils.Base64Util;
-import gg.vape.utils.BlockUtil;
-import gg.vape.utils.MutableColor;
+import miuki.su.Vape;
+import miuki.su.utils.Base64Util;
+import miuki.su.utils.BlockUtil;
+import miuki.su.utils.MutableColor;
 import java.awt.Color;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.Predicate;

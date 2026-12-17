@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.module.utility.InventoryManager;
+import miuki.su.Vape;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.module.utility.InventoryManager;
 
 public class InventoryFilterPresetRegistry {
     private final InventoryFilterPresetStore slotRulePresets = new InventoryFilterPresetStore();

@@ -1,6 +1,6 @@
-package gg.vape.module.combat.crystalaura;
+package miuki.su.module.combat.crystalaura;
 
-import gg.vape.module.combat.crystalaura.CrystalAuraActionState;
+import miuki.su.module.combat.crystalaura.CrystalAuraActionState;
 
 public class CrystalAuraActionStateSwitchMap {
     public static final int[] stateOrdinals = new int[CrystalAuraActionState.values().length];

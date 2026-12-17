@@ -1,9 +1,9 @@
-package gg.vape.module.blatant;
+package miuki.su.module.blatant;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.blatant.phase.HypixelPhase;
-import gg.vape.value.SubModuleValue;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.blatant.phase.HypixelPhase;
+import miuki.su.value.SubModuleValue;
 import java.awt.Color;
 
 @Deprecated

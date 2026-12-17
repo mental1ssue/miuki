@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.PotionEntry;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.PotionEntry;
 import java.util.LinkedHashMap;
 import java.util.Map;
 

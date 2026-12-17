@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.module.utility.inventory.cleaner.AbstractTextFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.TextMatchMode;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.AbstractTextFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.TextMatchMode;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.List;
 
 public class DisplayNameFilterCondition

@@ -1,27 +1,27 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
 import func.skidline.RectData;
-import gg.vape.Vape;
-import gg.vape.input.MouseInput;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseButton;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.GuiActivationListener;
-import gg.vape.ui.click.component.GuiComponentContract;
-import gg.vape.ui.click.component.GuiKeyTypedListener;
-import gg.vape.ui.click.component.ToolTips;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.FrameOutsideChildClickFilterMouseListener;
-import gg.vape.ui.font.FontOption;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.value.Value;
+import miuki.su.Vape;
+import miuki.su.input.MouseInput;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseButton;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.GuiActivationListener;
+import miuki.su.ui.click.component.GuiComponentContract;
+import miuki.su.ui.click.component.GuiKeyTypedListener;
+import miuki.su.ui.click.component.ToolTips;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.FrameOutsideChildClickFilterMouseListener;
+import miuki.su.ui.font.FontOption;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.value.Value;
 import java.awt.Color;
 import java.awt.Point;
 import java.util.ArrayList;
@@ -474,16 +474,16 @@ implements GuiComponentContract {
         this.removable = removable;
     }
 
-    public Frame L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa() {
+    public Frame l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa() {
         if (this.parentHeader != null) {
-            return this.parentHeader.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa();
+            return this.parentHeader.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa();
         }
         FrameComponent frameComponent = this.getParentFrameComponent();
         if (frameComponent != null) {
             if (frameComponent instanceof Frame) {
                 return (Frame)frameComponent;
             }
-            return frameComponent.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa();
+            return frameComponent.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa();
         }
         if (frameComponent instanceof Frame) {
             return (Frame)frameComponent;

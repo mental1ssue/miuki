@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.Block;
-import gg.vape.wrapper.impl.BlockState;
+import miuki.su.wrapper.impl.Block;
+import miuki.su.wrapper.impl.BlockState;
 
 public class BlockStatePredicate
 extends BlockState {

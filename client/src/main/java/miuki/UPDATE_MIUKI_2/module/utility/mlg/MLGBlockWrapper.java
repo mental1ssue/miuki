@@ -1,7 +1,7 @@
-package gg.vape.module.utility.mlg;
+package miuki.su.module.utility.mlg;
 
-import gg.vape.mapping.mappings.MMLGBlockWrapper;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MMLGBlockWrapper;
+import miuki.su.wrapper.Wrapper;
 
 public class MLGBlockWrapper
 extends Wrapper {

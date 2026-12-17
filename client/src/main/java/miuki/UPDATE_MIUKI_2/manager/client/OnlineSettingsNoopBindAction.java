@@ -1,7 +1,7 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
-import gg.vape.manager.client.OnlineSettings;
-import gg.vape.unmap.Bendable;
+import miuki.su.manager.client.OnlineSettings;
+import miuki.su.unmap.Bendable;
 
 class OnlineSettingsNoopBindAction
 extends Bendable {

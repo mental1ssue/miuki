@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.HalfScaleIconButtonComponent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.FrameHeaderMainLayerClickHandler;
-import gg.vape.ui.click.frame.impl.hud.HudEditorReturnToMainLayerFrame;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.HalfScaleIconButtonComponent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.FrameHeaderMainLayerClickHandler;
+import miuki.su.ui.click.frame.impl.hud.HudEditorReturnToMainLayerFrame;
 
 public class HudEditorReturnToMainLayerHeaderComponent
 extends FrameHeaderComponent {

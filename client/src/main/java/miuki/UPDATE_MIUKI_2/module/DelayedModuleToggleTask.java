@@ -1,6 +1,6 @@
-package gg.vape.module;
+package miuki.su.module;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 
 public class DelayedModuleToggleTask
 implements Runnable {

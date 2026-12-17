@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.config.Profile;
-import gg.vape.module.Mod;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.utils.StringUtils;
+import miuki.su.config.ClientSettings;
+import miuki.su.config.Profile;
+import miuki.su.module.Mod;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.utils.StringUtils;
 import java.awt.Color;
 
 public class ProfileListEntryMetadataComponent

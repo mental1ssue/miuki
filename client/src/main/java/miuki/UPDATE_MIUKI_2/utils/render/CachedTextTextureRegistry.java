@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.CachedTextTexture;
-import gg.vape.utils.render.CachedTextTextureKey;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.utils.render.CachedTextTexture;
+import miuki.su.utils.render.CachedTextTextureKey;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.HashMap;
 
 public class CachedTextTextureRegistry {

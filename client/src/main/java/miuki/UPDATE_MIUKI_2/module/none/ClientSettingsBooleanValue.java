@@ -1,6 +1,6 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
-import gg.vape.value.BooleanValue;
+import miuki.su.value.BooleanValue;
 
 public class ClientSettingsBooleanValue
 extends BooleanValue {

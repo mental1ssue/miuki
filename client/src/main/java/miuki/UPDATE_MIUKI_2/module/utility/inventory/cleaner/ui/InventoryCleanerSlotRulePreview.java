@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
-import gg.vape.module.utility.inventory.cleaner.SlotInventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemFilterSelectionComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
+import miuki.su.module.utility.inventory.cleaner.SlotInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemFilterSelectionComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 class InventoryCleanerSlotRulePreview
 extends GuiComponent {

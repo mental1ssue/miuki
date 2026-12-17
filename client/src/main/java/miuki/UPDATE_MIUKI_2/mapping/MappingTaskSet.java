@@ -1,8 +1,8 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.MappingTask;
-import gg.vape.notification.NotificationType;
+import miuki.su.Vape;
+import miuki.su.mapping.MappingTask;
+import miuki.su.notification.NotificationType;
 import java.util.ArrayList;
 import java.util.List;
 

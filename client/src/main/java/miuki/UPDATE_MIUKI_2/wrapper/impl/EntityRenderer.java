@@ -1,9 +1,9 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MEntityRenderer;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.utils.MathUtil;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MEntityRenderer;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.utils.MathUtil;
+import miuki.su.wrapper.Wrapper;
 
 public class EntityRenderer
 extends Wrapper {
@@ -65,7 +65,7 @@ extends Wrapper {
 
     public void B(double d) {
         if (ForgeVersion.MC_1_16_5.d()) {
-            this.l$src$Lgg_vape_wrapper_impl_LightTexture_$to78f8().V();
+            this.l$src$Lmiuki_su_wrapper_impl_LightTexture_$to78f8().V();
             return;
         }
         MEntityRenderer.f(EntityRenderer.vapeInstance.getMappings().RY, this.I, d);
@@ -120,7 +120,7 @@ extends Wrapper {
         SharedModuleControlClaims.renderPass.clearClaimed();
     }
 
-    public LightTexture l$src$Lgg_vape_wrapper_impl_LightTexture_$to78f8() {
+    public LightTexture l$src$Lmiuki_su_wrapper_impl_LightTexture_$to78f8() {
         return new LightTexture(MEntityRenderer.O(EntityRenderer.vapeInstance.getMappings().RY, this.I));
     }
 
@@ -190,7 +190,7 @@ extends Wrapper {
 
     public void O(double d) {
         if (ForgeVersion.MC_1_16_5.d()) {
-            this.l$src$Lgg_vape_wrapper_impl_LightTexture_$to78f8().X();
+            this.l$src$Lmiuki_su_wrapper_impl_LightTexture_$to78f8().X();
             return;
         }
         MEntityRenderer.V(EntityRenderer.vapeInstance.getMappings().RY, this.I, d);

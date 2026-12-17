@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.unmap.ColorUtil;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.unmap.ColorUtil;
 import java.awt.Color;
 
 public abstract class SliderInputHandle

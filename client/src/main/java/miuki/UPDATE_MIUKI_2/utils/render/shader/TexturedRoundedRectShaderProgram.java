@@ -1,6 +1,6 @@
-package gg.vape.utils.render.shader;
+package miuki.su.utils.render.shader;
 
-import gg.vape.utils.render.shader.RoundedRectShaderProgram;
+import miuki.su.utils.render.shader.RoundedRectShaderProgram;
 
 public class TexturedRoundedRectShaderProgram
 extends RoundedRectShaderProgram {

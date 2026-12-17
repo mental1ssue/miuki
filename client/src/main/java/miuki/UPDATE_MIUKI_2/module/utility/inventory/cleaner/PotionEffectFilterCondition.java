@@ -1,18 +1,18 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.NumericFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.PotionEffectFilterMode;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemSplashPotion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.PotionEffect;
-import gg.vape.wrapper.impl.PotionEntry;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.NumericFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.PotionEffectFilterMode;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemSplashPotion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.PotionEntry;
+import miuki.su.wrapper.impl.PotionRegistry;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;
 

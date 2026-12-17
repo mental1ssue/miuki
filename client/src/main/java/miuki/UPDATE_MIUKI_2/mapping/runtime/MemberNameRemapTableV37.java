@@ -1,8 +1,8 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.Vape;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.runtime.MemberNameRemapTable;
+import miuki.su.Vape;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.runtime.MemberNameRemapTable;
 
 public class MemberNameRemapTableV37
 extends MemberNameRemapTable {

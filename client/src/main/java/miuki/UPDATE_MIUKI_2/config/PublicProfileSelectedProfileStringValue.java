@@ -1,10 +1,10 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.config.PublicProfileSettings;
-import gg.vape.utils.StringUtils;
-import gg.vape.value.StringValue;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.config.PublicProfileSettings;
+import miuki.su.utils.StringUtils;
+import miuki.su.value.StringValue;
 import java.util.UUID;
 
 public class PublicProfileSelectedProfileStringValue

@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.utils.ThreadBoundExecutor;
-import gg.vape.wrapper.impl.DeltaTracker;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.utils.ThreadBoundExecutor;
+import miuki.su.wrapper.impl.DeltaTracker;
 
 public class EventRenderWorldPassExecutorDrain
 extends Event {

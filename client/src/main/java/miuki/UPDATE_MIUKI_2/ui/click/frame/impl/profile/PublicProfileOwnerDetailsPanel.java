@@ -1,56 +1,56 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.api.PagedResult;
-import gg.vape.api.PublicProfilePartialJsonPayloadBuilder;
-import gg.vape.config.LegacyPublicProfile;
-import gg.vape.config.Profile;
-import gg.vape.config.ProfileSnapshot;
-import gg.vape.config.ProfilesSyncPayloadBuilder;
-import gg.vape.config.PublicProfile;
-import gg.vape.config.PublicProfileReview;
-import gg.vape.config.PublicProfileReviewDisplayType;
-import gg.vape.config.PublicProfileShareInfo;
-import gg.vape.event.EventBus;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.impl.PublicProfileReviewEvent;
-import gg.vape.manager.client.PublicProfileManager;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.sync.RemoteProfileDataMap;
-import gg.vape.ui.click.component.ConfirmationDialogComponent;
-import gg.vape.ui.click.component.DualTextLabelRowComponent;
-import gg.vape.ui.click.component.FilledSpacerComponent;
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.InsetFilledSpacerComponent;
-import gg.vape.ui.click.component.PagedResultListComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.PopupMenuButtonComponent;
-import gg.vape.ui.click.component.ProfileSelectionPopupComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SkeletonPlaceholderComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.TwoLineTextDisplayComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.component.publicprofiles.PublicProfileIdBadgeComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.frame.impl.profile.CompactPublicProfileFilterTokenSelectorComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileDateFormatUtil;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOwnerBooleanToggleClickHandler;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOwnerDetailsUnderlineIconComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOwnerFixedWidthNoSubmitInputComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOwnerShareCodeCopyClickHandler;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileReviewComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileSnapshotPanelBase;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.Vape;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.api.PagedResult;
+import miuki.su.api.PublicProfilePartialJsonPayloadBuilder;
+import miuki.su.config.LegacyPublicProfile;
+import miuki.su.config.Profile;
+import miuki.su.config.ProfileSnapshot;
+import miuki.su.config.ProfilesSyncPayloadBuilder;
+import miuki.su.config.PublicProfile;
+import miuki.su.config.PublicProfileReview;
+import miuki.su.config.PublicProfileReviewDisplayType;
+import miuki.su.config.PublicProfileShareInfo;
+import miuki.su.event.EventBus;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.impl.PublicProfileReviewEvent;
+import miuki.su.manager.client.PublicProfileManager;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.sync.RemoteProfileDataMap;
+import miuki.su.ui.click.component.ConfirmationDialogComponent;
+import miuki.su.ui.click.component.DualTextLabelRowComponent;
+import miuki.su.ui.click.component.FilledSpacerComponent;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.InsetFilledSpacerComponent;
+import miuki.su.ui.click.component.PagedResultListComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.PopupMenuButtonComponent;
+import miuki.su.ui.click.component.ProfileSelectionPopupComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SkeletonPlaceholderComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.TwoLineTextDisplayComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.component.publicprofiles.PublicProfileIdBadgeComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.frame.impl.profile.CompactPublicProfileFilterTokenSelectorComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileDateFormatUtil;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOwnerBooleanToggleClickHandler;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOwnerDetailsUnderlineIconComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOwnerFixedWidthNoSubmitInputComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOwnerShareCodeCopyClickHandler;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileReviewComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileSnapshotPanelBase;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -165,11 +165,11 @@ implements EventListener {
     }
 
     private CompletableFuture confirmDeleteProfile() {
-        return ConfirmationDialogComponent.showStandard(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to delete this public profile?", "Delete", "newtrash", this::deleteProfile);
+        return ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to delete this public profile?", "Delete", "newtrash", this::deleteProfile);
     }
 
     private CompletableFuture confirmRegenerateShareCode() {
-        return ConfirmationDialogComponent.showStandard(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to regenerate this share code?", "Regenerate", "newsync", this::regenerateShareCode);
+        return ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to regenerate this share code?", "Regenerate", "newsync", this::regenerateShareCode);
     }
 
     private void changeSourceProfile(Profile profile) {
@@ -277,7 +277,7 @@ implements EventListener {
         this.clearTabContent();
         double d = this.gg.A();
         PanelComponent panelComponent = new PanelComponent(d, 14.0);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.setShowDisabledOverlay(false);
         PanelComponent panelComponent2 = new PanelComponent(d, this.tabContent.L() - panelComponent.L() - 8.0);
         panelComponent2.t(panelComponent2.L() - 2.0);
@@ -287,7 +287,7 @@ implements EventListener {
         FlowLayoutComponent flowLayoutComponent = new FlowLayoutComponent(d);
         flowLayoutComponent.setShowDisabledOverlay(false);
         flowLayoutComponent.setDisabledOverlayColor(Color.YELLOW);
-        flowLayoutComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        flowLayoutComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent2.h(flowLayoutComponent, new Object[0]);
         this.tabContent.h(panelComponent2, new Object[0]);
         this.tabContent.h(new FilledSpacerComponent(d2, 0.5, PublicProfileOwnerDetailsPanel.J.l), new Object[0]);
@@ -372,7 +372,7 @@ implements EventListener {
         panelComponent.h(textLabel, new Object[0]);
         PanelComponent panelComponent4 = new PanelComponent(75.0, panelComponent.L());
         panelComponent4.setShowDisabledOverlay(false);
-        panelComponent4.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent4.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.h(panelComponent4, "alignright");
         TextLabel textLabel2 = new TextLabel("Cancel", 0.7, true);
         textLabel2.setTextColor(PublicProfileOwnerDetailsPanel.J.Z);
@@ -444,7 +444,7 @@ implements EventListener {
     private void showReviews() {
         this.clearTabContent();
         PanelComponent panelComponent = new PanelComponent(this.tabContent.A(), 15.0);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.t(panelComponent.L());
         panelComponent.setShowDisabledOverlay(false);
         this.tabContent.h(panelComponent, new Object[0]);
@@ -454,10 +454,10 @@ implements EventListener {
         textLabel.setSingleFutureClickListener(this::markAllReviewsRead);
         panelComponent.h(textLabel, "alignright");
         double d = this.tabContent.A();
-        double d2 = this.tabContent.L() - this.tabContent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        double d2 = this.tabContent.L() - this.tabContent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
         this.getClass();
         PagedResultListComponent pagedResultListComponent = new PagedResultListComponent(d, d2 - 5.0);
-        pagedResultListComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        pagedResultListComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         pagedResultListComponent.t(pagedResultListComponent.L());
         pagedResultListComponent.setShowDisabledOverlay(false);
         Function<PublicProfileReview, PublicProfileReviewComponent> function = this::createReviewComponent;
@@ -566,10 +566,10 @@ implements EventListener {
         this.gg.h(panelComponent, new Object[0]);
         this.tabContent = new PanelComponent(d, this.gg.L() - panelComponent.L() - 6.0);
         this.tabContent.setShowDisabledOverlay(false);
-        this.tabContent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.tabContent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.clearTabContent();
         this.gg.h(this.tabContent, new Object[0]);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         panelComponent.setShowDisabledOverlay(false);
         for (String string : this.tabs) {
             TextLabel textLabel = new TextLabel(string, 0.75);
@@ -602,7 +602,7 @@ implements EventListener {
         this.getClass();
         PanelComponent panelComponent = new PanelComponent(d - (double)(5.0f * 2.0f), this.getRightPanel().L());
         panelComponent.setShowDisabledOverlay(false);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.getRightPanel().h(panelComponent, new Object[0]);
         panelComponent.h(new SkeletonPlaceholderComponent(80.0, 10.0), new Object[0]);
         panelComponent.h(new SpacerComponent(0.0, 2.0), new Object[0]);

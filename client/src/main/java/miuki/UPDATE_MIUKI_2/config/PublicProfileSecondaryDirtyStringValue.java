@@ -1,7 +1,7 @@
-package gg.vape.config;
+package miuki.su.config;
 
-import gg.vape.config.PublicProfileSettings;
-import gg.vape.value.StringValue;
+import miuki.su.config.PublicProfileSettings;
+import miuki.su.value.StringValue;
 
 public class PublicProfileSecondaryDirtyStringValue
 extends StringValue {

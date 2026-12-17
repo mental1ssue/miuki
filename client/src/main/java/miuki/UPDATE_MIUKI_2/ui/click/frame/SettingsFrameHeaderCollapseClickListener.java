@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.CollapsibleFrame;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.SettingsFrameHeaderComponent;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.CollapsibleFrame;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.SettingsFrameHeaderComponent;
 
 class SettingsFrameHeaderCollapseClickListener
 implements GuiClickListener {

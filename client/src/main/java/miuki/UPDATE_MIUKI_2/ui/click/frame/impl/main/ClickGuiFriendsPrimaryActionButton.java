@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsFriendListComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsRowActions;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsFriendListComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsRowActions;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 
 final class ClickGuiFriendsPrimaryActionButton
 extends InteractiveComponent {

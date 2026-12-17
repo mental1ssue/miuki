@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.ResourceLocation;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.ResourceLocation;
 
 public class ResourceLocationConstantPair {
     private static GuiComponent[] controlFlowState;

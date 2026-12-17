@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderFoundation;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderFoundation;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class ArmorInventoryItemMatchers {
     public static final InventoryItemMatcher ANY_ARMOR;

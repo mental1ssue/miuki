@@ -1,6 +1,6 @@
-package gg.vape.inventory;
+package miuki.su.inventory;
 
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class InventoryClick {
     private final int windowId;

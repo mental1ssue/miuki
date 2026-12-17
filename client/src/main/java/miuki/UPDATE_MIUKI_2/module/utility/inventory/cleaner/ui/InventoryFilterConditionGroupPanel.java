@@ -1,14 +1,14 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterLogicalOperator;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterPreset;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryFilterConditionEditor;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryFilterLogicalOperatorDividerComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterLogicalOperator;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterPreset;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryFilterConditionEditor;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryFilterLogicalOperatorDividerComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
 import org.jetbrains.annotations.Nullable;
 
 class InventoryFilterConditionGroupPanel
@@ -27,7 +27,7 @@ extends PanelComponent {
         this.group = group;
         this.previousGroup = previousGroup;
         this.onChanged = onChanged;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.setShowDisabledOverlay(false);
         this.N(false);
         this.t(Double.MAX_VALUE);
@@ -46,7 +46,7 @@ extends PanelComponent {
 
     @Override
     public double C() {
-        return this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y();
+        return this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y();
     }
 
     public void p() {

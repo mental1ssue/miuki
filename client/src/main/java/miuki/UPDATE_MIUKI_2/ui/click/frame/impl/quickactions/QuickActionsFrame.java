@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame.impl.quickactions;
+package miuki.su.ui.click.frame.impl.quickactions;
 
 import func.skidline.RectData;
-import gg.vape.friend.ui.OnlineActivitySettingsFrame;
-import gg.vape.friend.ui.OnlineCombatStatsSettingsFrame;
-import gg.vape.friend.ui.OnlinePlayerPreviewSettingsFrame;
-import gg.vape.friend.ui.OnlineRadarSettingsFrame;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.none.TextGuiSettingsFrame;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.DoubleAnimation;
-import gg.vape.ui.click.component.ColorDividerComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.ClientSettingsSearchFrame;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionRowComponent;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionsHeaderCloseCallback;
-import gg.vape.ui.click.frame.impl.target.TargetInfoSettingsFrame;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.friend.ui.OnlineActivitySettingsFrame;
+import miuki.su.friend.ui.OnlineCombatStatsSettingsFrame;
+import miuki.su.friend.ui.OnlinePlayerPreviewSettingsFrame;
+import miuki.su.friend.ui.OnlineRadarSettingsFrame;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.none.TextGuiSettingsFrame;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.DoubleAnimation;
+import miuki.su.ui.click.component.ColorDividerComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrame;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrameHeaderActionComponent;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionRowComponent;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionsHeaderCloseCallback;
+import miuki.su.ui.click.frame.impl.target.TargetInfoSettingsFrame;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class QuickActionsFrame
@@ -46,8 +46,8 @@ extends Frame {
         this.I2 = false;
         this.D(false);
         this.setDisabledOverlayColor(QuickActionsFrame.J.i);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         PublicProfilesFrameHeaderActionComponent publicProfilesFrameHeaderActionComponent = new PublicProfilesFrameHeaderActionComponent(this, "newoverlays", "Overlays", 0.7);
         publicProfilesFrameHeaderActionComponent.O$src$Lgg_vape_ui_click_component_SquareIconButtonComp$z3cp96().clearClickListeners();
         publicProfilesFrameHeaderActionComponent.O$src$Lgg_vape_ui_click_component_SquareIconButtonComp$z3cp96().addClickListener(new QuickActionsHeaderCloseCallback(this));

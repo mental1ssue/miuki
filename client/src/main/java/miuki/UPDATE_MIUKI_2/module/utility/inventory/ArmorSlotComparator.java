@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.module.utility.AutoHotbar;
-import gg.vape.wrapper.impl.ItemSplashPotion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.PotionEffect;
-import gg.vape.wrapper.impl.Slot;
+import miuki.su.module.utility.AutoHotbar;
+import miuki.su.wrapper.impl.ItemSplashPotion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.Slot;
 import java.util.Comparator;
 import java.util.List;
 

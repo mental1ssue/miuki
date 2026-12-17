@@ -1,28 +1,28 @@
-package gg.vape.module.render.freecam;
+package miuki.su.module.render.freecam;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.event.impl.EventPreLivingTravel;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.Freecam;
-import gg.vape.module.render.freecam.FreecamController;
-import gg.vape.wrapper.impl.C03PacketPlayer;
-import gg.vape.wrapper.impl.C06PacketPlayerPositionLook;
-import gg.vape.wrapper.impl.CPacketPlayerPosition;
-import gg.vape.wrapper.impl.CPacketPlayer_Rotation;
-import gg.vape.wrapper.impl.EntityOtherPlayerMP;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
-import gg.vape.wrapper.impl.PacketVelocityBridge;
-import gg.vape.wrapper.impl.PlayerInteractEventAction;
-import gg.vape.wrapper.impl.PlayerPositionLookPacketModern;
-import gg.vape.wrapper.impl.SPacketEntityVelocity;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.event.impl.EventPreLivingTravel;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.Freecam;
+import miuki.su.module.render.freecam.FreecamController;
+import miuki.su.wrapper.impl.C03PacketPlayer;
+import miuki.su.wrapper.impl.C06PacketPlayerPositionLook;
+import miuki.su.wrapper.impl.CPacketPlayerPosition;
+import miuki.su.wrapper.impl.CPacketPlayer_Rotation;
+import miuki.su.wrapper.impl.EntityOtherPlayerMP;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
+import miuki.su.wrapper.impl.PacketVelocityBridge;
+import miuki.su.wrapper.impl.PlayerInteractEventAction;
+import miuki.su.wrapper.impl.PlayerPositionLookPacketModern;
+import miuki.su.wrapper.impl.SPacketEntityVelocity;
 
 public class FreecamLegacyController
 extends FreecamController<Freecam> {

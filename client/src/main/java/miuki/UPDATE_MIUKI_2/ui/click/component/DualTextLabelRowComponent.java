@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class DualTextLabelRowComponent

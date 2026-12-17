@@ -1,6 +1,6 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.MappingClassBytecodeResolver;
+import miuki.su.mapping.MappingClassBytecodeResolver;
 import javassist.ByteArrayClassPath;
 import javassist.ClassPool;
 import javassist.CtClass;

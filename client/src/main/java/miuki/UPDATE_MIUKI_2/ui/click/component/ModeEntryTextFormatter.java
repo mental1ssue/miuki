@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.OptionTextFormatter;
-import gg.vape.unmap.ModeSelection;
+import miuki.su.ui.click.component.OptionTextFormatter;
+import miuki.su.unmap.ModeSelection;
 
 public class ModeEntryTextFormatter<T extends ModeSelection>
 implements OptionTextFormatter<T> {

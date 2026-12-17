@@ -1,11 +1,11 @@
-package gg.vape.ui.click.frame.impl.target;
+package miuki.su.ui.click.frame.impl.target;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.hud.HudModuleFrameBase;
-import gg.vape.utils.RotationUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.EntityLivingBase;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.hud.HudModuleFrameBase;
+import miuki.su.utils.RotationUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.EntityLivingBase;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 

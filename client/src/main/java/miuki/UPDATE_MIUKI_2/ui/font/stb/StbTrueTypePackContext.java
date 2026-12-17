@@ -1,7 +1,7 @@
-package gg.vape.ui.font.stb;
+package miuki.su.ui.font.stb;
 
-import gg.vape.ui.font.stb.StbTrueTypeGlyphPackNode;
-import gg.vape.ui.font.stb.StbTrueTypePackAtlasState;
+import miuki.su.ui.font.stb.StbTrueTypeGlyphPackNode;
+import miuki.su.ui.font.stb.StbTrueTypePackAtlasState;
 
 public class StbTrueTypePackContext {
     public int d;

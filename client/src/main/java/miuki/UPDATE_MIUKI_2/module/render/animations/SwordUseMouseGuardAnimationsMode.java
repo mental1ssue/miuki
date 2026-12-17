@@ -1,18 +1,18 @@
-package gg.vape.module.render.animations;
+package miuki.su.module.render.animations;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventMouseButton;
-import gg.vape.module.Mod;
-import gg.vape.module.render.Animations;
-import gg.vape.module.render.animations.AnimationsMode;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.RayTraceResult_type;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventMouseButton;
+import miuki.su.module.Mod;
+import miuki.su.module.render.Animations;
+import miuki.su.module.render.animations.AnimationsMode;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.RayTraceResult_type;
 
 public class SwordUseMouseGuardAnimationsMode
 extends AnimationsMode {

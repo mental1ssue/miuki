@@ -1,11 +1,11 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonArray;
 import com.google.gson.annotations.SerializedName;
-import gg.vape.Vape;
-import gg.vape.config.RefreshableSettingsPayload;
-import gg.vape.friend.OnlineFriend;
-import gg.vape.manager.client.OnlineConnectionManager;
+import miuki.su.Vape;
+import miuki.su.config.RefreshableSettingsPayload;
+import miuki.su.friend.OnlineFriend;
+import miuki.su.manager.client.OnlineConnectionManager;
 import java.util.LinkedHashMap;
 import java.util.Map;
 

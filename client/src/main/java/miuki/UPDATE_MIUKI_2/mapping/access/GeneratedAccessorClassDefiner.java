@@ -1,7 +1,7 @@
-package gg.vape.mapping.access;
+package miuki.su.mapping.access;
 
 import com.google.common.collect.MapMaker;
-import gg.vape.mapping.access.GeneratedAccessorClassLoader;
+import miuki.su.mapping.access.GeneratedAccessorClassLoader;
 import java.util.concurrent.ConcurrentMap;
 
 public class GeneratedAccessorClassDefiner {

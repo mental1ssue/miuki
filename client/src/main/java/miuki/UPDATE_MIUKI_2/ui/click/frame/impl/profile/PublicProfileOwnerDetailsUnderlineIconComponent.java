@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOwnerDetailsPanel;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOwnerDetailsPanel;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 class PublicProfileOwnerDetailsUnderlineIconComponent

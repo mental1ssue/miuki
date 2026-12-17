@@ -1,18 +1,18 @@
-package gg.vape.module.utility.inventory;
+package miuki.su.module.utility.inventory;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.utility.inventory.HotbarSlotRule;
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
-import gg.vape.module.utility.inventory.HotbarSlotRuleItemSelectClickHandler;
-import gg.vape.module.utility.inventory.ItemStackIconButtonComponent;
-import gg.vape.ui.click.frame.InsetFrameBase;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.NonNullList;
-import gg.vape.wrapper.impl.ResourceLocation;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.utility.inventory.HotbarSlotRule;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemPickerFrame;
+import miuki.su.module.utility.inventory.HotbarSlotRuleItemSelectClickHandler;
+import miuki.su.module.utility.inventory.ItemStackIconButtonComponent;
+import miuki.su.ui.click.frame.InsetFrameBase;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.NonNullList;
+import miuki.su.wrapper.impl.ResourceLocation;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -26,9 +26,9 @@ extends InsetFrameBase {
     public HotbarSlotRuleItemListFrame(HotbarSlotRuleItemPickerFrame hotbarSlotRuleItemPickerFrame) {
         this.pickerFrame = hotbarSlotRuleItemPickerFrame;
         this.I2 = false;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().u(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().u(false);
         this.setVisible(true);
         this.rebuildItems();
     }

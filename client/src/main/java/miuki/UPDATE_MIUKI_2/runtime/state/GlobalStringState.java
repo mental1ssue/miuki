@@ -1,4 +1,4 @@
-package gg.vape.runtime.state;
+package miuki.su.runtime.state;
 
 public class GlobalStringState {
     private static String value;

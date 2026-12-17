@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.ui.click.component.gui.UnderlinedTextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineConnectionSettingsPageComponent;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.ui.click.component.gui.UnderlinedTextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineConnectionSettingsPageComponent;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class OnlineConnectionConnectingPageComponent

@@ -1,6 +1,6 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.unmap.INamed;
+import miuki.su.unmap.INamed;
 import java.util.ArrayList;
 import java.util.List;
 

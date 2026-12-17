@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.TextMatchMode;
-import gg.vape.utils.Base64Util;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.TextMatchMode;
+import miuki.su.utils.Base64Util;
 import java.util.List;
 import org.jetbrains.annotations.UnmodifiableView;
 

@@ -1,8 +1,8 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
-import gg.vape.friend.ping.PingManager;
-import gg.vape.manager.client.OnlineSettings;
-import gg.vape.unmap.Bendable;
+import miuki.su.friend.ping.PingManager;
+import miuki.su.manager.client.OnlineSettings;
+import miuki.su.unmap.Bendable;
 
 class OnlineSettingsPickPingBindAction
 extends Bendable {

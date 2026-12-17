@@ -1,16 +1,16 @@
-package gg.vape.event.listener;
+package miuki.su.event.listener;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventLivingUpdate;
-import gg.vape.event.impl.EventPacketReceive;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.SPacketEntityStatus;
-import gg.vape.wrapper.impl.WorldClient;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventLivingUpdate;
+import miuki.su.event.impl.EventPacketReceive;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.SPacketEntityStatus;
+import miuki.su.wrapper.impl.WorldClient;
 
 public class ClientListenerBootstrapEventListener
 implements EventListener {

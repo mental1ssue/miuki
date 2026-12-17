@@ -1,12 +1,12 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.Profile;
-import gg.vape.ui.click.frame.FrameNavigationButtonComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfilesSettingsFrame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ColorUtil;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.frame.FrameNavigationButtonComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfilesSettingsFrame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ColorUtil;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class ProfilesFrameNavigationButtonComponent

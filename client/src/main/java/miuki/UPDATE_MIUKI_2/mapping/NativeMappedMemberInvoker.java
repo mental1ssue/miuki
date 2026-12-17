@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.reflect.Reflections;
-import gg.vape.runtime.NativeBridge;
+import miuki.su.reflect.Reflections;
+import miuki.su.runtime.NativeBridge;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 

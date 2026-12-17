@@ -1,9 +1,9 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.ui.click.GuiScreenNativeCallbackBridge;
-import gg.vape.utils.RenderThreadTaskQueue;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderBatchManager;
+import miuki.su.ui.click.GuiScreenNativeCallbackBridge;
+import miuki.su.utils.RenderThreadTaskQueue;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderBatchManager;
 
 public class EventPostRenderTick
 extends EventRenderTickBase {

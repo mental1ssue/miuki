@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
 import com.google.common.collect.Lists;
-import gg.vape.mapping.mappings.MScoreboard;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MScoreboard;
+import miuki.su.wrapper.Wrapper;
 
 import java.util.ArrayList;
 import java.util.Collection;

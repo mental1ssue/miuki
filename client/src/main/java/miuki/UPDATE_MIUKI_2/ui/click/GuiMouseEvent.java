@@ -1,8 +1,8 @@
-package gg.vape.ui.click;
+package miuki.su.ui.click;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.ui.click.MouseButton;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.ui.click.MouseButton;
 
 public class GuiMouseEvent
 extends Event {

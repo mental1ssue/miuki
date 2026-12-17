@@ -1,8 +1,8 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.unmap.INamed;
-import gg.vape.unmap.PropertyContainer;
-import gg.vape.value.ModeValue;
+import miuki.su.unmap.INamed;
+import miuki.su.unmap.PropertyContainer;
+import miuki.su.value.ModeValue;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;

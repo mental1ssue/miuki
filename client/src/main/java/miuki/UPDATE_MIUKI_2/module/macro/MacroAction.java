@@ -1,4 +1,4 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
 public interface MacroAction {
     boolean isFinished();

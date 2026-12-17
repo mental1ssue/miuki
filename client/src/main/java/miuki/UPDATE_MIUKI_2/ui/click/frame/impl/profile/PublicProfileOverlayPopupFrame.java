@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayCloseClickHandler;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileOverlayOutsideClickCloseHandler;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayCloseClickHandler;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileOverlayOutsideClickCloseHandler;
 import java.awt.Color;
 
 public class PublicProfileOverlayPopupFrame
@@ -52,7 +52,7 @@ extends PopupFrame {
     public void c() {
         this.K(this.X$src$Lgg_vape_ui_click_frame_Frame_$1aw5qf9().G$src$D$1b2f02a());
         this.S(this.X$src$Lgg_vape_ui_click_frame_Frame_$1aw5qf9().n());
-        this.overlayContainer.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().z(this.overlayContent, "offsetx " + this.offsetX + ", offsety " + this.offsetY);
+        this.overlayContainer.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().z(this.overlayContent, "offsetx " + this.offsetX + ", offsety " + this.offsetY);
         this.l$src$V$1mibm4x();
         super.c();
     }

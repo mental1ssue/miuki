@@ -1,7 +1,7 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.runtime.MemberNameRemapTableV100;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.runtime.MemberNameRemapTableV100;
 
 public class MemberNameRemapTableV110
 extends MemberNameRemapTableV100 {

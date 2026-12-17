@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosController;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosController;
 
 public class ClickGuiMacrosLabelInput
 extends LabeledTextInputComponent {

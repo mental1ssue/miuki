@@ -1,16 +1,16 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.input.BindActivationMode;
-import gg.vape.input.BindSet;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.unmap.INamed;
-import gg.vape.value.BindValue;
-import gg.vape.value.Value;
-import gg.vape.value.ValueSnapshot;
+import miuki.su.input.BindActivationMode;
+import miuki.su.input.BindSet;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.unmap.INamed;
+import miuki.su.value.BindValue;
+import miuki.su.value.Value;
+import miuki.su.value.ValueSnapshot;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;

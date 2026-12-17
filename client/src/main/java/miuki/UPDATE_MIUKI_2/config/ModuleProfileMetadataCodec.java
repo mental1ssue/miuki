@@ -1,17 +1,17 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
-import gg.vape.Vape;
-import gg.vape.manager.ModManager;
-import gg.vape.module.Mod;
-import gg.vape.module.combat.AimAssist;
-import gg.vape.module.combat.LeftClicker;
-import gg.vape.module.combat.Reach;
-import gg.vape.module.combat.Velocity;
-import gg.vape.ui.click.frame.impl.VisibleModuleListFrame;
+import miuki.su.Vape;
+import miuki.su.manager.ModManager;
+import miuki.su.module.Mod;
+import miuki.su.module.combat.AimAssist;
+import miuki.su.module.combat.LeftClicker;
+import miuki.su.module.combat.Reach;
+import miuki.su.module.combat.Velocity;
+import miuki.su.ui.click.frame.impl.VisibleModuleListFrame;
 import java.util.ArrayList;
 import java.util.List;
 

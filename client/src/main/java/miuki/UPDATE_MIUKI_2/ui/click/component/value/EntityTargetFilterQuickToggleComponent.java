@@ -1,10 +1,10 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.AnimatedIconButtonComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.EntityTargetFilterValue;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.AnimatedIconButtonComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.EntityTargetFilterValue;
 
 public class EntityTargetFilterQuickToggleComponent
 extends GuiComponent {

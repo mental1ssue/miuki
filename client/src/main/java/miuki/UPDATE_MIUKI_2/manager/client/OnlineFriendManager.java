@@ -1,9 +1,9 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
-import gg.vape.friend.FriendModel;
-import gg.vape.friend.OnlineFriend;
-import gg.vape.friend.UserModel;
-import gg.vape.friend.ui.OnlineFriendUiHelper;
+import miuki.su.friend.FriendModel;
+import miuki.su.friend.OnlineFriend;
+import miuki.su.friend.UserModel;
+import miuki.su.friend.ui.OnlineFriendUiHelper;
 import java.util.HashSet;
 import java.util.Set;
 import org.jetbrains.annotations.Nullable;

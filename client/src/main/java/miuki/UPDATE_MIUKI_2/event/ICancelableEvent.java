@@ -1,7 +1,7 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventBus;
-import gg.vape.event.IEvent;
+import miuki.su.event.EventBus;
+import miuki.su.event.IEvent;
 
 public interface ICancelableEvent
 extends IEvent {

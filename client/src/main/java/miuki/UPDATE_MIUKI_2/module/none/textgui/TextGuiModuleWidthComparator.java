@@ -1,9 +1,9 @@
-package gg.vape.module.none.textgui;
+package miuki.su.module.none.textgui;
 
-import gg.vape.Vape;
-import gg.vape.module.Mod;
-import gg.vape.module.none.TextGuiSettings;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.Vape;
+import miuki.su.module.Mod;
+import miuki.su.module.none.TextGuiSettings;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.util.Comparator;
 
 public class TextGuiModuleWidthComparator

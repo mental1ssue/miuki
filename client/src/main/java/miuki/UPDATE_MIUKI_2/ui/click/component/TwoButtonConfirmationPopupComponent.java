@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 public class TwoButtonConfirmationPopupComponent

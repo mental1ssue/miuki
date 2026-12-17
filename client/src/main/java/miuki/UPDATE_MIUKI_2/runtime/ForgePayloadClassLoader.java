@@ -1,4 +1,4 @@
-package gg.vape.runtime;
+package miuki.su.runtime;
 
 import java.io.File;
 import java.io.IOException;
@@ -18,9 +18,9 @@ import java.util.jar.JarFile;
  * Loads payload classes without delegating them back to Forge's routing loader.
  */
 public final class ForgePayloadClassLoader extends URLClassLoader {
-    private static final String PAYLOAD_CLASS_PREFIX = "gg.vape.";
+    private static final String PAYLOAD_CLASS_PREFIX = "miuki.su.";
     private static final String AUXILIARY_CLASS_PREFIX = "func.skidline.";
-    private static final String PAYLOAD_ENTRY_PREFIX = "gg/vape/";
+    private static final String PAYLOAD_ENTRY_PREFIX = "miuki/su/";
     private static final String AUXILIARY_ENTRY_PREFIX = "func/skidline/";
 
     static {

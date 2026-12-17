@@ -1,10 +1,10 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.Vape;
-import gg.vape.ui.font.BaseFontOption;
-import gg.vape.ui.font.FontFamily;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ModeSelection;
+import miuki.su.Vape;
+import miuki.su.ui.font.BaseFontOption;
+import miuki.su.ui.font.FontFamily;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ModeSelection;
 import java.io.ByteArrayInputStream;
 import java.io.InputStream;
 import java.io.InputStreamReader;

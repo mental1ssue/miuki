@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.FrameScrollbarPlacement;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.FrameScrollbarPlacement;
 
 public class FixedProgressPanel
 extends PanelComponent {
@@ -28,7 +28,7 @@ extends PanelComponent {
         this.setShowDisabledOverlay(false);
         this.t(24.0);
         this.F(FrameScrollbarPlacement.OUTSIDE);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(WRAP_LAYOUT_CONSTRAINT);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(WRAP_LAYOUT_CONSTRAINT);
         this.o(100.0);
         this.N(false);
     }

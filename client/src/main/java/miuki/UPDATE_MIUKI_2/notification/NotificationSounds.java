@@ -1,4 +1,4 @@
-package gg.vape.notification;
+package miuki.su.notification;
 
 public class NotificationSounds {
     public static final SoundClip PARTY_INVITE;

@@ -1,11 +1,11 @@
-package gg.vape.module.macro;
+package miuki.su.module.macro;
 
-import gg.vape.module.Macro;
-import gg.vape.module.macro.ItemMacroAction;
-import gg.vape.module.macro.MacroAction;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.module.Macro;
+import miuki.su.module.macro.ItemMacroAction;
+import miuki.su.module.macro.MacroAction;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class ItemMacro
 extends Macro {

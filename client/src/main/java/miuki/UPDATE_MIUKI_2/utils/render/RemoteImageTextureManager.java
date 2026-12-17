@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.RemoteImageTextureCache;
-import gg.vape.utils.render.RemoteImageTextureCacheUpdateThread;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.RemoteImageTextureCache;
+import miuki.su.utils.render.RemoteImageTextureCacheUpdateThread;
 import java.util.concurrent.ConcurrentHashMap;
 
 public class RemoteImageTextureManager {

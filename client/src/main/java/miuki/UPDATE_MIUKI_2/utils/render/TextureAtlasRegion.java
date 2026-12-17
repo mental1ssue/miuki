@@ -1,4 +1,4 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
 public class TextureAtlasRegion {
     public final int width;

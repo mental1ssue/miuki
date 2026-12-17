@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.EventBlockLayerOverride;
+import miuki.su.event.impl.EventBlockLayerOverride;
 
 public class EventBlockLayerOverrideLegacy
 extends EventBlockLayerOverride {

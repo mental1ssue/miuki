@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MScorePlayerTeam;
+import miuki.su.mapping.mappings.MScorePlayerTeam;
 
 public class ScorePlayerTeam
 extends Team {

@@ -1,8 +1,8 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
-import gg.vape.Vape;
-import gg.vape.mapping.runtime.MemberLookupSignature;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.mapping.runtime.MemberLookupSignature;
+import miuki.su.wrapper.impl.ForgeVersion;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Collections;

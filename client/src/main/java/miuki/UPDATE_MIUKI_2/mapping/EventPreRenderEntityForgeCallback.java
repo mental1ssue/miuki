@@ -1,9 +1,9 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventPreRenderLiving;
-import gg.vape.mapping.InsertedEventCallback;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.PreRenderEntityForgeEvent;
+import miuki.su.event.impl.EventPreRenderLiving;
+import miuki.su.mapping.InsertedEventCallback;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.PreRenderEntityForgeEvent;
 
 public class EventPreRenderEntityForgeCallback
 implements InsertedEventCallback {

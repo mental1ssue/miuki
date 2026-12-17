@@ -1,18 +1,18 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.input.MouseInput;
-import gg.vape.runtime.NativeBridge;
-import gg.vape.ui.click.MousePosition;
-import gg.vape.ui.click.component.GuiComponentContract;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.BufferedRenderPrimitives;
-import gg.vape.utils.render.GlScissorRect;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Tessellator;
+import miuki.su.Vape;
+import miuki.su.input.MouseInput;
+import miuki.su.runtime.NativeBridge;
+import miuki.su.ui.click.MousePosition;
+import miuki.su.ui.click.component.GuiComponentContract;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.BufferedRenderPrimitives;
+import miuki.su.utils.render.GlScissorRect;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Tessellator;
 import java.awt.Color;
 import java.nio.FloatBuffer;
 import java.nio.IntBuffer;
@@ -111,7 +111,7 @@ public final class RenderUtils {
 
     public static void X(double d, double d2, double d3, double d4) {
         IntBuffer intBuffer = BufferUtils.createIntBuffer((int)16);
-        gg.vape.wrapper.impl.GL11.X(2978, intBuffer);
+        miuki.su.wrapper.impl.GL11.X(2978, intBuffer);
         k.push(new GlScissorRect(intBuffer.get(0), intBuffer.get(1), intBuffer.get(2), intBuffer.get(3)));
         int n = Minecraft.h();
         double d5 = 2.0 * Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
@@ -291,7 +291,7 @@ public final class RenderUtils {
         if (GL11.glIsEnabled((int)3089)) {
             bl = true;
             g.clear();
-            gg.vape.wrapper.impl.GL11.X(3088, g);
+            miuki.su.wrapper.impl.GL11.X(3088, g);
             n = g.get(0);
             n2 = g.get(1);
             n3 = g.get(2);
@@ -299,7 +299,7 @@ public final class RenderUtils {
             P.push(new GlScissorRect(n, n2, n3, n4));
         } else {
             IntBuffer intBuffer = BufferUtils.createIntBuffer((int)16);
-            gg.vape.wrapper.impl.GL11.X(3088, intBuffer);
+            miuki.su.wrapper.impl.GL11.X(3088, intBuffer);
             A = intBuffer.get(0);
             r = intBuffer.get(1);
             z = intBuffer.get(2);

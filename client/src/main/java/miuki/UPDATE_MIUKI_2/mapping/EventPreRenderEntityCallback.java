@@ -1,13 +1,13 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventPreRenderLiving;
-import gg.vape.mapping.InsertedEventCallback;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.ITextComponent;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Render;
-import gg.vape.wrapper.impl.RenderManager;
-import gg.vape.wrapper.impl.RenderStateBridge;
+import miuki.su.event.impl.EventPreRenderLiving;
+import miuki.su.mapping.InsertedEventCallback;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.ITextComponent;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Render;
+import miuki.su.wrapper.impl.RenderManager;
+import miuki.su.wrapper.impl.RenderStateBridge;
 
 public class EventPreRenderEntityCallback
 implements InsertedEventCallback {

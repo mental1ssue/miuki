@@ -1,8 +1,8 @@
-package gg.vape.ui.theme;
+package miuki.su.ui.theme;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.unmap.ColorUtil;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.unmap.ColorUtil;
 import java.awt.Color;
 
 public class ThemeColors {

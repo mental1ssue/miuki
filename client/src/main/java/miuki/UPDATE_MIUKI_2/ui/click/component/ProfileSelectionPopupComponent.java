@@ -1,17 +1,17 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.config.Profile;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.CenteredGlyphComponent;
-import gg.vape.ui.click.component.ConfirmationDialogComponent;
-import gg.vape.ui.click.component.IconTextActionRowComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.PopupSelectorComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.config.Profile;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.CenteredGlyphComponent;
+import miuki.su.ui.click.component.ConfirmationDialogComponent;
+import miuki.su.ui.click.component.IconTextActionRowComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.PopupSelectorComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
 import java.awt.Color;
 import java.util.function.Consumer;
 import org.jetbrains.annotations.Nullable;
@@ -47,7 +47,7 @@ extends PopupSelectorComponent {
         super(new PanelComponent(108.0, 135.0));
         this.dropdownArrow = new CenteredGlyphComponent("arrow down active@2x", 2.0f, 2.0f, Color.GRAY);
         this.selectedProfile = selectedProfile;
-        this.popupContent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.popupContent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.popupContent.setShowDisabledOverlay(true);
         this.popupContent.I(true);
         this.popupContent.setDisabledOverlayColor(ProfileSelectionPopupComponent.J.B);
@@ -62,7 +62,7 @@ extends PopupSelectorComponent {
         panelComponent.setShowDisabledOverlay(false);
         panelComponent.setDisabledOverlayColor(this.popupContent.getDisabledOverlayColor());
         panelComponent.I(true);
-        panelComponent.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent.t(panelComponent.L());
         this.popupContent.h(panelComponent, "widthwrap");
         for (Profile profile : profiles) {
@@ -99,7 +99,7 @@ extends PopupSelectorComponent {
     }
 
     private void requestProfileSelectionConfirmation(Profile profile) {
-        ConfirmationDialogComponent.show(this.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to change the derived profile?\n \nProfile settings will be swapped to other profile", "Confirm", "newtrash", () -> this.selectProfile(profile), 100.0, null, null);
+        ConfirmationDialogComponent.show(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to change the derived profile?\n \nProfile settings will be swapped to other profile", "Confirm", "newtrash", () -> this.selectProfile(profile), 100.0, null, null);
     }
 
     @Override

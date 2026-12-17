@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.target;
+package miuki.su.ui.click.frame.impl.target;
 
-import gg.vape.ui.click.frame.impl.target.TargetInfoHealthBarComponent;
-import gg.vape.ui.click.frame.impl.target.TargetInfoPreviewComponent;
+import miuki.su.ui.click.frame.impl.target.TargetInfoHealthBarComponent;
+import miuki.su.ui.click.frame.impl.target.TargetInfoPreviewComponent;
 
 public class TargetInfoPreviewHealthBarComponent
 extends TargetInfoHealthBarComponent {

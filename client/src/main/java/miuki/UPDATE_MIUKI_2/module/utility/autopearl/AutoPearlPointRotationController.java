@@ -1,8 +1,8 @@
-package gg.vape.module.utility.autopearl;
+package miuki.su.module.utility.autopearl;
 
-import gg.vape.module.utility.AutoPearl;
-import gg.vape.rotation.PointRotationController;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.module.utility.AutoPearl;
+import miuki.su.rotation.PointRotationController;
+import miuki.su.wrapper.impl.Vec3;
 
 public class AutoPearlPointRotationController
 extends PointRotationController {

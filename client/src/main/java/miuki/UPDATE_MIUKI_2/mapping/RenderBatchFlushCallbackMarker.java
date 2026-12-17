@@ -1,7 +1,7 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.InsertedCallbackMarker;
-import gg.vape.utils.render.RenderBatchManager;
+import miuki.su.mapping.InsertedCallbackMarker;
+import miuki.su.utils.render.RenderBatchManager;
 
 public class RenderBatchFlushCallbackMarker
 extends InsertedCallbackMarker {

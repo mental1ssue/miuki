@@ -1,13 +1,13 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.MatrixStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RenderItem;
-import gg.vape.wrapper.impl.RenderItemTextBridge;
+import miuki.su.Vape;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.MatrixStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RenderItem;
+import miuki.su.wrapper.impl.RenderItemTextBridge;
 
 public class ItemStackRenderUtils {
     private static String legacyStatus;

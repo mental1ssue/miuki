@@ -1,8 +1,8 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.mapping.EntityPlayerSPEventMappingTask;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.mapping.EntityPlayerSPEventMappingTask;
+import miuki.su.wrapper.impl.ForgeVersion;
 import javassist.CannotCompileException;
 import javassist.CtClass;
 import javassist.expr.ExprEditor;

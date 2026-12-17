@@ -1,19 +1,19 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventKeyPress;
-import gg.vape.event.impl.EventMouseButton;
-import gg.vape.event.impl.SyntheticAttackRequestEvent;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.frame.impl.hud.KeystrokesHudFrame;
-import gg.vape.unmap.ModeOption;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ModeValue;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventKeyPress;
+import miuki.su.event.impl.EventMouseButton;
+import miuki.su.event.impl.SyntheticAttackRequestEvent;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.frame.impl.hud.KeystrokesHudFrame;
+import miuki.su.unmap.ModeOption;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ModeValue;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class KeystrokesHudModule
 extends HudModule {

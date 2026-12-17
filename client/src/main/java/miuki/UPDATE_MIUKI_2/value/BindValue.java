@@ -1,10 +1,10 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.input.BindSet;
-import gg.vape.value.Value;
+import miuki.su.input.BindSet;
+import miuki.su.value.Value;
 
 public class BindValue
 extends Value<BindSet, BindValue> {

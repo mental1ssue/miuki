@@ -1,8 +1,8 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
 import com.google.common.collect.ImmutableMap;
-import gg.vape.mapping.mappings.MIBlockState;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MIBlockState;
+import miuki.su.wrapper.Wrapper;
 
 public class BlockState
 extends Wrapper {

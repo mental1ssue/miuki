@@ -1,6 +1,6 @@
-package gg.vape.mapping.expr;
+package miuki.su.mapping.expr;
 
-import gg.vape.mapping.RenderLivingBaseEventMappingTask;
+import miuki.su.mapping.RenderLivingBaseEventMappingTask;
 import javassist.CannotCompileException;
 import javassist.expr.ExprEditor;
 import javassist.expr.MethodCall;

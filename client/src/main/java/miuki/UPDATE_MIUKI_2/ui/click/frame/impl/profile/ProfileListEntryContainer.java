@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.config.Profile;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileListEntryMetadataComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileListEntryOpenButtonComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfilesSettingsFrame;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileListEntryMetadataComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileListEntryOpenButtonComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfilesSettingsFrame;
 
 public class ProfileListEntryContainer
 extends GuiComponent {

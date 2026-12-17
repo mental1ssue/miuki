@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.friend.FriendEntry;
-import gg.vape.friend.ui.OnlineFriendUiHelper;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.friend.FriendEntry;
+import miuki.su.friend.ui.OnlineFriendUiHelper;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
 
 public class ClickGuiFriendsModeToggleComponent
 extends BooleanToggleComponent {

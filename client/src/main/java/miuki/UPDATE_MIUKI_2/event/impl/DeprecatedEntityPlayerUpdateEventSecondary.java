@@ -1,6 +1,6 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.impl.DeprecatedEntityPlayerUpdateEventBase;
+import miuki.su.event.impl.DeprecatedEntityPlayerUpdateEventBase;
 
 public class DeprecatedEntityPlayerUpdateEventSecondary
 extends DeprecatedEntityPlayerUpdateEventBase {

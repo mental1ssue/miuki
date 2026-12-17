@@ -1,13 +1,13 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.FadingTruncatedTextComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.text.TextLabelFitScaleCache;
-import gg.vape.ui.click.text.TextLabelFitSpec;
-import gg.vape.ui.click.text.TruncatedTextSpec;
-import gg.vape.ui.font.SmoothFontRenderer;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.FadingTruncatedTextComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.text.TextLabelFitScaleCache;
+import miuki.su.ui.click.text.TextLabelFitSpec;
+import miuki.su.ui.click.text.TruncatedTextSpec;
+import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
 
 public class TextLabelComponent

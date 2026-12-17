@@ -1,12 +1,12 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.TooltipTextSegment;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.TooltipTextSegment;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 public class ToolTips
@@ -27,7 +27,7 @@ extends SimpleTextLabelComponent {
 
     @Override
     public void H() {
-        if (!this.targetComponent.w$src$Z$e457mb() || !this.targetComponent.t() || !this.targetComponent.V$src$Z$1xhop3l() || this.targetComponent.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa() != null && !this.targetComponent.L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa().i$src$Z$1f7f2w6()) {
+        if (!this.targetComponent.w$src$Z$e457mb() || !this.targetComponent.t() || !this.targetComponent.V$src$Z$1xhop3l() || this.targetComponent.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa() != null && !this.targetComponent.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa().i$src$Z$1f7f2w6()) {
             this.targetComponent.hideToolTips();
             return;
         }

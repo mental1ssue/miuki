@@ -1,4 +1,4 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
 public interface GuiRefreshListener {
     default public void onRefresh() {

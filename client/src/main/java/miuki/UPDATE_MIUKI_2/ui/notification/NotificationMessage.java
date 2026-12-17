@@ -1,6 +1,6 @@
-package gg.vape.ui.notification;
+package miuki.su.ui.notification;
 
-import gg.vape.ui.notification.NotificationType;
+import miuki.su.ui.notification.NotificationType;
 import java.awt.Color;
 
 public class NotificationMessage {

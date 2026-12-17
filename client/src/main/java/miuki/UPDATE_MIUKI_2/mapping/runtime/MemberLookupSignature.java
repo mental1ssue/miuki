@@ -1,4 +1,4 @@
-package gg.vape.mapping.runtime;
+package miuki.su.mapping.runtime;
 
 public class MemberLookupSignature {
     public final String runtimeName;

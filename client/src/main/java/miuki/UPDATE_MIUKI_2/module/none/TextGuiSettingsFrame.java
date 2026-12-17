@@ -1,21 +1,21 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.none.TextGuiSettings;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.ColorValueEditorComponent;
-import gg.vape.ui.click.component.value.ListValueComponent;
-import gg.vape.ui.click.component.value.NumberSliderComponent;
-import gg.vape.ui.click.component.value.SliderComponentBase;
-import gg.vape.ui.click.component.value.StringValueTextInputComponent;
-import gg.vape.ui.click.frame.impl.TextGuiOverlayComponent;
-import gg.vape.ui.click.frame.impl.hud.HudSettingsFrameBase;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionsFrame;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.none.TextGuiSettings;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.ColorValueEditorComponent;
+import miuki.su.ui.click.component.value.ListValueComponent;
+import miuki.su.ui.click.component.value.NumberSliderComponent;
+import miuki.su.ui.click.component.value.SliderComponentBase;
+import miuki.su.ui.click.component.value.StringValueTextInputComponent;
+import miuki.su.ui.click.frame.impl.TextGuiOverlayComponent;
+import miuki.su.ui.click.frame.impl.hud.HudSettingsFrameBase;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionsFrame;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class TextGuiSettingsFrame
 extends HudSettingsFrameBase {

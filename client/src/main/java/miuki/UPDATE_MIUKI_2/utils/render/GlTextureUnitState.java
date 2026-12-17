@@ -1,9 +1,9 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.Vape;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GlStateManagerTexGenState;
+import miuki.su.Vape;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GlStateManagerTexGenState;
 
 public class GlTextureUnitState {
     private static boolean samplerSupportEnabled;

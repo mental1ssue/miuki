@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.ui.click.frame.impl.hud.HudModuleFrameBase;
-import gg.vape.ui.click.frame.impl.hud.HudOverlaySelectorFrame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiLayer;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.ui.click.frame.impl.hud.HudModuleFrameBase;
+import miuki.su.ui.click.frame.impl.hud.HudOverlaySelectorFrame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiLayer;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.wrapper.impl.Minecraft;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Set;

@@ -1,10 +1,10 @@
-package gg.vape.module.blatant.blockin;
+package miuki.su.module.blatant.blockin;
 
-import gg.vape.rotation.RotationAngles;
-import gg.vape.utils.Vec3d;
-import gg.vape.wrapper.impl.EntityLivingBase;
-import gg.vape.wrapper.impl.RayTraceResult;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.rotation.RotationAngles;
+import miuki.su.utils.Vec3d;
+import miuki.su.wrapper.impl.EntityLivingBase;
+import miuki.su.wrapper.impl.RayTraceResult;
+import miuki.su.wrapper.impl.Vec3;
 
 public class BlockInTargetRotationState {
     private Vec3d hitVector;

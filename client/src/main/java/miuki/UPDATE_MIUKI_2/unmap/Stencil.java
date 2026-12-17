@@ -1,6 +1,6 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
-import gg.vape.utils.render.StencilUtil;
+import miuki.su.utils.render.StencilUtil;
 import org.lwjgl.opengl.GL11;
 
 public class Stencil {

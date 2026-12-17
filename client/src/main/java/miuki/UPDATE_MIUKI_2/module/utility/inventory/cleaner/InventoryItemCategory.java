@@ -1,10 +1,10 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.DefaultInventoryItemCategoryBuilder;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.unmap.INamed;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.DefaultInventoryItemCategoryBuilder;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.unmap.INamed;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.Comparator;
 import java.util.List;
 import org.jetbrains.annotations.Nullable;

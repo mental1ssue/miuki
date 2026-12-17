@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.friend.ui.OnlineCombatStatsSettingsFrame;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.ui.click.frame.CollapsibleFrame;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.SettingsFrameHeaderCollapseClickListener;
-import gg.vape.ui.click.frame.SettingsFrameHeaderToggleClickListener;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.friend.ui.OnlineCombatStatsSettingsFrame;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.ui.click.frame.CollapsibleFrame;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.SettingsFrameHeaderCollapseClickListener;
+import miuki.su.ui.click.frame.SettingsFrameHeaderToggleClickListener;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 
 public class SettingsFrameHeaderComponent

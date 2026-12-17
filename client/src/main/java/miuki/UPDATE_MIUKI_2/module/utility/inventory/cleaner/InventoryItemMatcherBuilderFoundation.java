@@ -1,8 +1,8 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.inventory.cleaner.InventoryMatcherMarker;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.inventory.cleaner.InventoryMatcherMarker;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.function.BiPredicate;
 
 public class InventoryItemMatcherBuilderFoundation

@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.frame.impl.hud.KeystrokesHudFrame;
-import gg.vape.ui.click.frame.impl.hud.KeystrokesKeyComponent;
-import gg.vape.wrapper.impl.KeyBinding;
+import miuki.su.ui.click.frame.impl.hud.KeystrokesHudFrame;
+import miuki.su.ui.click.frame.impl.hud.KeystrokesKeyComponent;
+import miuki.su.wrapper.impl.KeyBinding;
 
 class KeystrokesMouseButtonComponent
 extends KeystrokesKeyComponent {

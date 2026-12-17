@@ -1,17 +1,17 @@
-package gg.vape.ui.click.frame.impl.online;
+package miuki.su.ui.click.frame.impl.online;
 
-import gg.vape.Vape;
-import gg.vape.api.ApiResponse;
-import gg.vape.api.ApiServices;
-import gg.vape.manager.client.OnlineConnectionManager;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.notification.NotificationType;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.WrappingTextLabelComponent;
-import gg.vape.ui.click.component.input.DebouncedTextInputComponent;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineAccountLinkCodeInputComponent;
-import gg.vape.ui.click.frame.impl.online.OnlineConnectionSettingsPageComponent;
+import miuki.su.Vape;
+import miuki.su.api.ApiResponse;
+import miuki.su.api.ApiServices;
+import miuki.su.manager.client.OnlineConnectionManager;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.notification.NotificationType;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.WrappingTextLabelComponent;
+import miuki.su.ui.click.component.input.DebouncedTextInputComponent;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineAccountLinkCodeInputComponent;
+import miuki.su.ui.click.frame.impl.online.OnlineConnectionSettingsPageComponent;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executor;
 
@@ -31,7 +31,7 @@ extends OnlineConnectionSettingsPageComponent {
 
 
     public OnlineAccountLinkCodePageComponent() {
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.h(new SpacerComponent(0.0, 10.0), new Object[0]);
         WrappingTextLabelComponent wrappingTextLabelComponent = new WrappingTextLabelComponent("Create profile", 0.9);
         wrappingTextLabelComponent.o(this.A());

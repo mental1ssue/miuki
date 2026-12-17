@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MGameProfile;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MGameProfile;
+import miuki.su.wrapper.Wrapper;
 import java.util.UUID;
 
 public class GameProfile

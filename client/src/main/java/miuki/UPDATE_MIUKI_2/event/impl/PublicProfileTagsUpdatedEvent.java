@@ -1,7 +1,7 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.EventListeners;
-import gg.vape.event.IEvent;
+import miuki.su.event.EventListeners;
+import miuki.su.event.IEvent;
 import java.util.Collection;
 import org.jetbrains.annotations.UnmodifiableView;
 

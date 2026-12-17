@@ -1,4 +1,4 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
 public class SmoothFontGlyph {
     public float w;

@@ -1,4 +1,4 @@
-package gg.vape.module;
+package miuki.su.module;
 
 import java.awt.Color;
 

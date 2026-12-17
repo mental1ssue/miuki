@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.account.MinecraftSessionWrapper;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.frame.impl.SessionSpoofFrame;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.account.MinecraftSessionWrapper;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.frame.impl.SessionSpoofFrame;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 
 class SessionSpoofApplyButtonComponent

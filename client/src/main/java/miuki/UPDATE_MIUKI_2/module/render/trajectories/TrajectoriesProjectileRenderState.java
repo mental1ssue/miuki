@@ -1,4 +1,4 @@
-package gg.vape.module.render.trajectories;
+package miuki.su.module.render.trajectories;
 
 import java.awt.Color;
 

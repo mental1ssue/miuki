@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.config.Profile;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.input.BindableInputComponent;
-import gg.vape.ui.click.frame.impl.profile.ProfileGlyphIconPanel;
+import miuki.su.config.Profile;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.input.BindableInputComponent;
+import miuki.su.ui.click.frame.impl.profile.ProfileGlyphIconPanel;
 import java.awt.Color;
 
 public class ClickGuiProfileHeaderComponent

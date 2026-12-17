@@ -1,11 +1,11 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.Event;
-import gg.vape.event.EventListeners;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.wrapper.impl.NetHandlerPlayClientImpl;
-import gg.vape.wrapper.impl.NetworkManager;
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.event.Event;
+import miuki.su.event.EventListeners;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.wrapper.impl.NetHandlerPlayClientImpl;
+import miuki.su.wrapper.impl.NetworkManager;
+import miuki.su.wrapper.impl.Packet;
 import org.jetbrains.annotations.Nullable;
 
 public class EventPacketReceive

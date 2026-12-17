@@ -1,14 +1,14 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
 import func.skidline.RectData;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.text.TextTruncationIndexCache;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.MutableColor;
-import gg.vape.utils.render.BufferedGuiRenderPrimitives;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.GlStateManager;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.text.TextTruncationIndexCache;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.MutableColor;
+import miuki.su.utils.render.BufferedGuiRenderPrimitives;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.GlStateManager;
 import java.awt.Color;
 import org.lwjgl.opengl.GL11;
 

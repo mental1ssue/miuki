@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrame;
 
 public class HudModuleConfigFrameCloseClickHandler
 implements GuiClickListener {

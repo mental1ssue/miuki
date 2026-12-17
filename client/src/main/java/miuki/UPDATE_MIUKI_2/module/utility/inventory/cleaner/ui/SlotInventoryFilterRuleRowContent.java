@@ -1,12 +1,12 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.InventoryCleanerProfile;
-import gg.vape.module.utility.inventory.cleaner.SlotInventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ui.InventoryFilterRuleRowBase;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemFilterSelectionComponent;
-import gg.vape.module.utility.inventory.cleaner.ui.SlotInventoryFilterRuleRow;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
+import miuki.su.module.utility.inventory.cleaner.SlotInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ui.InventoryFilterRuleRowBase;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemFilterSelectionComponent;
+import miuki.su.module.utility.inventory.cleaner.ui.SlotInventoryFilterRuleRow;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 class SlotInventoryFilterRuleRowContent

@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
 import java.util.ArrayList;
 import java.util.List;
 

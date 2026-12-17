@@ -1,4 +1,4 @@
-package gg.vape.module.combat.silentaura;
+package miuki.su.module.combat.silentaura;
 
 public enum SilentAuraRotationMode {
     IDLE,

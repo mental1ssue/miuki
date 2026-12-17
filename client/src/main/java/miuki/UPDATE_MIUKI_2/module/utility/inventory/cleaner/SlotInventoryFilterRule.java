@@ -1,9 +1,9 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import gg.vape.Vape;
-import gg.vape.module.utility.inventory.cleaner.AbstractInventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterPreset;
+import miuki.su.Vape;
+import miuki.su.module.utility.inventory.cleaner.AbstractInventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterPreset;
 import java.util.UUID;
 import org.jetbrains.annotations.Nullable;
 

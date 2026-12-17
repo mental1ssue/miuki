@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.component.GuiKeyTypedListener;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSearchBox;
-import gg.vape.ui.click.frame.impl.hud.HudModuleSelectorFrame;
+import miuki.su.ui.click.component.GuiKeyTypedListener;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSearchBox;
+import miuki.su.ui.click.frame.impl.hud.HudModuleSelectorFrame;
 
 public class HudModuleSearchKeyHandler
 implements GuiKeyTypedListener {

@@ -1,15 +1,15 @@
-package gg.vape.module.combat;
+package miuki.su.module.combat;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.unmap.ItemLimitData;
-import gg.vape.value.LimitValue;
-import gg.vape.wrapper.impl.CPacketPlayerDigging;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.Packet;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.unmap.ItemLimitData;
+import miuki.su.value.LimitValue;
+import miuki.su.wrapper.impl.CPacketPlayerDigging;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.Packet;
 
 public class BlockHit
 extends Mod {

@@ -1,15 +1,15 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.event.impl.EventPreEntityRendererMouseUpdate;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.module.render.Freecam;
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.SleepUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.GuiScreen;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.event.impl.EventPreEntityRendererMouseUpdate;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.module.render.Freecam;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.SleepUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.GuiScreen;
 import java.util.Random;
 
 public abstract class MouseRotationController {

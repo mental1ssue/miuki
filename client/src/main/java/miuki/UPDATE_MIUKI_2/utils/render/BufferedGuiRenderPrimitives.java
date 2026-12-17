@@ -1,19 +1,19 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.ui.font.SmoothFontGlyph;
-import gg.vape.utils.render.GlCapabilityState;
-import gg.vape.utils.render.GlImageTexture;
-import gg.vape.utils.render.GlScissorRect;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.PrimitiveTopology;
-import gg.vape.utils.render.RenderBatchBuilder;
-import gg.vape.utils.render.RenderBatchManager;
-import gg.vape.utils.render.RenderMatrix4f;
-import gg.vape.utils.render.RenderMatrixStack;
-import gg.vape.utils.render.TextureAtlas;
-import gg.vape.utils.render.TextureAtlasRegion;
-import gg.vape.utils.render.TextureAtlasRegistry;
+import miuki.su.ui.font.SmoothFontGlyph;
+import miuki.su.utils.render.GlCapabilityState;
+import miuki.su.utils.render.GlImageTexture;
+import miuki.su.utils.render.GlScissorRect;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.PrimitiveTopology;
+import miuki.su.utils.render.RenderBatchBuilder;
+import miuki.su.utils.render.RenderBatchManager;
+import miuki.su.utils.render.RenderMatrix4f;
+import miuki.su.utils.render.RenderMatrixStack;
+import miuki.su.utils.render.TextureAtlas;
+import miuki.su.utils.render.TextureAtlasRegion;
+import miuki.su.utils.render.TextureAtlasRegistry;
 import java.awt.Color;
 
 public class BufferedGuiRenderPrimitives {

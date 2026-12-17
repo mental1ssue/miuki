@@ -1,13 +1,13 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.utils.EnchantmentUtil;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EnumHand;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemArmor;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.utils.EnchantmentUtil;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EnumHand;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemArmor;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.Arrays;
 
 public class ItemStackFingerprint {

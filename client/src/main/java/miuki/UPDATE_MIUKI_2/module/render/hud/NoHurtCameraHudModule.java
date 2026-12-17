@@ -1,10 +1,10 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPostRenderTick;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPostRenderTick;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
 
 public class NoHurtCameraHudModule
 extends HudModule {

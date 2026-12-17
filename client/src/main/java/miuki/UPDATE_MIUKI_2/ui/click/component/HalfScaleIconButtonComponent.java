@@ -1,7 +1,7 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.component.IconButtonComponent;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.ui.click.component.IconButtonComponent;
+import miuki.su.utils.render.ImageRenderer;
 
 public class HalfScaleIconButtonComponent
 extends IconButtonComponent {

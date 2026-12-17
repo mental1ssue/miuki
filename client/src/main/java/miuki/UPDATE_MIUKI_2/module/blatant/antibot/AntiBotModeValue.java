@@ -1,7 +1,7 @@
-package gg.vape.module.blatant.antibot;
+package miuki.su.module.blatant.antibot;
 
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ModeValue;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ModeValue;
 
 public class AntiBotModeValue
 extends ModeValue {

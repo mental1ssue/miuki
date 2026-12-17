@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.GuiScreenVariantBridgeBase;
+import miuki.su.wrapper.impl.GuiScreenVariantBridgeBase;
 
 public class GuiScreenVariantBridge
 extends GuiScreenVariantBridgeBase {

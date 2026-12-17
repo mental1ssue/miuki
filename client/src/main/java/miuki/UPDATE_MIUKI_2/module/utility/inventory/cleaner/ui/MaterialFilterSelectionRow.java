@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRowContent;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionRowContent;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
 
 public class MaterialFilterSelectionRow

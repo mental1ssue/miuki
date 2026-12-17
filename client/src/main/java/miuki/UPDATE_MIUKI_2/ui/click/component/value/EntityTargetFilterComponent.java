@@ -1,22 +1,22 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.value.AbstractListValueComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.EntityTargetFilterQuickToggleComponent;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.FrameStackManager;
-import gg.vape.ui.click.frame.FrameValueDropdownLayer;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiModulesSidecarPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.value.EntityTargetFilterValue;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.value.AbstractListValueComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.EntityTargetFilterQuickToggleComponent;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.FrameStackManager;
+import miuki.su.ui.click.frame.FrameValueDropdownLayer;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiModulesSidecarPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.value.EntityTargetFilterValue;
 import java.awt.Color;
 
 public class EntityTargetFilterComponent
@@ -112,7 +112,7 @@ extends AbstractListValueComponent {
 
     private void openEditor() {
         Frame frame;
-        if (this.getParentFrameComponent() != null && (frame = this.getParentFrameComponent().L$src$Lgg_vape_ui_click_frame_Frame_$1djx6sa()) instanceof ClickGuiMainFrame) {
+        if (this.getParentFrameComponent() != null && (frame = this.getParentFrameComponent().l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa()) instanceof ClickGuiMainFrame) {
             ClickGuiMainFrame clickGuiMainFrame = (ClickGuiMainFrame)frame;
             ClickGuiModulesSidecarPanel clickGuiModulesSidecarPanel = new ClickGuiModulesSidecarPanel(null);
             clickGuiModulesSidecarPanel.setFavoriteVisible(false);

@@ -1,12 +1,12 @@
-package gg.vape.movement;
+package miuki.su.movement;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventListener;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventPreLocalPlayerTick;
-import gg.vape.event.impl.EventPreTick;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventListener;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventPreLocalPlayerTick;
+import miuki.su.event.impl.EventPreTick;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class PlayerMovementTaskManager
 implements EventListener {

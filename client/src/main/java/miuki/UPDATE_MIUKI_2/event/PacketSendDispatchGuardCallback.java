@@ -1,7 +1,7 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.impl.EventPacketSend;
-import gg.vape.utils.network.PacketDispatchGuard;
+import miuki.su.event.impl.EventPacketSend;
+import miuki.su.utils.network.PacketDispatchGuard;
 
 public class PacketSendDispatchGuardCallback {
     private final EventPacketSend event;

@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventPostRenderHand;
-import gg.vape.event.impl.EventPreRenderHand;
-import gg.vape.mapping.JavassistMappingTask;
-import gg.vape.mapping.MappedClasses;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventPostRenderHand;
+import miuki.su.event.impl.EventPreRenderHand;
+import miuki.su.mapping.JavassistMappingTask;
+import miuki.su.mapping.MappedClasses;
 
 public class RenderHandEventMappingTask
 extends JavassistMappingTask {

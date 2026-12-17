@@ -1,4 +1,4 @@
-package gg.vape.module.utility.mlg;
+package miuki.su.module.utility.mlg;
 
 
 public class MLGImpactState {

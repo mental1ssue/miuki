@@ -1,13 +1,13 @@
-package gg.vape.module.blatant.backtrack;
+package miuki.su.module.blatant.backtrack;
 
-import gg.vape.utils.MathUtil;
-import gg.vape.utils.datas.PlayerLocationSnapshot;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.NetworkPlayerInfo;
-import gg.vape.wrapper.impl.SEntityPacket;
-import gg.vape.wrapper.impl.SPacketEntity;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.utils.MathUtil;
+import miuki.su.utils.datas.PlayerLocationSnapshot;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.NetworkPlayerInfo;
+import miuki.su.wrapper.impl.SEntityPacket;
+import miuki.su.wrapper.impl.SPacketEntity;
+import miuki.su.wrapper.impl.Vec3;
 
 public class BacktrackPacketState {
     private long encodedZ;

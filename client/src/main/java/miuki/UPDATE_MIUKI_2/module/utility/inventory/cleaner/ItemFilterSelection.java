@@ -1,15 +1,15 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
-import gg.vape.Vape;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
-import gg.vape.module.utility.inventory.cleaner.ui.ItemPickerSelection;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.Vape;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
+import miuki.su.module.utility.inventory.cleaner.ui.ItemPickerSelection;
+import miuki.su.wrapper.impl.ItemStack;
 import org.jetbrains.annotations.Nullable;
 
 public class ItemFilterSelection

@@ -1,6 +1,6 @@
-package gg.vape.utils;
+package miuki.su.utils;
 
-import gg.vape.wrapper.impl.Vec3i;
+import miuki.su.wrapper.impl.Vec3i;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.HashMap;

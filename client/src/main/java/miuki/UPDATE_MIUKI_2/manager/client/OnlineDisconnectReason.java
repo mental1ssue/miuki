@@ -1,4 +1,4 @@
-package gg.vape.manager.client;
+package miuki.su.manager.client;
 
 public enum OnlineDisconnectReason {
     UNKNOWN(true, true),

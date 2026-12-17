@@ -1,10 +1,10 @@
-package gg.vape.value;
+package miuki.su.value;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.value.ListValue;
-import gg.vape.value.OptionalLimitEntry;
+import miuki.su.value.ListValue;
+import miuki.su.value.OptionalLimitEntry;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;

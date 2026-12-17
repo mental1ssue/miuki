@@ -1,10 +1,10 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.Vape;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.value.AbstractListValueSuggestionProvider;
+import miuki.su.Vape;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.value.AbstractListValueSuggestionProvider;
 import java.util.ArrayList;
 import java.util.List;
 import org.jetbrains.annotations.UnmodifiableView;

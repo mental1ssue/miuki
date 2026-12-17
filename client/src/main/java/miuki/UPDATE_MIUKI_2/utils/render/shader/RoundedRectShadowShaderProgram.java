@@ -1,6 +1,6 @@
-package gg.vape.utils.render.shader;
+package miuki.su.utils.render.shader;
 
-import gg.vape.utils.render.shader.ShaderProgram;
+import miuki.su.utils.render.shader.ShaderProgram;
 import java.awt.Color;
 import org.lwjgl.opengl.GL20;
 

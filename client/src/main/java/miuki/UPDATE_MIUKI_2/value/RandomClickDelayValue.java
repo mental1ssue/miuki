@@ -1,7 +1,7 @@
-package gg.vape.value;
+package miuki.su.value;
 
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.RandomValue;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.RandomValue;
 import java.util.Random;
 
 public class RandomClickDelayValue

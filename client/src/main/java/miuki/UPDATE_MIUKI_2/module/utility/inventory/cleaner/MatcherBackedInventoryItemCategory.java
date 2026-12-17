@@ -1,11 +1,11 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.module.utility.inventory.cleaner.AbstractInventoryItemCategory;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.module.utility.inventory.cleaner.MatcherBackedInventoryItemCategoryBuilder;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.module.utility.inventory.cleaner.AbstractInventoryItemCategory;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.module.utility.inventory.cleaner.MatcherBackedInventoryItemCategoryBuilder;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class MatcherBackedInventoryItemCategory
 extends AbstractInventoryItemCategory {

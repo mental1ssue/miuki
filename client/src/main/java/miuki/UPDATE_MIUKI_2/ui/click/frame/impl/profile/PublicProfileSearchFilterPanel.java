@@ -1,22 +1,22 @@
-package gg.vape.ui.click.frame.impl.profile;
+package miuki.su.ui.click.frame.impl.profile;
 
-import gg.vape.Vape;
-import gg.vape.config.PublicProfileSortMode;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.impl.profile.DirtyTrackingPublicProfileFilterTokenSelectorComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenClickListener;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileSelectedFilterPanel;
-import gg.vape.ui.click.frame.impl.profile.PublicProfileSortModeButton;
-import gg.vape.ui.click.frame.impl.profile.PublicProfilesFrame;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.value.FriendNameSuggestionProvider;
-import gg.vape.value.ListValueSuggestionProvider;
+import miuki.su.Vape;
+import miuki.su.config.PublicProfileSortMode;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.impl.profile.DirtyTrackingPublicProfileFilterTokenSelectorComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenClickListener;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileFilterTokenSelectorComponent;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileSelectedFilterPanel;
+import miuki.su.ui.click.frame.impl.profile.PublicProfileSortModeButton;
+import miuki.su.ui.click.frame.impl.profile.PublicProfilesFrame;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.value.FriendNameSuggestionProvider;
+import miuki.su.value.ListValueSuggestionProvider;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
@@ -158,7 +158,7 @@ extends PanelComponent {
 
     public PublicProfileSearchFilterPanel(double d, Runnable runnable) {
         super(d, 42.0);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.searchCallback = runnable;
         this.buildSortButtons();
         Runnable selectorChanged = this::executeSearch;
@@ -169,7 +169,7 @@ extends PanelComponent {
         this.suggestionsPanel.setShowDisabledOverlay(false);
         this.selectedFilterPanel = new PublicProfileSelectedFilterPanel(this, d, 26.0);
         this.selectedFilterPanel.setShowDisabledOverlay(false);
-        this.selectedFilterPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.selectedFilterPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.selectedFilterPanel.h(this.tokenSelector, new Object[0]);
         this.selectedFilterPanel.h(new SpacerComponent(1.0, 4.0), new Object[0]);
         this.selectedFilterPanel.h(new PaddedComponent(3.0, 0.0, 4.0, 4.0, this.suggestionsPanel), new Object[0]);
@@ -182,7 +182,7 @@ extends PanelComponent {
     private void buildSortButtons() {
         this.sortButtonsPanel = new PanelComponent(this.A(), 20.0);
         this.sortButtonsPanel.setShowDisabledOverlay(false);
-        this.sortButtonsPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.sortButtonsPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         for (PublicProfileSortMode publicProfileSortMode : PublicProfileSortMode.VALUES) {
             PublicProfileSortModeButton publicProfileSortModeButton = new PublicProfileSortModeButton(publicProfileSortMode.getDisplayName().toUpperCase(), 0.7, PublicProfileSearchFilterPanel.J.B, PublicProfileSearchFilterPanel.J.O, publicProfileSortMode);
             publicProfileSortModeButton.setCornerRadius(7.0f);

@@ -1,12 +1,12 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
-import gg.vape.input.KeyboardCodeUtil;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.utils.Base64Util;
+import miuki.su.input.KeyboardCodeUtil;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.utils.Base64Util;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;

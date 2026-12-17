@@ -1,11 +1,11 @@
-package gg.vape.ui.click.component.layout;
+package miuki.su.ui.click.component.layout;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.layout.ComponentLayout;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.layout.ComponentLayout;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 
@@ -27,7 +27,7 @@ extends FrameComponent {
 
     @Override
     public double x() {
-        return this.contentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() + this.rightPadding;
+        return this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() + this.rightPadding;
     }
 
     @Override
@@ -42,8 +42,8 @@ extends FrameComponent {
 
     @Override
     public double C() {
-        this.contentPanel.Y(this.contentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y());
-        this.contentPanel.o(this.contentPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C());
+        this.contentPanel.Y(this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y());
+        this.contentPanel.o(this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C());
         return this.contentPanel.L() + this.topPadding + this.bottomPadding;
     }
 
@@ -61,7 +61,7 @@ extends FrameComponent {
         this.leftPadding = d3;
         this.rightPadding = d4;
         this.content = guiComponent;
-        ComponentLayout componentLayout = this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij();
+        ComponentLayout componentLayout = this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij();
         componentLayout.t(false);
         componentLayout.M(false);
         componentLayout.U(false);

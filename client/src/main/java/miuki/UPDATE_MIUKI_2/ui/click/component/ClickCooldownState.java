@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.utils.TimerUtil;
+import miuki.su.utils.TimerUtil;
 
 public class ClickCooldownState {
     long cooldownMillis = 0L;

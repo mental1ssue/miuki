@@ -2,7 +2,7 @@
  * Recovered from the sample class that collided with Javassist's
  * javassist.bytecode.analysis.Frame.
  */
-package gg.vape.ui.font.stb;
+package miuki.su.ui.font.stb;
 
 /** A lightweight cursor over a byte-array slice used by the STB parser. */
 public final class StbByteBufferView {

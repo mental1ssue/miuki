@@ -1,8 +1,8 @@
-package gg.vape.module.render.freecam;
+package miuki.su.module.render.freecam;
 
-import gg.vape.wrapper.Wrapper;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.wrapper.Wrapper;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.Minecraft;
 
 public class FreecamMovementInputBridge
 extends Wrapper {

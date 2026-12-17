@@ -1,13 +1,13 @@
-package gg.vape.module.utility.inventory.cleaner;
+package miuki.su.module.utility.inventory.cleaner;
 
-import gg.vape.Vape;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.module.utility.inventory.cleaner.AbstractInventoryItemMatcher;
-import gg.vape.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
-import gg.vape.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
-import gg.vape.module.utility.inventory.cleaner.StringMatchOperator;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.Vape;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.module.utility.inventory.cleaner.AbstractInventoryItemMatcher;
+import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
+import miuki.su.module.utility.inventory.cleaner.StringInventoryItemMatcherBuilder;
+import miuki.su.module.utility.inventory.cleaner.StringMatchOperator;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
 import java.util.Map;
 
 public class StringInventoryItemMatcher

@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl;
+package miuki.su.ui.click.frame.impl;
 
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.frame.impl.FrameMacros;
-import gg.vape.ui.click.frame.impl.FrameMacrosAddMacroClickHandler;
-import gg.vape.ui.click.frame.impl.FrameMacrosAddMacroKeyTypedListener;
-import gg.vape.ui.click.frame.impl.FrameMacrosEditor;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.frame.impl.FrameMacros;
+import miuki.su.ui.click.frame.impl.FrameMacrosAddMacroClickHandler;
+import miuki.su.ui.click.frame.impl.FrameMacrosAddMacroKeyTypedListener;
+import miuki.su.ui.click.frame.impl.FrameMacrosEditor;
 
 public class FrameMacrosAddMacroInputComponent
 extends TextInputComponentBase {

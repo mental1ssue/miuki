@@ -1,6 +1,6 @@
-package gg.vape.module.combat.aimassist;
+package miuki.su.module.combat.aimassist;
 
-import gg.vape.Vape;
+import miuki.su.Vape;
 
 public class AimAssistRotationWorkerThread
 extends Thread {

@@ -1,18 +1,18 @@
-package gg.vape.module;
+package miuki.su.module;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.config.ClientSettings;
-import gg.vape.config.ConfigJsonUtils;
-import gg.vape.input.KeyboardCodeUtil;
-import gg.vape.module.macro.CommandMacro;
-import gg.vape.module.macro.ItemMacro;
-import gg.vape.module.macro.FishingRodMacro;
-import gg.vape.module.macro.MacroAction;
-import gg.vape.unmap.Bendable;
-import gg.vape.utils.Base64Util;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.RandomValue;
+import miuki.su.config.ClientSettings;
+import miuki.su.config.ConfigJsonUtils;
+import miuki.su.input.KeyboardCodeUtil;
+import miuki.su.module.macro.CommandMacro;
+import miuki.su.module.macro.ItemMacro;
+import miuki.su.module.macro.FishingRodMacro;
+import miuki.su.module.macro.MacroAction;
+import miuki.su.unmap.Bendable;
+import miuki.su.utils.Base64Util;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.RandomValue;
 import java.util.Collections;
 
 public abstract class Macro

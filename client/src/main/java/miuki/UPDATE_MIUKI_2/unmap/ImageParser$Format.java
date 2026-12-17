@@ -1,4 +1,4 @@
-package gg.vape.unmap;
+package miuki.su.unmap;
 
 public enum ImageParser$Format {
     ALPHA(1, true),

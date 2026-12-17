@@ -1,8 +1,8 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.render.RenderVector4f;
-import gg.vape.wrapper.impl.Matrix4f;
-import gg.vape.wrapper.impl.Quaternion;
+import miuki.su.utils.render.RenderVector4f;
+import miuki.su.wrapper.impl.Matrix4f;
+import miuki.su.wrapper.impl.Quaternion;
 import java.nio.FloatBuffer;
 import java.util.Arrays;
 import org.lwjgl.BufferUtils;

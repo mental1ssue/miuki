@@ -1,9 +1,9 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.module.Mod;
-import gg.vape.module.control.ModuleControlClaim;
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.rotation.RotationManager;
+import miuki.su.module.Mod;
+import miuki.su.module.control.ModuleControlClaim;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.rotation.RotationManager;
 
 public class RotationControlClaim
 extends ModuleControlClaim {

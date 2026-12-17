@@ -1,9 +1,9 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.ui.click.GuiMouseListener;
-import gg.vape.ui.click.MouseClickButton;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.frame.PopupFrame;
+import miuki.su.ui.click.GuiMouseListener;
+import miuki.su.ui.click.MouseClickButton;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.frame.PopupFrame;
 import java.awt.Point;
 
 public class DropdownPopupCloseClickHandler

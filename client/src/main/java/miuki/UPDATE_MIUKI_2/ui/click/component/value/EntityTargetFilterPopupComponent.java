@@ -1,15 +1,15 @@
-package gg.vape.ui.click.component.value;
+package miuki.su.ui.click.component.value;
 
-import gg.vape.ui.click.component.FlowLayoutComponent;
-import gg.vape.ui.click.component.PopupSelectorComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TruncatedTextComponent;
-import gg.vape.ui.click.component.value.BooleanToggleComponent;
-import gg.vape.ui.click.component.value.EntityTargetFilterQuickToggleComponent;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.value.EntityTargetFilterValue;
+import miuki.su.ui.click.component.FlowLayoutComponent;
+import miuki.su.ui.click.component.PopupSelectorComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TruncatedTextComponent;
+import miuki.su.ui.click.component.value.BooleanToggleComponent;
+import miuki.su.ui.click.component.value.EntityTargetFilterQuickToggleComponent;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.value.EntityTargetFilterValue;
 
 public class EntityTargetFilterPopupComponent
 extends PopupSelectorComponent {

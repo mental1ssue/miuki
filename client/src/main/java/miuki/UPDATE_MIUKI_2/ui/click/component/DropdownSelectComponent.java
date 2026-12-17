@@ -1,35 +1,35 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.animation.ColorAnimation;
-import gg.vape.ui.click.component.DropdownPopupCloseClickHandler;
-import gg.vape.ui.click.component.DropdownSelectOptionComponent;
-import gg.vape.ui.click.component.DropdownSelectionListener;
-import gg.vape.ui.click.component.FilledSpacerComponent;
-import gg.vape.ui.click.component.FocusableComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.ModeEntryTextFormatter;
-import gg.vape.ui.click.component.OptionTextFormatter;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SimpleTextLabelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.ui.font.FontOption;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.unmap.PropertyContainer;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.utils.render.ImageRenderer;
-import gg.vape.value.ModeValue;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.animation.ColorAnimation;
+import miuki.su.ui.click.component.DropdownPopupCloseClickHandler;
+import miuki.su.ui.click.component.DropdownSelectOptionComponent;
+import miuki.su.ui.click.component.DropdownSelectionListener;
+import miuki.su.ui.click.component.FilledSpacerComponent;
+import miuki.su.ui.click.component.FocusableComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.ModeEntryTextFormatter;
+import miuki.su.ui.click.component.OptionTextFormatter;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SimpleTextLabelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.ui.font.FontOption;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.unmap.PropertyContainer;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.utils.render.ImageRenderer;
+import miuki.su.value.ModeValue;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
-import gg.vape.module.utility.inventory.cleaner.DescribedOption;
+import miuki.su.module.utility.inventory.cleaner.DescribedOption;
 import org.jetbrains.annotations.Nullable;
 import org.jetbrains.annotations.UnmodifiableView;
 
@@ -199,7 +199,7 @@ implements FocusableComponent {
                     }
                 }
                 this.optionsPanel.h(new SpacerComponent(0.0, 0.5), "wrap");
-                this.optionsPanel.setExplicitHeight(Math.min(this.optionsPanel.d$src$D$ibccpu(), this.optionsPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().y()));
+                this.optionsPanel.setExplicitHeight(Math.min(this.optionsPanel.d$src$D$ibccpu(), this.optionsPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().y()));
                 this.optionsPanel.H(true);
                 this.popupFrame = ClientSettings.createPopup(this, this.optionsPanel, PopupFrame.class);
                 this.popupFrame.addGlobalMouseListener(new DropdownPopupCloseClickHandler(this));
@@ -379,7 +379,7 @@ implements FocusableComponent {
         this.o(110.0);
         this.optionsByGroup.put(null, options);
         this.optionsPanel = new PanelComponent(110.0, 20.0);
-        this.optionsPanel.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
+        this.optionsPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         this.optionsPanel.t(120.0);
         this.optionsPanel.setShowDisabledOverlay(false);
         this.optionsPanel.setDisabledOverlayColor(DropdownSelectComponent.J.R);

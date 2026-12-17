@@ -1,13 +1,13 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.Mod;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.utils.NameComparator;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.module.Mod;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.utils.NameComparator;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.util.ArrayList;
 
 public class HudModuleOverviewListFrame
@@ -40,11 +40,11 @@ extends Frame {
 
     public HudModuleOverviewListFrame() {
         this.I2 = false;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().t(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().U(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().u(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().t(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().U(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().u(false);
         this.setVisible(false);
         this.L(false, false);
         this.t(50.0);

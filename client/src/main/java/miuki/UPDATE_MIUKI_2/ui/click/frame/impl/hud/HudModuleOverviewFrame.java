@@ -1,8 +1,8 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.ui.click.frame.Frame;
-import gg.vape.ui.click.frame.impl.hud.HudModuleOverviewHeaderComponent;
-import gg.vape.ui.click.frame.impl.hud.HudModuleOverviewListFrame;
+import miuki.su.ui.click.frame.Frame;
+import miuki.su.ui.click.frame.impl.hud.HudModuleOverviewHeaderComponent;
+import miuki.su.ui.click.frame.impl.hud.HudModuleOverviewListFrame;
 
 public class HudModuleOverviewFrame
 extends Frame {
@@ -44,11 +44,11 @@ extends Frame {
     }
 
     public HudModuleOverviewFrame() {
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().t(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().I(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().U(false);
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().u(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().t(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().I(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().U(false);
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().u(false);
         this.setDisabledOverlayColor(HudModuleOverviewFrame.J.i);
         this.Y(new HudModuleOverviewHeaderComponent(this));
         this.setVisible(false);

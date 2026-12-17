@@ -1,11 +1,11 @@
-package gg.vape.utils.render;
+package miuki.su.utils.render;
 
-import gg.vape.utils.TimerUtil;
-import gg.vape.utils.render.OpenGlBackendHolder;
-import gg.vape.utils.render.RenderUtils;
-import gg.vape.wrapper.impl.Framebuffer;
-import gg.vape.wrapper.impl.GlStateManager;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.utils.TimerUtil;
+import miuki.su.utils.render.OpenGlBackendHolder;
+import miuki.su.utils.render.RenderUtils;
+import miuki.su.wrapper.impl.Framebuffer;
+import miuki.su.wrapper.impl.GlStateManager;
+import miuki.su.wrapper.impl.Minecraft;
 import org.lwjgl.opengl.GL11;
 
 public class FramebufferRegionRenderer {

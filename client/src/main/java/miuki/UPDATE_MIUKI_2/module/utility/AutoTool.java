@@ -1,20 +1,20 @@
-package gg.vape.module.utility;
+package miuki.su.module.utility;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.rotation.RotationManager;
-import gg.vape.utils.ItemStackScoreUtil;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.NumberValue;
-import gg.vape.wrapper.impl.InventoryPlayer;
-import gg.vape.wrapper.impl.Item;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.RayTraceResult;
+import miuki.su.config.ClientSettings;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.rotation.RotationManager;
+import miuki.su.utils.ItemStackScoreUtil;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.NumberValue;
+import miuki.su.wrapper.impl.InventoryPlayer;
+import miuki.su.wrapper.impl.Item;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.RayTraceResult;
 
 public class AutoTool
 extends Mod {

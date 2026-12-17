@@ -1,13 +1,13 @@
-package gg.vape.ui.font;
+package miuki.su.ui.font;
 
-import gg.vape.Vape;
-import gg.vape.ui.font.BufferedSmoothFontRenderer;
-import gg.vape.ui.font.FontFamily;
-import gg.vape.ui.font.FontFamilySwitchMap;
-import gg.vape.ui.font.LegacySmoothFontRenderer;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.ui.font.StbSmoothFontRenderer;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.Vape;
+import miuki.su.ui.font.BufferedSmoothFontRenderer;
+import miuki.su.ui.font.FontFamily;
+import miuki.su.ui.font.FontFamilySwitchMap;
+import miuki.su.ui.font.LegacySmoothFontRenderer;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.ui.font.StbSmoothFontRenderer;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.Map;

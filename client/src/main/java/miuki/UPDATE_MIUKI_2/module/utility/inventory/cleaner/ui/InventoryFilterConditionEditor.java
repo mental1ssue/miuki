@@ -1,45 +1,45 @@
-package gg.vape.module.utility.inventory.cleaner.ui;
+package miuki.su.module.utility.inventory.cleaner.ui;
 
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.utility.inventory.cleaner.ComparisonOperator;
-import gg.vape.module.utility.inventory.cleaner.DurabilityValueMode;
-import gg.vape.module.utility.inventory.cleaner.EmptyInventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.EnchantmentFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.EnchantmentFilterMode;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterConditionType;
-import gg.vape.module.utility.inventory.cleaner.InventoryFilterRule;
-import gg.vape.module.utility.inventory.cleaner.ItemDurabilityFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.ItemFilterSelection;
-import gg.vape.module.utility.inventory.cleaner.MaterialFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.MembershipMode;
-import gg.vape.module.utility.inventory.cleaner.NumericFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.PotionEffectFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.PotionEffectFilterMode;
-import gg.vape.module.utility.inventory.cleaner.TextFilterCondition;
-import gg.vape.module.utility.inventory.cleaner.TextMatchMode;
-import gg.vape.module.utility.inventory.cleaner.ui.MaterialFilterSelectionList;
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionInputComponent;
-import gg.vape.module.utility.inventory.cleaner.ui.TextSuggestionRow;
-import gg.vape.ui.click.component.DropdownSelectComponent;
-import gg.vape.ui.click.component.GlyphIconComponent;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.LabeledTextInputComponent;
-import gg.vape.ui.click.component.OptionTextFormatter;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.component.SpacerComponent;
-import gg.vape.ui.click.component.TextInputComponentBase;
-import gg.vape.ui.click.component.gui.InteractiveComponent;
-import gg.vape.ui.click.component.gui.TextButton;
-import gg.vape.ui.click.component.gui.TextLabel;
-import gg.vape.ui.click.component.layout.PaddedComponent;
-import gg.vape.ui.click.frame.FrameComponent;
-import gg.vape.ui.click.frame.ScrollableFrameComponent;
-import gg.vape.utils.StringUtils;
-import gg.vape.wrapper.impl.Enchantment;
-import gg.vape.wrapper.impl.PotionEntry;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.utility.inventory.cleaner.ComparisonOperator;
+import miuki.su.module.utility.inventory.cleaner.DurabilityValueMode;
+import miuki.su.module.utility.inventory.cleaner.EmptyInventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.EnchantmentFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.EnchantmentFilterMode;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionType;
+import miuki.su.module.utility.inventory.cleaner.InventoryFilterRule;
+import miuki.su.module.utility.inventory.cleaner.ItemDurabilityFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.ItemFilterSelection;
+import miuki.su.module.utility.inventory.cleaner.MaterialFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.MembershipMode;
+import miuki.su.module.utility.inventory.cleaner.NumericFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.PotionEffectFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.PotionEffectFilterMode;
+import miuki.su.module.utility.inventory.cleaner.TextFilterCondition;
+import miuki.su.module.utility.inventory.cleaner.TextMatchMode;
+import miuki.su.module.utility.inventory.cleaner.ui.MaterialFilterSelectionList;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionInputComponent;
+import miuki.su.module.utility.inventory.cleaner.ui.TextSuggestionRow;
+import miuki.su.ui.click.component.DropdownSelectComponent;
+import miuki.su.ui.click.component.GlyphIconComponent;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.LabeledTextInputComponent;
+import miuki.su.ui.click.component.OptionTextFormatter;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.component.SpacerComponent;
+import miuki.su.ui.click.component.TextInputComponentBase;
+import miuki.su.ui.click.component.gui.InteractiveComponent;
+import miuki.su.ui.click.component.gui.TextButton;
+import miuki.su.ui.click.component.gui.TextLabel;
+import miuki.su.ui.click.component.layout.PaddedComponent;
+import miuki.su.ui.click.frame.FrameComponent;
+import miuki.su.ui.click.frame.ScrollableFrameComponent;
+import miuki.su.utils.StringUtils;
+import miuki.su.wrapper.impl.Enchantment;
+import miuki.su.wrapper.impl.PotionEntry;
+import miuki.su.wrapper.impl.PotionRegistry;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -106,7 +106,7 @@ extends ScrollableFrameComponent {
             emptyInput.setVerticalInset(0.0f);
             emptyInput.getActionButton().setVisible(false);
             emptyInput.setPlaceholderColor(InventoryFilterConditionEditor.J.h);
-            emptyInput.o(this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0);
+            emptyInput.o(this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0);
             emptyInput.Y(15.0);
             emptyInput.setNumericOnly(true);
             this.h(emptyInput, new Object[0]);
@@ -170,7 +170,7 @@ extends ScrollableFrameComponent {
                 numericInput.setVerticalInset(0.0f);
                 numericInput.getActionButton().setVisible(false);
                 numericInput.setPlaceholderColor(InventoryFilterConditionEditor.J.h);
-                numericInput.o(this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0);
+                numericInput.o(this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0);
                 numericInput.Y(15.0);
                 numericInput.setNumericOnly(true);
                 numericInput.addKeyTypedListener((character, keyCode) -> InventoryFilterConditionEditor.parseNumericValue(numericCondition, numericInput, character, keyCode));
@@ -181,7 +181,7 @@ extends ScrollableFrameComponent {
                 textModeDropdown.setExplicitWidth(textModeDropdown.getExplicitWidth() + 25.0);
                 textModeDropdown.addSelectionListener(() -> this.handleTextModeChanged(textCondition, textModeDropdown));
                 this.h(textModeDropdown, new Object[0]);
-                TextSuggestionInputComponent suggestionInput = new TextSuggestionInputComponent("", row -> InventoryFilterConditionEditor.removeTextValue(textCondition, row), this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0, 15.0, false, true);
+                TextSuggestionInputComponent suggestionInput = new TextSuggestionInputComponent("", row -> InventoryFilterConditionEditor.removeTextValue(textCondition, row), this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0, 15.0, false, true);
                 if (textCondition.getMatchMode().supportsMultipleValues()) {
                     suggestionInput.getInput().setText("");
                     for (String text : textCondition.getTexts()) {
@@ -205,15 +205,15 @@ extends ScrollableFrameComponent {
                 membershipDropdown.setExplicitWidth(30.0);
                 membershipDropdown.addSelectionListener(() -> this.handleMembershipModeChanged(materialCondition, membershipDropdown));
                 this.h(membershipDropdown, new Object[0]);
-                MaterialFilterSelectionList selectionList = new MaterialFilterSelectionList(this.filterRule, materialCondition, this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 36.0);
+                MaterialFilterSelectionList selectionList = new MaterialFilterSelectionList(this.filterRule, materialCondition, this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 36.0);
                 for (ItemFilterSelection itemFilterSelection : materialCondition.getSelections()) {
                     selectionList.addSelectionRow(itemFilterSelection);
                 }
                 selectionList.setHorizontalInset(0.0);
                 this.h(new PaddedComponent(2.5, 0.0, 0.0, 0.0, selectionList), new Object[0]);
-                this.h(new SpacerComponent(this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0, 0.0), new Object[0]);
+                this.h(new SpacerComponent(this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0, 0.0), new Object[0]);
             } else {
-                this.h(new SpacerComponent(this.A() - this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0, 0.0), new Object[0]);
+                this.h(new SpacerComponent(this.A() - this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().C() - 17.5 - 20.0, 0.0), new Object[0]);
             }
         }
         TextButton andButton = new TextButton("AND", 0.65, InventoryFilterConditionEditor.J.B, InventoryFilterConditionEditor.J.O, 58.0, 9.0);
@@ -320,7 +320,7 @@ extends ScrollableFrameComponent {
         this.conditionGroup = conditionGroup;
         this.condition = condition;
         this.onChanged = onChanged;
-        this.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
+        this.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.setShowDisabledOverlay(false);
         this.rebuild();
     }

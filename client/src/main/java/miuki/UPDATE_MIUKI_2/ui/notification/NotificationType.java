@@ -1,4 +1,4 @@
-package gg.vape.ui.notification;
+package miuki.su.ui.notification;
 
 import java.awt.Color;
 

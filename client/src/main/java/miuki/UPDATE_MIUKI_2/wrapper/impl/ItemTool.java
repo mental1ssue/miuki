@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MItemTool;
+import miuki.su.mapping.mappings.MItemTool;
 
 public class ItemTool
 extends Item {

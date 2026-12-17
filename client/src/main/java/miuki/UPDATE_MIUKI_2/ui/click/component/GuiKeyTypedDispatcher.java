@@ -1,8 +1,8 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.Vape;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.ui.click.component.GuiKeyTypedListener;
+import miuki.su.Vape;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.ui.click.component.GuiKeyTypedListener;
 
 public class GuiKeyTypedDispatcher {
     public static void dispatch(char character, int keyCode) {

@@ -1,11 +1,11 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventGuiOpen;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.render.ShaderGroupRenderStateManager;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventGuiOpen;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.render.ShaderGroupRenderStateManager;
 
 public class InventoryBlurHudModule
 extends HudModule {

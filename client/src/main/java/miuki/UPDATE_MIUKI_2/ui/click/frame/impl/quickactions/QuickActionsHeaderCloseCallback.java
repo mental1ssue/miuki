@@ -1,7 +1,7 @@
-package gg.vape.ui.click.frame.impl.quickactions;
+package miuki.su.ui.click.frame.impl.quickactions;
 
-import gg.vape.ui.click.component.GuiClickListener;
-import gg.vape.ui.click.frame.impl.quickactions.QuickActionsFrame;
+import miuki.su.ui.click.component.GuiClickListener;
+import miuki.su.ui.click.frame.impl.quickactions.QuickActionsFrame;
 
 public class QuickActionsHeaderCloseCallback
 implements GuiClickListener {

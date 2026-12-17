@@ -1,11 +1,11 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.mapping.Mapper;
-import gg.vape.mapping.MappingField;
-import gg.vape.mapping.MappingFieldBuilder;
-import gg.vape.mapping.MappingMethod;
-import gg.vape.mapping.MappingMethodBuilder;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.mapping.Mapper;
+import miuki.su.mapping.MappingField;
+import miuki.su.mapping.MappingFieldBuilder;
+import miuki.su.mapping.MappingMethod;
+import miuki.su.mapping.MappingMethodBuilder;
+import miuki.su.ui.click.component.GuiComponent;
 
 public class Mapping {
     private static String[] controlFlowState;

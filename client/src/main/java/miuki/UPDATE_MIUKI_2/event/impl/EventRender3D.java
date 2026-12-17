@@ -1,8 +1,8 @@
-package gg.vape.event.impl;
+package miuki.su.event.impl;
 
-import gg.vape.event.EventListeners;
-import gg.vape.event.impl.EventRender3DBase;
-import gg.vape.wrapper.impl.MatrixStack;
+import miuki.su.event.EventListeners;
+import miuki.su.event.impl.EventRender3DBase;
+import miuki.su.wrapper.impl.MatrixStack;
 
 public class EventRender3D
 extends EventRender3DBase {

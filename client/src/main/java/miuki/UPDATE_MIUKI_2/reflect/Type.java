@@ -1,4 +1,4 @@
-package gg.vape.reflect;
+package miuki.su.reflect;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;

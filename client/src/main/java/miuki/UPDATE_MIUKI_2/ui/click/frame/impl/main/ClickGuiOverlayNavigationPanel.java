@@ -1,15 +1,15 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.frame.FrameHeaderComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiContentPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMainFrame;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanelBase;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanelEntry;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlaySpec;
-import gg.vape.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
-import gg.vape.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.frame.FrameHeaderComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiContentPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMainFrame;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanelBase;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayNavigationPanelEntry;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayPlacement;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlaySpec;
+import miuki.su.ui.click.frame.impl.main.ClickGuiOverlayTransitionMode;
+import miuki.su.ui.click.frame.impl.main.ClickGuiSidecarPanelBase;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.util.ArrayDeque;
 import java.util.Deque;
 import java.util.Objects;

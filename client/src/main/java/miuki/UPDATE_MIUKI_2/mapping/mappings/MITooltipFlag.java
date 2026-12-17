@@ -1,10 +1,10 @@
-package gg.vape.mapping.mappings;
+package miuki.su.mapping.mappings;
 
-import gg.vape.mapping.MappedClasses;
-import gg.vape.mapping.Mapping;
-import gg.vape.mapping.MappingField;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.mapping.Mapping;
+import miuki.su.mapping.MappingField;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class MITooltipFlag
 extends Mapping {

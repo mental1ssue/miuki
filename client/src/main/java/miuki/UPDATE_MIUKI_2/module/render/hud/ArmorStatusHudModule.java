@@ -1,9 +1,9 @@
-package gg.vape.module.render.hud;
+package miuki.su.module.render.hud;
 
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
-import gg.vape.ui.click.frame.impl.hud.ArmorStatusHudFrame;
-import gg.vape.value.BooleanValue;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
+import miuki.su.ui.click.frame.impl.hud.ArmorStatusHudFrame;
+import miuki.su.value.BooleanValue;
 
 public class ArmorStatusHudModule
 extends HudModule {

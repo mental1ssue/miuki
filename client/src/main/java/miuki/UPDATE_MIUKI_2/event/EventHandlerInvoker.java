@@ -1,9 +1,9 @@
-package gg.vape.event;
+package miuki.su.event;
 
-import gg.vape.event.EventListener;
-import gg.vape.event.GeneratedEventHandlerInvoker;
-import gg.vape.event.IEvent;
-import gg.vape.event.ReflectiveEventHandlerInvoker;
+import miuki.su.event.EventListener;
+import miuki.su.event.GeneratedEventHandlerInvoker;
+import miuki.su.event.IEvent;
+import miuki.su.event.ReflectiveEventHandlerInvoker;
 import java.lang.reflect.Method;
 
 public interface EventHandlerInvoker {

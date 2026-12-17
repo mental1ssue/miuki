@@ -1,6 +1,6 @@
-package gg.vape.ui.click.frame.impl.target;
+package miuki.su.ui.click.frame.impl.target;
 
-import gg.vape.value.BooleanValue;
+import miuki.su.value.BooleanValue;
 
 public class TargetInfoSettings {
     public final BooleanValue potsUsedComparator;

@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.PotionEntry;
+import miuki.su.wrapper.impl.PotionEntry;
 
 public class PotionEntryResolveException
 extends Exception {

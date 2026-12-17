@@ -1,8 +1,8 @@
-package gg.vape.module.blatant.invwalk;
+package miuki.su.module.blatant.invwalk;
 
-import gg.vape.config.ClientSettings;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.wrapper.impl.KeyBinding;
+import miuki.su.config.ClientSettings;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.wrapper.impl.KeyBinding;
 
 public class InvWalkSettingsState {
     private static int keyState;

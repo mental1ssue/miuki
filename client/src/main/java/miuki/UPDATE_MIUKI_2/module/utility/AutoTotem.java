@@ -1,40 +1,40 @@
-package gg.vape.module.utility;
+package miuki.su.module.utility;
 
-import gg.vape.Vape;
-import gg.vape.event.EventHandler;
-import gg.vape.event.EventPriority;
-import gg.vape.event.impl.EventClickMouse;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.event.impl.EventRightClickMouse;
-import gg.vape.event.impl.EventSendClickBlockToController;
-import gg.vape.event.impl.EventThreadBoundPostTick;
-import gg.vape.event.impl.EventThreadBoundPreTick;
-import gg.vape.event.impl.EventWindowClick;
-import gg.vape.input.KeyBindingHelper;
-import gg.vape.inventory.InventoryClick;
-import gg.vape.mapping.ItemMappingEntry;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.ModuleDisplayInfo;
-import gg.vape.module.control.SharedModuleControlClaims;
-import gg.vape.module.none.ClientSettings;
-import gg.vape.module.render.Freecam;
-import gg.vape.module.utility.inventory.InventoryActionModule;
-import gg.vape.rotation.AdaptiveRotationController;
-import gg.vape.rotation.RotationControlClaim;
-import gg.vape.rotation.RotationManager;
-import gg.vape.ui.click.frame.impl.hud.ActiveModuleStackFrame;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.RandomValue;
-import gg.vape.wrapper.impl.EntityPlayerSP;
-import gg.vape.wrapper.impl.ForgeVersion;
-import gg.vape.wrapper.impl.GameSettings;
-import gg.vape.wrapper.impl.GuiScreen;
-import gg.vape.wrapper.impl.ItemStack;
-import gg.vape.wrapper.impl.KeyBinding;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.event.EventHandler;
+import miuki.su.event.EventPriority;
+import miuki.su.event.impl.EventClickMouse;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.event.impl.EventRightClickMouse;
+import miuki.su.event.impl.EventSendClickBlockToController;
+import miuki.su.event.impl.EventThreadBoundPostTick;
+import miuki.su.event.impl.EventThreadBoundPreTick;
+import miuki.su.event.impl.EventWindowClick;
+import miuki.su.input.KeyBindingHelper;
+import miuki.su.inventory.InventoryClick;
+import miuki.su.mapping.ItemMappingEntry;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.ModuleDisplayInfo;
+import miuki.su.module.control.SharedModuleControlClaims;
+import miuki.su.module.none.ClientSettings;
+import miuki.su.module.render.Freecam;
+import miuki.su.module.utility.inventory.InventoryActionModule;
+import miuki.su.rotation.AdaptiveRotationController;
+import miuki.su.rotation.RotationControlClaim;
+import miuki.su.rotation.RotationManager;
+import miuki.su.ui.click.frame.impl.hud.ActiveModuleStackFrame;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.RandomValue;
+import miuki.su.wrapper.impl.EntityPlayerSP;
+import miuki.su.wrapper.impl.ForgeVersion;
+import miuki.su.wrapper.impl.GameSettings;
+import miuki.su.wrapper.impl.GuiScreen;
+import miuki.su.wrapper.impl.ItemStack;
+import miuki.su.wrapper.impl.KeyBinding;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.Queue;
@@ -189,12 +189,12 @@ implements InventoryActionModule {
 
     private void releaseMovementKeys(GameSettings gameSettings) {
         if (this.suppressInput) {
-            KeyBindingHelper.updateKeyBinding(gameSettings.Y(), gg.vape.config.ClientSettings.isPhysicalKeyDown(gameSettings.Y()), true);
-            KeyBindingHelper.updateKeyBinding(gameSettings.s(), gg.vape.config.ClientSettings.isPhysicalKeyDown(gameSettings.s()), true);
-            KeyBindingHelper.updateKeyBinding(gameSettings.x$src$Lgg_vape_wrapper_impl_KeyBinding_$1cf7isg(), gg.vape.config.ClientSettings.isPhysicalKeyDown(gameSettings.x$src$Lgg_vape_wrapper_impl_KeyBinding_$1cf7isg()), true);
-            KeyBindingHelper.updateKeyBinding(gameSettings.g$src$Lgg_vape_wrapper_impl_KeyBinding_$qqn5n3(), gg.vape.config.ClientSettings.isPhysicalKeyDown(gameSettings.g$src$Lgg_vape_wrapper_impl_KeyBinding_$qqn5n3()), true);
-            KeyBindingHelper.updateKeyBinding(gameSettings.O(), gg.vape.config.ClientSettings.isPhysicalKeyDown(gameSettings.O()), true);
-            KeyBindingHelper.updateKeyBinding(gameSettings.r(), gg.vape.config.ClientSettings.isPhysicalKeyDown(gameSettings.r()), true);
+            KeyBindingHelper.updateKeyBinding(gameSettings.Y(), miuki.su.config.ClientSettings.isPhysicalKeyDown(gameSettings.Y()), true);
+            KeyBindingHelper.updateKeyBinding(gameSettings.s(), miuki.su.config.ClientSettings.isPhysicalKeyDown(gameSettings.s()), true);
+            KeyBindingHelper.updateKeyBinding(gameSettings.x$src$Lgg_vape_wrapper_impl_KeyBinding_$1cf7isg(), miuki.su.config.ClientSettings.isPhysicalKeyDown(gameSettings.x$src$Lgg_vape_wrapper_impl_KeyBinding_$1cf7isg()), true);
+            KeyBindingHelper.updateKeyBinding(gameSettings.g$src$Lgg_vape_wrapper_impl_KeyBinding_$qqn5n3(), miuki.su.config.ClientSettings.isPhysicalKeyDown(gameSettings.g$src$Lgg_vape_wrapper_impl_KeyBinding_$qqn5n3()), true);
+            KeyBindingHelper.updateKeyBinding(gameSettings.O(), miuki.su.config.ClientSettings.isPhysicalKeyDown(gameSettings.O()), true);
+            KeyBindingHelper.updateKeyBinding(gameSettings.r(), miuki.su.config.ClientSettings.isPhysicalKeyDown(gameSettings.r()), true);
         }
     }
 

@@ -1,6 +1,6 @@
-package gg.vape.ui.click.component;
+package miuki.su.ui.click.component;
 
-import gg.vape.friend.ui.PlayerAvatarComponent;
+import miuki.su.friend.ui.PlayerAvatarComponent;
 
 public interface IconButtonFactory {
     public PlayerAvatarComponent createPlayerAvatar(double width, double height);

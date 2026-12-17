@@ -1,7 +1,7 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.mapping.mappings.MVector3f;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MVector3f;
+import miuki.su.wrapper.Wrapper;
 
 public class Vector3f
 extends Wrapper {

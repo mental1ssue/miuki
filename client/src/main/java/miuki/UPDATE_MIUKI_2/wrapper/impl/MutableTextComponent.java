@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.unmap.TextComponentBase;
+import miuki.su.unmap.TextComponentBase;
 
 public class MutableTextComponent
 extends TextComponent {

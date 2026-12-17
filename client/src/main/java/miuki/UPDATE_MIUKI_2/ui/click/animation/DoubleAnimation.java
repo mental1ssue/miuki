@@ -1,6 +1,6 @@
-package gg.vape.ui.click.animation;
+package miuki.su.ui.click.animation;
 
-import gg.vape.ui.click.animation.Animation;
+import miuki.su.ui.click.animation.Animation;
 
 public class DoubleAnimation
 extends Animation<Double> {

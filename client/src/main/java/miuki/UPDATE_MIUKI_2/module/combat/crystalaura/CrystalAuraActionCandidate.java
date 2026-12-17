@@ -1,10 +1,10 @@
-package gg.vape.module.combat.crystalaura;
+package miuki.su.module.combat.crystalaura;
 
-import gg.vape.module.combat.crystalaura.CrystalAuraAction;
-import gg.vape.module.combat.crystalaura.ExplosionType;
-import gg.vape.utils.datas.DirectionalPosition;
-import gg.vape.wrapper.impl.Entity;
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.module.combat.crystalaura.CrystalAuraAction;
+import miuki.su.module.combat.crystalaura.ExplosionType;
+import miuki.su.utils.datas.DirectionalPosition;
+import miuki.su.wrapper.impl.Entity;
+import miuki.su.wrapper.impl.Vec3;
 
 public class CrystalAuraActionCandidate {
     private Entity targetEntity;

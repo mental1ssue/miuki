@@ -1,10 +1,10 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.event.impl.EventPlayerUseItem;
-import gg.vape.mapping.InsertedEventCallback;
-import gg.vape.wrapper.impl.EntityPlayer;
-import gg.vape.wrapper.impl.EnumHand;
-import gg.vape.wrapper.impl.ItemStack;
+import miuki.su.event.impl.EventPlayerUseItem;
+import miuki.su.mapping.InsertedEventCallback;
+import miuki.su.wrapper.impl.EntityPlayer;
+import miuki.su.wrapper.impl.EnumHand;
+import miuki.su.wrapper.impl.ItemStack;
 
 public class PlayerUseItemCallback
 implements InsertedEventCallback {

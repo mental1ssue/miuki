@@ -1,12 +1,12 @@
-package gg.vape.mapping;
+package miuki.su.mapping;
 
-import gg.vape.Vape;
-import gg.vape.event.impl.EventBedBreakerUpdate;
-import gg.vape.event.impl.EventPlayerUseItem;
-import gg.vape.event.impl.EventPostAttack;
-import gg.vape.event.impl.EventPreAttack;
-import gg.vape.event.impl.EventWindowClick;
-import gg.vape.wrapper.impl.ForgeVersion;
+import miuki.su.Vape;
+import miuki.su.event.impl.EventBedBreakerUpdate;
+import miuki.su.event.impl.EventPlayerUseItem;
+import miuki.su.event.impl.EventPostAttack;
+import miuki.su.event.impl.EventPreAttack;
+import miuki.su.event.impl.EventWindowClick;
+import miuki.su.wrapper.impl.ForgeVersion;
 
 public class PlayerControllerMPEventMappingTask
 extends JavassistMappingTask {

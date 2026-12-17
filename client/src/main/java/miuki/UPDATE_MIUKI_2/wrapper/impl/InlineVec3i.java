@@ -1,6 +1,6 @@
-package gg.vape.wrapper.impl;
+package miuki.su.wrapper.impl;
 
-import gg.vape.wrapper.impl.Vec3i;
+import miuki.su.wrapper.impl.Vec3i;
 
 public class InlineVec3i
 extends Vec3i {

@@ -1,6 +1,6 @@
-package gg.vape.rotation;
+package miuki.su.rotation;
 
-import gg.vape.wrapper.impl.Vec3;
+import miuki.su.wrapper.impl.Vec3;
 
 public interface WorldPointRotationTarget {
     default void setTarget(float x, float y, float z) {

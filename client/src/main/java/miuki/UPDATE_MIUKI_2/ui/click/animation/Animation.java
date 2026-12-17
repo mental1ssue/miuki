@@ -1,4 +1,4 @@
-package gg.vape.ui.click.animation;
+package miuki.su.ui.click.animation;
 
 
 public abstract class Animation<T> {

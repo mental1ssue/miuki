@@ -1,9 +1,9 @@
-package gg.vape.module.render.entity;
+package miuki.su.module.render.entity;
 
-import gg.vape.module.render.entity.RenderEntityContext;
-import gg.vape.utils.render.RenderUtil;
-import gg.vape.wrapper.impl.AxisAlignedBB;
-import gg.vape.wrapper.impl.Entity;
+import miuki.su.module.render.entity.RenderEntityContext;
+import miuki.su.utils.render.RenderUtil;
+import miuki.su.wrapper.impl.AxisAlignedBB;
+import miuki.su.wrapper.impl.Entity;
 import java.awt.Color;
 
 public class ProjectedEntityBounds {

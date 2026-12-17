@@ -1,8 +1,8 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import gg.vape.config.ConfigJsonUtils;
+import miuki.su.config.ConfigJsonUtils;
 import java.util.UUID;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.Nullable;

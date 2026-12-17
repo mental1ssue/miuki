@@ -1,4 +1,4 @@
-package gg.vape.config;
+package miuki.su.config;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;

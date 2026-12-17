@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsFriendListComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiFriendsRowActions;
-import gg.vape.utils.render.GuiRenderPrimitives;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsFriendListComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiFriendsRowActions;
+import miuki.su.utils.render.GuiRenderPrimitives;
 import java.awt.Color;
 
 final class ClickGuiFriendsOnlineIndicatorComponent

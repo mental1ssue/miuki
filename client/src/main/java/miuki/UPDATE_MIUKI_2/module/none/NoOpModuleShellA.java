@@ -1,6 +1,6 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
-import gg.vape.module.Mod;
+import miuki.su.module.Mod;
 
 public class NoOpModuleShellA
 extends Mod {

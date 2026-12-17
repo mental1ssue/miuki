@@ -1,7 +1,7 @@
-package gg.vape.module.render.freecam;
+package miuki.su.module.render.freecam;
 
-import gg.vape.mapping.mappings.MFreecamPlayerBridge;
-import gg.vape.wrapper.Wrapper;
+import miuki.su.mapping.mappings.MFreecamPlayerBridge;
+import miuki.su.wrapper.Wrapper;
 
 public class FreecamPlayerBridge
 extends Wrapper {

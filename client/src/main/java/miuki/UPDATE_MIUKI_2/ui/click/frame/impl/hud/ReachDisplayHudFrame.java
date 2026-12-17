@@ -1,10 +1,10 @@
-package gg.vape.ui.click.frame.impl.hud;
+package miuki.su.ui.click.frame.impl.hud;
 
-import gg.vape.Vape;
-import gg.vape.module.render.hud.ReachDisplayHudModule;
-import gg.vape.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
-import gg.vape.ui.font.SmoothFontRenderer;
-import gg.vape.unmap.NumberFormat;
+import miuki.su.Vape;
+import miuki.su.module.render.hud.ReachDisplayHudModule;
+import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
+import miuki.su.ui.font.SmoothFontRenderer;
+import miuki.su.unmap.NumberFormat;
 
 public class ReachDisplayHudFrame
 extends HudModuleConfigFrameBase {

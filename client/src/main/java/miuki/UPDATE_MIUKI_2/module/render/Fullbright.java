@@ -1,18 +1,18 @@
-package gg.vape.module.render;
+package miuki.su.module.render;
 
-import gg.vape.event.EventHandler;
-import gg.vape.event.impl.EventPrePlayerTick;
-import gg.vape.event.impl.EventPreRenderTick;
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.unmap.ModeOption;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.utils.TimerUtil;
-import gg.vape.value.BooleanValue;
-import gg.vape.value.ModeValue;
-import gg.vape.wrapper.impl.Minecraft;
-import gg.vape.wrapper.impl.PotionEffect;
-import gg.vape.wrapper.impl.PotionRegistry;
+import miuki.su.event.EventHandler;
+import miuki.su.event.impl.EventPrePlayerTick;
+import miuki.su.event.impl.EventPreRenderTick;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.unmap.ModeOption;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.utils.TimerUtil;
+import miuki.su.value.BooleanValue;
+import miuki.su.value.ModeValue;
+import miuki.su.wrapper.impl.Minecraft;
+import miuki.su.wrapper.impl.PotionEffect;
+import miuki.su.wrapper.impl.PotionRegistry;
 
 public class Fullbright
 extends Mod {

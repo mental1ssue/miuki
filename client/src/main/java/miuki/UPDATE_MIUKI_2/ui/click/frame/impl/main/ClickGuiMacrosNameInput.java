@@ -1,9 +1,9 @@
-package gg.vape.ui.click.frame.impl.main;
+package miuki.su.ui.click.frame.impl.main;
 
-import gg.vape.ui.click.GuiMouseEvent;
-import gg.vape.ui.click.component.input.SmallTextInputComponent;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
-import gg.vape.ui.click.frame.impl.main.ClickGuiMacrosSettingsViewMode;
+import miuki.su.ui.click.GuiMouseEvent;
+import miuki.su.ui.click.component.input.SmallTextInputComponent;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
+import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsViewMode;
 
 class ClickGuiMacrosNameInput
 extends SmallTextInputComponent {

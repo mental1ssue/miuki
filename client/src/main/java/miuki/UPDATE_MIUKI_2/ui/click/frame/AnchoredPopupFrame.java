@@ -1,14 +1,14 @@
-package gg.vape.ui.click.frame;
+package miuki.su.ui.click.frame;
 
-import gg.vape.Vape;
-import gg.vape.ui.click.component.GuiComponent;
-import gg.vape.ui.click.component.PanelComponent;
-import gg.vape.ui.click.frame.AnchoredPopupContentActivityPanel;
-import gg.vape.ui.click.frame.AnchoredPopupFrameCloseMouseListener;
-import gg.vape.ui.click.frame.AnchoredPopupFrameOutsideCloseMouseListener;
-import gg.vape.ui.click.frame.PopupFrame;
-import gg.vape.utils.render.GuiRenderPrimitives;
-import gg.vape.wrapper.impl.Minecraft;
+import miuki.su.Vape;
+import miuki.su.ui.click.component.GuiComponent;
+import miuki.su.ui.click.component.PanelComponent;
+import miuki.su.ui.click.frame.AnchoredPopupContentActivityPanel;
+import miuki.su.ui.click.frame.AnchoredPopupFrameCloseMouseListener;
+import miuki.su.ui.click.frame.AnchoredPopupFrameOutsideCloseMouseListener;
+import miuki.su.ui.click.frame.PopupFrame;
+import miuki.su.utils.render.GuiRenderPrimitives;
+import miuki.su.wrapper.impl.Minecraft;
 import java.awt.Color;
 import org.jetbrains.annotations.Nullable;
 
@@ -55,7 +55,7 @@ extends PopupFrame {
             n2 += n10;
         }
         String string = "offsetx " + n + ", offsety " + n2;
-        this.TL.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().z(this.Ti, string);
+        this.TL.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().z(this.Ti, string);
     }
 
     public void m(double d) {
@@ -149,7 +149,7 @@ extends PopupFrame {
         this.Tl = bl;
         int n2 = (int)(this.V$src$Lgg_vape_ui_click_component_GuiComponent_$jpbobc().G$src$D$1b2f02a() + this.V$src$Lgg_vape_ui_click_component_GuiComponent_$jpbobc().A() / 2.0 - this.X$src$Lgg_vape_ui_click_frame_Frame_$1aw5qf9().G$src$D$1b2f02a() - this.Ti.A() / 2.0);
         String string = "offsetx " + n2 + ", offsety " + n;
-        this.TL.l$src$Lgg_vape_ui_click_layout_ComponentLayout_$di1tij().z(this.Ti, string);
+        this.TL.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().z(this.Ti, string);
     }
 
     static Runnable b(AnchoredPopupFrame anchoredPopupFrame) {

@@ -1,8 +1,8 @@
-package gg.vape.runtime;
+package miuki.su.runtime;
 
-import gg.vape.mapping.EventInjectionSpec;
-import gg.vape.mapping.MappedClasses;
-import gg.vape.ui.click.component.GuiComponent;
+import miuki.su.mapping.EventInjectionSpec;
+import miuki.su.mapping.MappedClasses;
+import miuki.su.ui.click.component.GuiComponent;
 import java.nio.ByteBuffer;
 import java.util.HashMap;
 import java.util.Map;

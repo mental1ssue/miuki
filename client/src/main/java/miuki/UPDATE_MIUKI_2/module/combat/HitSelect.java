@@ -1,13 +1,13 @@
-package gg.vape.module.combat;
+package miuki.su.module.combat;
 
-import gg.vape.module.Category;
-import gg.vape.module.Mod;
-import gg.vape.module.combat.wtap.WTapRightClickUseCancelMode;
-import gg.vape.module.combat.wtap.WTapSprintResetMode;
-import gg.vape.unmap.ModeSelection;
-import gg.vape.value.ModeValue;
-import gg.vape.value.NumberValue;
-import gg.vape.value.SubModuleValue;
+import miuki.su.module.Category;
+import miuki.su.module.Mod;
+import miuki.su.module.combat.wtap.WTapRightClickUseCancelMode;
+import miuki.su.module.combat.wtap.WTapSprintResetMode;
+import miuki.su.unmap.ModeSelection;
+import miuki.su.value.ModeValue;
+import miuki.su.value.NumberValue;
+import miuki.su.value.SubModuleValue;
 
 public class HitSelect
 extends Mod {

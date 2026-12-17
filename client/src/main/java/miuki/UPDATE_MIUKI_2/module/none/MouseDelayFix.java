@@ -1,7 +1,7 @@
-package gg.vape.module.none;
+package miuki.su.module.none;
 
-import gg.vape.module.render.hud.HudModule;
-import gg.vape.module.render.hud.HudModuleGroup;
+import miuki.su.module.render.hud.HudModule;
+import miuki.su.module.render.hud.HudModuleGroup;
 
 public class MouseDelayFix
 extends HudModule {

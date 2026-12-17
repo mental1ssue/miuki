@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.online;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.manager.client.OnlineConnectionManager;
@@ -45,7 +45,7 @@ extends OnlineConnectionSettingsPageComponent {
         this.qk.setLeftInset(10.0f);
         this.qk.setRightInset(6.0f);
         this.h(this.qk, new Object[0]);
-        this.qR = new WrappingTextLabelComponent("Create a profile to access Vape Online features\n \nYour selected username will not be visible anywhere unless you share it privately, or publicly comment with it", 0.7);
+        this.qR = new WrappingTextLabelComponent("Create a profile to access Online features\n \nYour selected username will not be visible anywhere unless you share it privately, or publicly comment with it", 0.7);
         this.qR.o(this.A() - 20.0);
         this.qR.Y(40.0);
         this.qR.setTextColor(OnlineAccountLinkCodePageComponent.J.Z);
@@ -56,19 +56,19 @@ extends OnlineConnectionSettingsPageComponent {
     private void lambda$inputOnEnter$1(ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
             this.M("Failed to register 1");
-            Vape.INSTANCE.getNotificationManager().show("Registration Error", "Something went wrong while registering. ", NotificationType.WARNING, 5000L);
+            MiukiClient.INSTANCE.getNotificationManager().show("Registration Error", "Something went wrong while registering. ", NotificationType.WARNING, 5000L);
         }
         this.q3 = false;
     }
 
     private ApiResponse lambda$inputOnEnter$0(String string, ApiResponse apiResponse) {
         if (apiResponse.isSuccessful()) {
-            Vape.INSTANCE.getAccountInfo().setUsername(string);
-            Vape.INSTANCE.getAccountInfo().getEntitlements().setRegistered(true);
+            MiukiClient.INSTANCE.getAccountInfo().setUsername(string);
+            MiukiClient.INSTANCE.getAccountInfo().getEntitlements().setRegistered(true);
             OnlineConnectionManager.INSTANCE.connect();
         } else {
             this.M("Registration Error:\n" + apiResponse.getError());
-            Vape.INSTANCE.getNotificationManager().show("Registration Error", apiResponse.getError(), NotificationType.WARNING, 5000L);
+            MiukiClient.INSTANCE.getNotificationManager().show("Registration Error", apiResponse.getError(), NotificationType.WARNING, 5000L);
         }
         return apiResponse;
     }

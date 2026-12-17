@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventPostRenderWorldPass;
 import miuki.su.event.impl.EventPreRenderWorldPass;
 import miuki.su.mapping.JavassistMappingTask;
@@ -20,15 +20,15 @@ extends JavassistMappingTask {
             try {
                 MappingMethod mappingMethod = null;
                 if (ForgeVersion.MC_1_21_10.d()) {
-                    mappingMethod = Vape.INSTANCE.getMappings().renderGlobal.extractVisibleEntitiesMethod;
+                    mappingMethod = MiukiClient.INSTANCE.getMappings().renderGlobal.extractVisibleEntitiesMethod;
                 } else if (ForgeVersion.MC_1_21_4.d()) {
-                    mappingMethod = Vape.INSTANCE.getMappings().renderGlobal.renderEntitiesMethod;
+                    mappingMethod = MiukiClient.INSTANCE.getMappings().renderGlobal.renderEntitiesMethod;
                 }
                 this.c(mappingMethod, EventPreRenderWorldPass.class, "");
                 this.k(mappingMethod, EventPostRenderWorldPass.class, "");
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
     }

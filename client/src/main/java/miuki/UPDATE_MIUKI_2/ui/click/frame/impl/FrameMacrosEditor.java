@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Macro;
 import miuki.su.ui.click.GuiMouseEvent;
 import miuki.su.ui.click.component.AnimatedIconButtonComponent;
@@ -164,7 +164,7 @@ extends InteractiveComponent {
         this.qz = new BooleanToggleComponent(macro.getDoubleClick());
         this.qz.addMouseListener(new FrameMacrosEditorRefreshFrameMouseListener(this, frameMacros));
         this.K.addClickListener(() -> {
-            Vape.INSTANCE.getMacrosManager().removeMacro(macro);
+            MiukiClient.INSTANCE.getMacrosManager().removeMacro(macro);
             frameMacros.X(null);
         });
         this.q5.addClickListener(() -> {
@@ -209,7 +209,7 @@ extends InteractiveComponent {
 
     private void lambda$setInitialMode$5() {
         this.q1 = Macro.create(this.q1.getName()).loadJson(this.q1.toJson());
-        Vape.INSTANCE.getMacrosManager().addMacro(this.q1);
+        MiukiClient.INSTANCE.getMacrosManager().addMacro(this.q1);
         this.setVisible(false);
         this.qQ.X(null);
     }

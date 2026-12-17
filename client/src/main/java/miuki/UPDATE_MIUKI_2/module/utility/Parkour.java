@@ -1,6 +1,6 @@
 package miuki.su.module.utility;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
@@ -29,7 +29,7 @@ extends Mod {
 
     @EventHandler
     public void onTick(EventPrePlayerTick event) {
-        if (Vape.INSTANCE.getModManager().getState(Freecam.class)) {
+        if (MiukiClient.INSTANCE.getModManager().getState(Freecam.class)) {
             return;
         }
         KeyBinding keyBinding = Minecraft.gameSettings().O();

@@ -1,7 +1,7 @@
 package miuki.su.unmap;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.Base64Util;
 import miuki.su.value.ToggleableListEntry;
 import miuki.su.wrapper.impl.Item;
@@ -120,7 +120,7 @@ implements ToggleableListEntry {
     }
 
     private boolean matchesRegisteredItem(ItemStack itemStack) {
-        return Vape.INSTANCE.getItemHelper().matchesItem(this.getName().toLowerCase(), itemStack);
+        return MiukiClient.INSTANCE.getItemHelper().matchesItem(this.getName().toLowerCase(), itemStack);
     }
 
     public String getName() {

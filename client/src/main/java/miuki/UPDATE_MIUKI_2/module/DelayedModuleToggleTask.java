@@ -1,6 +1,6 @@
 package miuki.su.module;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 
 public class DelayedModuleToggleTask
 implements Runnable {
@@ -38,6 +38,6 @@ implements Runnable {
             }
             catch (Exception ignored) {
             }
-        } while (!Vape.INSTANCE.isEnabled() && this.repeatUntilDisabled && this.running);
+        } while (!MiukiClient.INSTANCE.isEnabled() && this.repeatUntilDisabled && this.running);
     }
 }

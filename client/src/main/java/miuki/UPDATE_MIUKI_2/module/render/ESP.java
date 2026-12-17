@@ -1,6 +1,6 @@
 package miuki.su.module.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
@@ -104,7 +104,7 @@ extends Mod {
             return null;
         }
         if (entityLivingBase.isInstance(MappedClasses.lG)) {
-            MutableColor mutableColor = Vape.INSTANCE.getClientSettings().resolveEntityColor(renderEntityContext);
+            MutableColor mutableColor = MiukiClient.INSTANCE.getClientSettings().resolveEntityColor(renderEntityContext);
             if (mutableColor == null) {
                 mutableColor = this.playerColor.getMutableColor();
             }

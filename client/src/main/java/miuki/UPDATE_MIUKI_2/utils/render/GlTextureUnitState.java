@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.GuiRenderPrimitives;
 import miuki.su.wrapper.impl.ForgeVersion;
 import miuki.su.wrapper.impl.GlStateManagerTexGenState;
@@ -115,7 +115,7 @@ public class GlTextureUnitState {
         }
         samplerSupportEnabled = GlStateManagerTexGenState.p();
         if (samplerSupportEnabled) {
-            Vape.debugLog(SAMPLER_SUPPORT_MESSAGE);
+            MiukiClient.debugLog(SAMPLER_SUPPORT_MESSAGE);
         }
     }
 

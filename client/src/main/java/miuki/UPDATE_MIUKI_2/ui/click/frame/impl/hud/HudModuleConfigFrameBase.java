@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.hud;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.KeyboardInput;
 import miuki.su.module.MinecraftVersionConstraint;
 import miuki.su.module.Mod;
@@ -157,7 +157,7 @@ extends HudModuleFrameBase {
 
     public HudModuleConfigFrameBase(Class<T> clazz) {
         super(clazz.getName());
-        this.module = (T)Vape.INSTANCE.getModManager().getMod(clazz);
+        this.module = (T)MiukiClient.INSTANCE.getModManager().getMod(clazz);
         this.setDisabledOverlayColor(HudModuleConfigFrameBase.J.i);
         this.K(30.0);
         this.S(10.0);

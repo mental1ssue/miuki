@@ -1,6 +1,6 @@
 package miuki.su.config;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.config.PublicProfileSettings;
 import miuki.su.utils.StringUtils;
@@ -14,10 +14,10 @@ extends StringValue {
 
 
     public String getActiveProfileId() {
-        Profile activeProfile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile activeProfile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         UUID onlineId = activeProfile.getOnlineId();
         if (onlineId == null) {
-            Vape.debugLog(activeProfile.getName() + MISSING_ONLINE_UUID_SUFFIX);
+            MiukiClient.debugLog(activeProfile.getName() + MISSING_ONLINE_UUID_SUFFIX);
             return "";
         }
         return onlineId.toString();
@@ -32,12 +32,12 @@ extends StringValue {
         super.setValue(profileIdentifier);
         boolean isUuid = StringUtils.n(profileIdentifier);
         if (isUuid) {
-            Profile profile = Vape.INSTANCE.getProfilesManager().getProfileByOnlineId(UUID.fromString(profileIdentifier));
+            Profile profile = MiukiClient.INSTANCE.getProfilesManager().getProfileByOnlineId(UUID.fromString(profileIdentifier));
             if (profile != null) {
                 PublicProfileSettings.setSelectedProfile(this.settings, profile);
             }
         } else {
-            Profile profile = Vape.INSTANCE.getProfilesManager().getProfileByName(profileIdentifier);
+            Profile profile = MiukiClient.INSTANCE.getProfilesManager().getProfileByName(profileIdentifier);
             if (profile != null) {
                 PublicProfileSettings.setSelectedProfile(this.settings, profile);
             }

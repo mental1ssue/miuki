@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.module.utility.armorswitch.ArmorMaterialType;
 import miuki.su.utils.ItemStackScoreUtil;
@@ -19,7 +19,7 @@ public class ItemStackSemanticResolver {
 
     public void loadMappings() {
         String resourceName = "universal_items.csv";
-        byte[] resourceBytes = Vape.readResource(resourceName);
+        byte[] resourceBytes = MiukiClient.readResource(resourceName);
         for (String line : new String(resourceBytes).split("\n")) {
             String mappingLine = line.trim();
             ItemMappingEntry itemMappingEntry = ItemMappingEntry.parse(mappingLine);
@@ -58,7 +58,7 @@ public class ItemStackSemanticResolver {
         if (missingItems.isEmpty()) {
             return;
         }
-        Vape.debugLog("Failed to find " + missingItems.size() + " item(s):");
+        MiukiClient.debugLog("Failed to find " + missingItems.size() + " item(s):");
     }
 
     @Nullable

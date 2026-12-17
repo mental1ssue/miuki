@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.EventRender2DStaticCallback;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -23,7 +23,7 @@ extends JavassistMappingTask {
             return;
         }
         Render2DStaticCallbackMappingTask.p(EventRender2DStaticCallback.class);
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().titledScreen.renderHudMethod;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().titledScreen.renderHudMethod;
         if (mappingMethod == null) {
             return;
         }
@@ -32,7 +32,7 @@ extends JavassistMappingTask {
             ctBehavior.insertAfter("{" + EventRender2DStaticCallback.class.getName() + c);
         }
         catch (CannotCompileException cannotCompileException) {
-            Vape.logThrowable(cannotCompileException);
+            MiukiClient.logThrowable(cannotCompileException);
         }
     }
 

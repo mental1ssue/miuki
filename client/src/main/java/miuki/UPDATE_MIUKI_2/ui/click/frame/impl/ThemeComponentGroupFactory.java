@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.manager.client.FriendManager;
 import miuki.su.manager.client.OnlineConnectionManager;
 import miuki.su.manager.client.OnlineSettings;
@@ -33,9 +33,9 @@ public final class ThemeComponentGroupFactory {
     }
 
     public static LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]> R(ThemeColors themeColors) {
-        FriendManager friendManager = Vape.INSTANCE.getFriendManager();
+        FriendManager friendManager = MiukiClient.INSTANCE.getFriendManager();
         LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]> linkedHashMap = new LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]>();
-        linkedHashMap.put(new ThemeComponentGroupKey("Friend Settings", "newfriends"), new GuiComponent[]{new BooleanToggleComponent(friendManager.recolorVisuals), new ColorValueEditorComponent(friendManager.friendColor), new BooleanToggleComponent(friendManager.useFriends), new BooleanToggleComponent(friendManager.useAlias), new BooleanToggleComponent(friendManager.spoofAlias), new BindValueRowComponent(Vape.INSTANCE.getClientSettings().addFriendBind), new InsetFilledSpacerComponent(90.0, 2.0, 0.5, 4.0, themeColors.l), new SpacerComponent(1.0, 2.0)});
+        linkedHashMap.put(new ThemeComponentGroupKey("Friend Settings", "newfriends"), new GuiComponent[]{new BooleanToggleComponent(friendManager.recolorVisuals), new ColorValueEditorComponent(friendManager.friendColor), new BooleanToggleComponent(friendManager.useFriends), new BooleanToggleComponent(friendManager.useAlias), new BooleanToggleComponent(friendManager.spoofAlias), new BindValueRowComponent(MiukiClient.INSTANCE.getClientSettings().addFriendBind), new InsetFilledSpacerComponent(90.0, 2.0, 0.5, 4.0, themeColors.l), new SpacerComponent(1.0, 2.0)});
         FriendNotificationSettings friendNotificationSettings = null;
         OnlineSettings onlineSettings = null;
         try {

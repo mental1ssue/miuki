@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.manager.SearchManager;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.component.PanelComponent;
@@ -28,7 +28,7 @@ public class SearchBlockListComponent
 extends AbstractListValueComponent {
     private ValueComponentMode mode;
     private String title;
-    SearchManager searchManager = Vape.INSTANCE.getSearch();
+    SearchManager searchManager = MiukiClient.INSTANCE.getSearch();
     private SearchBlockListDropdownLayer dropdownLayer;
 
     @Override

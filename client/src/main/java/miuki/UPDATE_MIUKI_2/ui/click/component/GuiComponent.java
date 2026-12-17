@@ -1,7 +1,7 @@
 package miuki.su.ui.click.component;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.MouseInput;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.GuiMouseEvent;
@@ -146,7 +146,7 @@ implements GuiComponentContract {
     }
 
     public SmoothFontRenderer getAlternateFontRenderer(double scale) {
-        return this.fontOption != null ? this.fontOption.k((float)scale, true) : Vape.INSTANCE.getFontManager().W(scale, false);
+        return this.fontOption != null ? this.fontOption.k((float)scale, true) : MiukiClient.INSTANCE.getFontManager().W(scale, false);
     }
 
     public String getText() {
@@ -275,7 +275,7 @@ implements GuiComponentContract {
     }
 
     public SmoothFontRenderer getDefaultFontRenderer() {
-        return this.fontOption != null ? this.fontOption.k(1.0f, false) : Vape.INSTANCE.getFontManager().Y();
+        return this.fontOption != null ? this.fontOption.k(1.0f, false) : MiukiClient.INSTANCE.getFontManager().Y();
     }
 
     public void setAcceptsMouseInput(boolean acceptsMouseInput) {
@@ -382,7 +382,7 @@ implements GuiComponentContract {
     }
 
     public SmoothFontRenderer getFontRenderer(double scale) {
-        return this.fontOption != null ? this.fontOption.k((float)scale, false) : Vape.INSTANCE.getFontManager().Y(scale);
+        return this.fontOption != null ? this.fontOption.k((float)scale, false) : MiukiClient.INSTANCE.getFontManager().Y(scale);
     }
 
     public void setUseExplicitHeight(boolean useExplicitHeight) {
@@ -615,7 +615,7 @@ implements GuiComponentContract {
                 guiComponent.c();
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
     }

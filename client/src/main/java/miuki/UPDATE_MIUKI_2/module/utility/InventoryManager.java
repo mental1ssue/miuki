@@ -1,6 +1,6 @@
 package miuki.su.module.utility;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
@@ -143,7 +143,7 @@ implements InventoryActionModule {
     }
 
     private boolean shouldSkipProcessing() {
-        if (Vape.INSTANCE.getModManager().isOtherInventoryActionActive(InventoryManager.class) || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+        if (MiukiClient.INSTANCE.getModManager().isOtherInventoryActionActive(InventoryManager.class) || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             this.clickQueue.clear();
             this.clickTimer.reset();
             this.touchedSlots.clear();
@@ -432,7 +432,7 @@ implements InventoryActionModule {
             }
             if (this.activationMode.getValue() != this.toggleMode && this.clickQueue.isEmpty()) {
                 this.beginClose();
-                Vape.INSTANCE.getNotificationManager().showInfo("Inventory Manager", "No work available", 4000L);
+                MiukiClient.INSTANCE.getNotificationManager().showInfo("Inventory Manager", "No work available", 4000L);
                 return;
             }
         }
@@ -525,7 +525,7 @@ implements InventoryActionModule {
     }
 
     private int getArmorSlotForItem(ItemStack itemStack) {
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         for (String string : this.bootsKeywords) {
             if (!itemMappingEntry.getResourceKey().toLowerCase().contains(string)) continue;
             return 8;

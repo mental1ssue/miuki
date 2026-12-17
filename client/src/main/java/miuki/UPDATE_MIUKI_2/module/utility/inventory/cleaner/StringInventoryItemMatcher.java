@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory.cleaner;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.module.utility.inventory.cleaner.AbstractInventoryItemMatcher;
 import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherBuilderBase;
@@ -19,7 +19,7 @@ extends AbstractInventoryItemMatcher {
         if (this.matchOperators.isEmpty()) {
             return false;
         }
-        ItemMappingEntry mappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry mappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         if (mappingEntry == null) {
             return false;
         }

@@ -18,7 +18,7 @@ extends Mapping {
     }
 
     public MSoundEventRegistryName() {
-        super(MappedClasses.V4);
+        super(MappedClasses.SPRITE_CONTENTS);
         this.nameField = this.J(NAME_FIELD_NAME, true, MappedClasses.zC);
     }
 }

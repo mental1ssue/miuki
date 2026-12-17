@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.OnlineFriend;
 import miuki.su.ui.click.component.GlyphIconComponent;
 import miuki.su.ui.click.component.PanelComponent;
@@ -17,12 +17,12 @@ public final class ClickGuiFriendsFriendCardFactory {
     }
 
     public static ClickGuiOverlaySpec createOverlay(OnlineFriend onlineFriend) {
-        String string = onlineFriend != null && onlineFriend.getDisplayName() != null ? onlineFriend.getDisplayName() : "Vape Online User";
+        String string = onlineFriend != null && onlineFriend.getDisplayName() != null ? onlineFriend.getDisplayName() : "Online User";
         return ClickGuiOverlaySpec.builder().title(string).sidecarIcon("user").initializeContent(panel -> ClickGuiFriendsFriendCardFactory.populate(panel, onlineFriend)).transitionMode(ClickGuiOverlayTransitionMode.REPLACE).build();
     }
 
     private static void populate(PanelComponent panelComponent, OnlineFriend onlineFriend) {
-        long l = Vape.INSTANCE.getAccountInfo() != null ? Vape.INSTANCE.getAccountInfo().getUserId() : -1L;
+        long l = MiukiClient.INSTANCE.getAccountInfo() != null ? MiukiClient.INSTANCE.getAccountInfo().getUserId() : -1L;
         String string = "Username";
         String string2 = "Offline";
         if (onlineFriend != null) {

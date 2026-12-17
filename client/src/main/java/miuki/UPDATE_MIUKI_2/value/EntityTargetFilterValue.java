@@ -1,7 +1,7 @@
 package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.Mod;
@@ -221,7 +221,7 @@ extends Value<Boolean[], EntityTargetFilterValue> {
         if (this.ignoreBehindWallsValue.getEffectiveValue().booleanValue() && !entityPlayerSP.canEntityBeSeen(entity)) {
             return false;
         }
-        if (Vape.INSTANCE.getFriendManager().isFriend(entityLivingBase)) {
+        if (MiukiClient.INSTANCE.getFriendManager().isFriend(entityLivingBase)) {
             return false;
         }
         boolean isPlayer = entity.isInstance(MappedClasses.lG);
@@ -232,16 +232,16 @@ extends Value<Boolean[], EntityTargetFilterValue> {
             if (!this.playersValue.getEffectiveValue().booleanValue()) {
                 return false;
             }
-            if (Vape.INSTANCE.getEnemyManager().isEnemy(entity.getName())) {
+            if (MiukiClient.INSTANCE.getEnemyManager().isEnemy(entity.getName())) {
                 return true;
             }
             if (this.ignoreNakedValue.getEffectiveValue().booleanValue() && RotationUtil.b$src$Z$reqs95(entityLivingBase)) {
                 return false;
             }
-            if (Vape.INSTANCE.getClientSettings().isTeammate(entityPlayerSP, entityLivingBase)) {
+            if (MiukiClient.INSTANCE.getClientSettings().isTeammate(entityPlayerSP, entityLivingBase)) {
                 return false;
             }
-            return !Vape.INSTANCE.getClientSettings().isBot(entityLivingBase);
+            return !MiukiClient.INSTANCE.getClientSettings().isBot(entityLivingBase);
         }
         if (isMobEntity && !this.mobsValue.getEffectiveValue().booleanValue()) {
             return false;

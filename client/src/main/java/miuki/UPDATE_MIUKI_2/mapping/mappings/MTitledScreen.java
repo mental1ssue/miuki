@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -103,7 +103,7 @@ extends Mapping {
                 MTitledScreen mTitledScreen = this;
                 this.renderHudMethod = mTitledScreen.registerInstanceMethodForOwner(clazz4, string, bl, clazz, classArray);
             }
-            if (this.renderHudMethod != null && !Wrapper.isNativeAvailable && !this.renderHudMethod.hasResolutionFailed() && Vape.INSTANCE.isMappingsRemapped()) {
+            if (this.renderHudMethod != null && !Wrapper.isNativeAvailable && !this.renderHudMethod.hasResolutionFailed() && MiukiClient.INSTANCE.isMappingsRemapped()) {
                 if (ForgeVersion.MC_1_16_5.d()) {
                     if (MappedClasses.DC != null) {
                         Class[] classArray = new Class[]{MappedClasses.DQ, Float.TYPE};
@@ -132,7 +132,7 @@ extends Mapping {
             Class clazz7 = MappedClasses.Zj;
             MTitledScreen mTitledScreen = this;
             this.renderHudMethod = mTitledScreen.registerInstanceMethodForOwner(clazz7, string, bl, clazz, classArray);
-            if (!Wrapper.isNativeAvailable && !this.renderHudMethod.hasResolutionFailed() && Vape.INSTANCE.isMappingsRemapped()) {
+            if (!Wrapper.isNativeAvailable && !this.renderHudMethod.hasResolutionFailed() && MiukiClient.INSTANCE.isMappingsRemapped()) {
                 Class[] classArray3 = new Class[]{Float.TYPE, Boolean.TYPE, Integer.TYPE, Integer.TYPE};
                 Class<Void> clazz8 = Void.TYPE;
                 boolean bl4 = false;

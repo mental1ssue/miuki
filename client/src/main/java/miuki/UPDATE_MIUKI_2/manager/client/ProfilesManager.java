@@ -3,7 +3,7 @@ package miuki.su.manager.client;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.BuiltinProfile;
 import miuki.su.config.BuiltinProfileState;
 import miuki.su.config.Minecraft121BuiltinProfile;
@@ -40,7 +40,7 @@ public class ProfilesManager {
     private final Set<UUID> deletedRemoteProfileIds = new LinkedHashSet<UUID>();
 
     public void resetAllSettings() {
-        for (Mod object : Vape.INSTANCE.getModManager().getAllModules()) {
+        for (Mod object : MiukiClient.INSTANCE.getModManager().getAllModules()) {
             if (object.getCategory() == Category.NONE && !(object instanceof Search) || object.isEnabled()) {
                 // empty if block
             }
@@ -56,7 +56,7 @@ public class ProfilesManager {
             }
         }
         ClientSettings.refreshModuleCategoryHeaders();
-        for (Value value : Vape.INSTANCE.getValueManager().getValues()) {
+        for (Value value : MiukiClient.INSTANCE.getValueManager().getValues()) {
             if (value.getDefaultValue() == null) continue;
             value.reset();
         }
@@ -85,7 +85,7 @@ public class ProfilesManager {
     public void removeProfile(Profile profile) {
         this.profiles.remove(profile);
         ClientSettings.getFrame(ProfilesSettingsFrame.class).removeProfile(profile);
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
         new ProfileListMutationEvent(profile, ProfileListMutationAction.REMOVE).fire();
         if (profile.getOnlineId() != null) {
             this.deletedRemoteProfileIds.add(profile.getOnlineId());
@@ -103,7 +103,7 @@ public class ProfilesManager {
         }
         ClientSettings.getFrame(ProfilesSettingsFrame.class).addProfile(profile);
         ProfilesSettingsFrame.refreshProfileList();
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
         new ProfileListMutationEvent(profile, ProfileListMutationAction.ADD).fire();
     }
 
@@ -207,7 +207,7 @@ public class ProfilesManager {
     }
 
     public void updatePublicProfileLinks() {
-        Collection<PublicProfile> collection = Vape.INSTANCE.getPublicProfileManager().getProfilesById().values();
+        Collection<PublicProfile> collection = MiukiClient.INSTANCE.getPublicProfileManager().getProfilesById().values();
         for (Profile profile : this.profiles) {
             profile.setPublicProfile(null);
             for (PublicProfile publicProfile : collection) {
@@ -226,7 +226,7 @@ public class ProfilesManager {
         this.resetAllSettings();
         this.activeProfile = profile;
         this.activeProfile.apply();
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
         EventBus.getInstance().post(new ProfileChangeEvent(previousProfile, profile));
     }
 

@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPostAttack;
 import miuki.su.event.impl.EventPostRenderTick;
@@ -82,8 +82,8 @@ extends Mod {
     @Override
     public void onEnable() {
         super.onEnable();
-        if (Vape.INSTANCE.isOnlineConnected()) {
-            Vape.INSTANCE.getNotificationManager().show("Reach is unsafe", "Reach is generally unsafe and detected by most servers, it is advised to avoid using it", NotificationType.ALERT, 15000L);
+        if (MiukiClient.INSTANCE.isOnlineConnected()) {
+            MiukiClient.INSTANCE.getNotificationManager().show("Reach is unsafe", "Reach is generally unsafe and detected by most servers, it is advised to avoid using it", NotificationType.ALERT, 15000L);
         }
     }
 

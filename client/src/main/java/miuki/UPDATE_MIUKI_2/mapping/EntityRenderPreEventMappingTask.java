@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.EventPreRenderEntityCallback;
 import miuki.su.mapping.EventRenderPlayerPostCallback;
 import miuki.su.mapping.EventRenderPlayerPreCallback;
@@ -23,8 +23,8 @@ extends JavassistMappingTask {
             this.L();
             return;
         }
-        MappingMethod mappingMethod = ForgeVersion.MC_1_21_6.d() ? Vape.INSTANCE.getMappings().CA.r : Vape.INSTANCE.getMappings().qe.p;
-        MappingMethod mappingMethod2 = Vape.INSTANCE.getMappings().CA.x;
+        MappingMethod mappingMethod = ForgeVersion.MC_1_21_6.d() ? MiukiClient.INSTANCE.getMappings().CA.r : MiukiClient.INSTANCE.getMappings().qe.p;
+        MappingMethod mappingMethod2 = MiukiClient.INSTANCE.getMappings().CA.x;
         InjectionParameterSpec[] injectionParameterSpecArray = new InjectionParameterSpec[]{new InjectionParameterSpec(1, Object.class), new InjectionParameterSpec(6, Object.class), new InjectionParameterSpec(9, Object.class)};
         if (ForgeVersion.MC_1_21_0.H().y()) {
             injectionParameterSpecArray = new InjectionParameterSpec[]{new InjectionParameterSpec(1, Object.class), new InjectionParameterSpec(7, Object.class), new InjectionParameterSpec(0, Object.class)};
@@ -45,13 +45,13 @@ extends JavassistMappingTask {
     }
 
     private void L() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().CA.j;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().CA.j;
         CtBehavior ctBehavior = this.F(mappingMethod);
         try {
             ctBehavior.insertBefore("{" + EventPreRenderEntityCallback.class.getName() + "#call($1);}");
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

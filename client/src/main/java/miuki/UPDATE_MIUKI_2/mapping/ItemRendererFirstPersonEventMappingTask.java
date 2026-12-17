@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventRenderItemInFirstPerson;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -11,7 +11,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        this.c(Vape.INSTANCE.getMappings().qE.S, EventRenderItemInFirstPerson.class, c);
+        this.c(MiukiClient.INSTANCE.getMappings().qE.S, EventRenderItemInFirstPerson.class, c);
     }
 
     public ItemRendererFirstPersonEventMappingTask() {

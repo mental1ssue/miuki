@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory.cleaner.ui;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.utility.inventory.cleaner.AbstractInventoryFilterRule;
 import miuki.su.module.utility.inventory.cleaner.HiddenInventoryItemMatchers;
 import miuki.su.module.utility.inventory.cleaner.InventoryFilterCondition;
@@ -102,7 +102,7 @@ extends GuiComponent {
         if (itemStack != null && !itemStack.isNull()) {
             this.w("");
             float effectiveScale = this.scale;
-            if (effectiveScale >= 1.0f && Vape.INSTANCE.getClientSettings().getGuiScaleFactor() > 1.0) {
+            if (effectiveScale >= 1.0f && MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor() > 1.0) {
                 effectiveScale = 0.95f;
             }
             float iconSize = 16.0f * effectiveScale;

@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.EventInjectionSpec;
 import miuki.su.mapping.ItemStackTooltipCallback;
 import miuki.su.mapping.JavassistMappingTask;
@@ -17,7 +17,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().q8.J;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().q8.J;
         EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(mappingMethod, ItemStackTooltipCallback.class);
         eventInjectionSpec.setConstructorArguments("$0, $1, $2");
         eventInjectionSpec.setReturnExpression("($r) $event.getTooltip()");

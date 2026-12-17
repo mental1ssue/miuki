@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -25,7 +25,7 @@ extends Mapping {
 
     private MSPacketEntityVelocity(int[] controlFlowState) {
         super(MappedClasses.YX);
-        if (Vape.INSTANCE.isVanillaMinecraftPresent() && ForgeVersion.MC_1_7_10.Y()) {
+        if (MiukiClient.INSTANCE.isVanillaMinecraftPresent() && ForgeVersion.MC_1_7_10.Y()) {
             this.entityIdField = this.J("entityID", true, Integer.TYPE);
             this.motionXField = this.J("motionX", true, Integer.TYPE);
             this.motionYField = this.J("motionY", true, Integer.TYPE);

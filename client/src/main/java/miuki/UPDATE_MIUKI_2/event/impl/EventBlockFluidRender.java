@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.module.world.XRay;
@@ -34,13 +34,13 @@ extends Event {
 
     @Override
     public boolean fire() {
-        XRay xRay = Vape.INSTANCE.getModManager().getXRayModule();
+        XRay xRay = MiukiClient.INSTANCE.getModManager().getXRayModule();
         if (xRay == null || !xRay.boolean_r()) {
             return false;
         }
         xRay.onBlockFluidRender(this);
         if (this.isCanceled()) {
-            this.result = Vape.INSTANCE.getMappingsMapperCompat().renderBlocks
+            this.result = MiukiClient.INSTANCE.getMappingsMapperCompat().renderBlocks
                     .renderStandardBlockWithColorMultiplierMethod.invokeBoolean(
                             this.renderBlocksHandle, this.blockHandle, this.x, this.y, this.z,
                             Float.valueOf(1.0f), Float.valueOf(1.0f), Float.valueOf(1.0f));

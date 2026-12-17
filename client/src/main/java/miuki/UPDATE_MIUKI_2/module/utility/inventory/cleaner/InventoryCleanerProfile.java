@@ -3,7 +3,7 @@ package miuki.su.module.utility.inventory.cleaner;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.utility.InventoryManager;
 import miuki.su.unmap.ModeOption;
 import miuki.su.unmap.ModeSelection;
@@ -71,7 +71,7 @@ public class InventoryCleanerProfile {
 
     public void assignDefaultName() {
         int suffix = 1;
-        for (InventoryCleanerProfile profile : Vape.INSTANCE.getModManager().getMod(InventoryManager.class).getProfileValue().getProfiles()) {
+        for (InventoryCleanerProfile profile : MiukiClient.INSTANCE.getModManager().getMod(InventoryManager.class).getProfileValue().getProfiles()) {
             if (!profile.getName().equalsIgnoreCase("Inventory #" + suffix)) continue;
             ++suffix;
         }

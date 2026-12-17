@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.GlImageTexture;
 import miuki.su.utils.render.GuiRenderPrimitives;
 import miuki.su.utils.render.OpenGlBackendHolder;
@@ -31,7 +31,7 @@ public class BlurRegionRenderer {
     }
 
     public void setDimensions(int width, int height) {
-        double uiScale = Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+        double uiScale = MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
         width = (int)((double)width * uiScale);
         height = (int)((double)height * uiScale);
         if (this.regionWidth == width && this.regionHeight == height) {
@@ -58,7 +58,7 @@ public class BlurRegionRenderer {
             return;
         }
         float captureScale = 2.0f;
-        double uiScale = Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+        double uiScale = MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
         x = (int)((double)x * uiScale);
         y = (int)((double)y * uiScale);
         int framebufferHeight = Minecraft.h();

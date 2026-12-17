@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.Profile;
@@ -72,7 +72,7 @@ implements EventListener {
             return;
         }
         this.mainFrame.closeActiveOverlay();
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         profile.captureCurrentState();
         this.previousActiveProfile = profile;
         this.draftProfile = new Profile(profile.getName(), "4.21");
@@ -82,7 +82,7 @@ implements EventListener {
         this.draftProfile.setPublicProfileFlag(false);
         this.draftProfile.setDraft(true);
         ApiServices.getInstance().getUserDataApi().reserveProfileId().whenCompleteAsync(this::handleDraftProfileIdResponse, (Executor)ClientSettings.UI_EXECUTOR).exceptionally(ClickGuiProfilesPage::ignoreCreateProfileFailure);
-        Vape.INSTANCE.getProfilesManager().switchProfile(this.draftProfile);
+        MiukiClient.INSTANCE.getProfilesManager().switchProfile(this.draftProfile);
         this.creatingProfile = true;
         this.refreshProfileList();
         this.renderMainContent();
@@ -92,9 +92,9 @@ implements EventListener {
         if (!this.creatingProfile) {
             return;
         }
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         if (profile != null && profile.isDraft()) {
-            Vape.INSTANCE.getProfilesManager().setActiveProfile(this.previousActiveProfile != null ? this.previousActiveProfile : this.displayedActiveProfile);
+            MiukiClient.INSTANCE.getProfilesManager().setActiveProfile(this.previousActiveProfile != null ? this.previousActiveProfile : this.displayedActiveProfile);
         }
         this.draftProfile = null;
         this.previousActiveProfile = null;
@@ -212,8 +212,8 @@ implements EventListener {
         this.profileList.E(true);
         this.profileList.h(new SpacerComponent(0.0, 1.0), new Object[0]);
         this.getSidebarContent().h(this.profileList, new Object[0]);
-        object = Vape.INSTANCE.getProfilesManager().getActiveProfile();
-        for (Profile profile : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+        object = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
+        for (Profile profile : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
             ClickGuiProfileCardComponent clickGuiProfileCardComponent = new ClickGuiProfileCardComponent(profile);
             clickGuiProfileCardComponent.o(this.profileList.A());
             clickGuiProfileCardComponent.Y(20.0);
@@ -236,15 +236,15 @@ implements EventListener {
             return;
         }
         String string = this.createNameInput.getText();
-        Profile profile = Vape.INSTANCE.getProfilesManager().getProfileByName(string);
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getProfileByName(string);
         if (profile != null) {
             return;
         }
         this.draftProfile.setName(string);
         this.draftProfile.setDirty(true);
         this.draftProfile.setDraft(false);
-        Vape.INSTANCE.getProfilesManager().addProfile(this.draftProfile, true);
-        Vape.INSTANCE.getProfilesManager().setActiveProfile(this.draftProfile);
+        MiukiClient.INSTANCE.getProfilesManager().addProfile(this.draftProfile, true);
+        MiukiClient.INSTANCE.getProfilesManager().setActiveProfile(this.draftProfile);
         this.draftProfile = null;
         this.previousActiveProfile = null;
         this.createNameInput = null;
@@ -258,7 +258,7 @@ implements EventListener {
     @EventHandler
     public void onProfileListMutation(ProfileListMutationEvent profileListMutationEvent) {
         this.refreshProfileList();
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         if (!this.creatingProfile && this.displayedActiveProfile != profile) {
             this.renderMainContent();
         }
@@ -391,7 +391,7 @@ implements EventListener {
             this.updateDraftCardName();
         }
         if (this.profileList != null) {
-            Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+            Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
             if (this.displayedActiveProfile != profile && !this.creatingProfile) {
                 this.displayedActiveProfile = profile;
                 if (this.profileHeader != null) {
@@ -423,7 +423,7 @@ implements EventListener {
 
     private void renderMainContent() {
         this.getMainContent().removeMarkedChildren();
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         if (!this.creatingProfile) {
             this.displayedActiveProfile = profile;
         }
@@ -469,7 +469,7 @@ implements EventListener {
         }
         this.profileList.removeMarkedChildren();
         this.profileList.h(new SpacerComponent(0.0, 1.0), new Object[0]);
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         if (this.creatingProfile && this.draftProfile != null) {
             this.draftProfileCard = new ClickGuiProfileCardComponent(this.draftProfile);
             this.draftProfileCard.o(this.profileList.A());
@@ -482,7 +482,7 @@ implements EventListener {
         } else {
             this.draftProfileCard = null;
         }
-        for (Profile profile2 : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+        for (Profile profile2 : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
             ClickGuiProfileCardComponent clickGuiProfileCardComponent = new ClickGuiProfileCardComponent(profile2);
             clickGuiProfileCardComponent.o(this.profileList.A());
             clickGuiProfileCardComponent.Y(20.0);

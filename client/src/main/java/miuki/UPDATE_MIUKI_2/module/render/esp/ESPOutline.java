@@ -1,7 +1,7 @@
 package miuki.su.module.render.esp;
 
 import com.google.common.collect.Lists;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
 import miuki.su.event.impl.EventPreRenderEntity;
@@ -42,10 +42,10 @@ extends SubModule<ESP> {
         if (OffscreenRenderContext.isRenderingOffscreen()) {
             return;
         }
-        if (Vape.INSTANCE.getClientSettings().isBot(event.getEntity()) && this.parentEsp.hideBots.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getClientSettings().isBot(event.getEntity()) && this.parentEsp.hideBots.getEffectiveValue().booleanValue()) {
             return;
         }
-        if (this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() != false ? !Vape.INSTANCE.getEnemyManager().isEnemy(event.getEntity().getName()) : !Vape.INSTANCE.getClientSettings().isValidTarget(event.getEntity(), false))) {
+        if (this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() != false ? !MiukiClient.INSTANCE.getEnemyManager().isEnemy(event.getEntity().getName()) : !MiukiClient.INSTANCE.getClientSettings().isValidTarget(event.getEntity(), false))) {
             return;
         }
         if (event.getWorld().isNull()) {
@@ -65,7 +65,7 @@ extends SubModule<ESP> {
     public void onTick(EventPrePlayerTick eventPrePlayerTick) {
         if (Minecraft.gameSettings().M()) {
             this.parentEsp.mode.setValue(this.parentEsp.threeDimensionalMode);
-            Vape.INSTANCE.getNotificationManager().showInfo("ESP reverted to 3D mode", "Disable fast render to use outline", 5000L);
+            MiukiClient.INSTANCE.getNotificationManager().showInfo("ESP reverted to 3D mode", "Disable fast render to use outline", 5000L);
         }
     }
 
@@ -79,10 +79,10 @@ extends SubModule<ESP> {
         if (OffscreenRenderContext.isRenderingOffscreen()) {
             return;
         }
-        if (Vape.INSTANCE.getClientSettings().isBot(event.getEntity()) && this.parentEsp.hideBots.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getClientSettings().isBot(event.getEntity()) && this.parentEsp.hideBots.getEffectiveValue().booleanValue()) {
             return;
         }
-        if (this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() != false ? !Vape.INSTANCE.getEnemyManager().isEnemy(event.getEntity().getName()) : !Vape.INSTANCE.getClientSettings().isValidTarget(event.getEntity(), false))) {
+        if (this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() != false ? !MiukiClient.INSTANCE.getEnemyManager().isEnemy(event.getEntity().getName()) : !MiukiClient.INSTANCE.getClientSettings().isValidTarget(event.getEntity(), false))) {
             return;
         }
         if (event.getWorld().isNull()) {
@@ -123,10 +123,10 @@ extends SubModule<ESP> {
         if (OffscreenRenderContext.isRenderingOffscreen()) {
             return;
         }
-        if (Vape.INSTANCE.getClientSettings().isBot(event.getClientPlayer()) && this.parentEsp.hideBots.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getClientSettings().isBot(event.getClientPlayer()) && this.parentEsp.hideBots.getEffectiveValue().booleanValue()) {
             return;
         }
-        if (this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() != false ? !Vape.INSTANCE.getEnemyManager().isEnemy(event.getClientPlayer().getName()) : !Vape.INSTANCE.getClientSettings().isValidTarget(event.getClientPlayer(), false))) {
+        if (this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() != false ? !MiukiClient.INSTANCE.getEnemyManager().isEnemy(event.getClientPlayer().getName()) : !MiukiClient.INSTANCE.getClientSettings().isValidTarget(event.getClientPlayer(), false))) {
             return;
         }
         if (event.getWorld().isNull()) {
@@ -164,7 +164,7 @@ extends SubModule<ESP> {
         for (Object entityHandle : world.z()) {
             Entity entity = new Entity(entityHandle);
             MutableColor color = this.parentEsp.resolveEntityColor(event.getThePlayer(), entity);
-            if (color == null || this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() == false ? !Vape.INSTANCE.getClientSettings().isValidTarget(entity, false) : !Vape.INSTANCE.getEnemyManager().isEnemy(entity.getName()))) continue;
+            if (color == null || this.parentEsp.enemyOnly.getEffectiveValue().booleanValue() && (this.parentEsp.enemyListOnly.getEffectiveValue() == false ? !MiukiClient.INSTANCE.getClientSettings().isValidTarget(entity, false) : !MiukiClient.INSTANCE.getEnemyManager().isEnemy(entity.getName()))) continue;
             if (entity.equals(viewer) || !entity.isInstance(MappedClasses.Yl)) continue;
             double previousX = entity.M();
             double previousY = entity.W();

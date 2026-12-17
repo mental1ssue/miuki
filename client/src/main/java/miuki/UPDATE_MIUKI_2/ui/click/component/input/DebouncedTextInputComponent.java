@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.input;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.ClickCooldownState;
 import miuki.su.ui.click.component.TextInputComponentBase;
 
@@ -37,7 +37,7 @@ extends TextInputComponentBase {
     }
 
     public void handleSubmitCooldown() {
-        Vape.debugLog(UNHANDLED_COOLDOWN_MESSAGE + this);
+        MiukiClient.debugLog(UNHANDLED_COOLDOWN_MESSAGE + this);
     }
 
     @Override

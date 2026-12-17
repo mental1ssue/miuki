@@ -1,6 +1,6 @@
 package miuki.su.mapping.runtime;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.runtime.MemberLookupSignature;
 import miuki.su.wrapper.impl.ForgeVersion;
 import java.lang.reflect.Method;
@@ -38,7 +38,7 @@ public class MemberNameRemapTable {
     }
 
     public boolean isVanillaMinecraftAbsent() {
-        return !Vape.INSTANCE.isVanillaMinecraftPresent();
+        return !MiukiClient.INSTANCE.isVanillaMinecraftPresent();
     }
 
     private static Exception identityException(Exception exception) {
@@ -87,7 +87,7 @@ public class MemberNameRemapTable {
                     method.invoke(this, new Object[0]);
                 }
                 catch (Exception exception) {
-                    Vape.logThrowable(exception);
+                    MiukiClient.logThrowable(exception);
                 }
             }
         }

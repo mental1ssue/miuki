@@ -1,6 +1,6 @@
 package miuki.su.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
 import miuki.su.ui.click.component.GuiComponent;
@@ -35,7 +35,7 @@ extends AbstractListValueSuggestionProvider {
     public @UnmodifiableView List<String> getValues() {
         if (this.cachedModuleNames == null) {
             this.cachedModuleNames = new ArrayList<String>();
-            for (Mod module : Vape.INSTANCE.getModManager().collectMods()) {
+            for (Mod module : MiukiClient.INSTANCE.getModManager().collectMods()) {
                 if (module.getCategory() == Category.NONE || this.excludeOtherCategory && module.getCategory() == Category.OTHER) continue;
                 this.cachedModuleNames.add(module.getName());
             }

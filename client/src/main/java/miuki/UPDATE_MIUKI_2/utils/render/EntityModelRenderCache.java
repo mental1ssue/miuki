@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.EntityModelFramebufferRenderer;
 import miuki.su.utils.render.EntityModelRenderBackend;
 import miuki.su.utils.render.EntityModelRenderCacheKey;
@@ -27,7 +27,7 @@ public class EntityModelRenderCache {
             renderers.get(cacheKey).render(x, y, width, height, color, cornerRadius);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 
@@ -90,7 +90,7 @@ public class EntityModelRenderCache {
             renderers.get(cacheKey).render(x, y, width, height, color, cornerRadius);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

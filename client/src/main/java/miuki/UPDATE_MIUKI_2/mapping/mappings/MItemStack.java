@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -78,7 +78,7 @@ extends Mapping {
             this.z = this.Y(string4, bl4, clazz4, classArray4);
         }
         if (ForgeVersion.MC_1_20_6.d()) {
-            if (ForgeVersion.MC_1_21_10.d() && Vape.INSTANCE.isFabricMinecraftPresent()) {
+            if (ForgeVersion.MC_1_21_10.d() && MiukiClient.INSTANCE.isFabricMinecraftPresent()) {
                 Class[] classArray5 = new Class[]{MappedClasses.Fz};
                 Class<Object> clazz5 = Object.class;
                 boolean bl5 = true;
@@ -164,7 +164,7 @@ extends Mapping {
                 this.T = this.Y(string16, bl16, clazz18, classArray16);
             }
         } else {
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 Class[] classArray17 = new Class[]{MappedClasses.Zk};
                 Class<Float> clazz19 = Float.TYPE;
                 boolean bl17 = true;

@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.InsertedEventCallback;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.ui.click.component.GuiComponent;
@@ -32,7 +32,7 @@ implements InsertedEventCallback {
         EntityPlayer entityPlayer = new EntityPlayer(this.P);
         T = true;
         this.U = (List)itemStack.A(entityPlayer, this.M);
-        if (Vape.INSTANCE.getClientSettings().showNbtTags.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getClientSettings().showNbtTags.getEffectiveValue().booleanValue()) {
             if (itemStack.isNull() || itemStack.l() == null || this.U == null) {
                 return true;
             }

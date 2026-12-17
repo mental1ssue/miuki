@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.CachedTextTexture;
 import miuki.su.utils.render.CachedTextTextureKey;
 import miuki.su.wrapper.impl.Minecraft;
@@ -34,7 +34,7 @@ public class CachedTextTextureRegistry {
             cache.get(cacheKey).render(x, y, textWidth, textHeight);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

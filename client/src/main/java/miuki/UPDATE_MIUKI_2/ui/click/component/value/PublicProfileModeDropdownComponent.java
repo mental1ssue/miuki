@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.DropdownSelectComponent;
 import miuki.su.ui.font.FontOption;
 import miuki.su.value.ModeValue;
@@ -13,6 +13,6 @@ extends DropdownSelectComponent<FontOption> {
 
     @Override
     public void onSelectionChanged() {
-        Vape.INSTANCE.getFontSelector().N(this.getSelectedValue());
+        MiukiClient.INSTANCE.getFontSelector().N(this.getSelectedValue());
     }
 }

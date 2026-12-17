@@ -1,6 +1,6 @@
 package miuki.su.module.blatant.blockin;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
 import miuki.su.event.impl.EventPostEntityUpdate;
@@ -37,7 +37,7 @@ extends Mod {
 
     @Override
     public void onEnable() {
-        Vape.debugLog("\nSimulation test module enabled, ready to simulate player movement.\n");
+        MiukiClient.debugLog("\nSimulation test module enabled, ready to simulate player movement.\n");
     }
 
     @EventHandler(priority=EventPriority.HIGHEST)
@@ -88,10 +88,10 @@ extends Mod {
         BlockPlacementGraph simulatedPostUpdateSnapshot = new BlockPlacementGraph(this.planner);
         this.planner.updateRotation();
         if (!this.actualPreUpdateSnapshot.matchesSimulationState(this.expectedPreUpdateSnapshot)) {
-            Vape.debugLog("PRE UPDATE SNAPSHOT IS OFF");
+            MiukiClient.debugLog("PRE UPDATE SNAPSHOT IS OFF");
         }
         if (!actualPostUpdateSnapshot.matchesSimulationState(simulatedPostUpdateSnapshot)) {
-            Vape.debugLog("POST UPDATE SNAPSHOT IS OFF");
+            MiukiClient.debugLog("POST UPDATE SNAPSHOT IS OFF");
         }
     }
 
@@ -129,7 +129,7 @@ extends Mod {
         if (this.planner != null) {
             this.planner = null;
             this.simulatedPlayer = null;
-            Vape.debugLog("\n\nSimulation test module disabled, simulator reset.\n");
+            MiukiClient.debugLog("\n\nSimulation test module disabled, simulator reset.\n");
         }
     }
 

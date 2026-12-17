@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
@@ -110,8 +110,8 @@ extends Mod {
             this.flushQueuedPackets();
         }
         catch (Exception exception) {
-            Vape.debugLog("ex1");
-            Vape.logThrowable(exception);
+            MiukiClient.debugLog("ex1");
+            MiukiClient.logThrowable(exception);
         }
     }
 
@@ -192,8 +192,8 @@ extends Mod {
             event.setCancelled(true);
         }
         catch (Exception exception) {
-            Vape.debugLog("ex2");
-            Vape.logThrowable(exception);
+            MiukiClient.debugLog("ex2");
+            MiukiClient.logThrowable(exception);
         }
     }
 

@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.mappings.MEntity;
 import miuki.su.utils.MathUtil;
@@ -189,7 +189,7 @@ extends Wrapper {
 
     public void K(float f) {
         if (ForgeVersion.MC_1_20_6.d()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         MEntity.r(Entity.vapeInstance.getMappings().Rr, this.I, f);
     }
@@ -445,7 +445,7 @@ extends Wrapper {
     }
 
     public boolean C$src$Z$f9kazx() {
-        if (Vape.INSTANCE.isForgeAbsent()) {
+        if (MiukiClient.INSTANCE.isForgeAbsent()) {
             return false;
         }
         return MEntity.m$src$Z$v9pdac(Entity.vapeInstance.getMappings().Rr, this.I);

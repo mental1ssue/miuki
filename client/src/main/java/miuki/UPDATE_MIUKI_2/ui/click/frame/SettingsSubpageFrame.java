@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.component.ColorDividerComponent;
 import miuki.su.ui.click.component.GuiComponent;
@@ -218,7 +218,7 @@ implements CollapsibleFrame {
                 }
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         } else {
             this.fP.restoreDefaultNavigation();

@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.mappings.MAbstractBlockProperties;
 import miuki.su.mapping.mappings.MAbstractBlockState;
 import miuki.su.mapping.mappings.MAbstractClientPlayer;
@@ -749,7 +749,7 @@ public class Mapper {
 
     public void loadMappings() {
         GuiComponent[] guiComponentArray = ForgeVersion.o();
-        if (!Vape.INSTANCE.isForgeAbsent()) {
+        if (!MiukiClient.INSTANCE.isForgeAbsent()) {
             this.C4 = new MLaunchClassLoader();
             if (ForgeVersion.MC_1_7_10.L()) {
                 this.forgeEvent = new MEvent();
@@ -926,7 +926,7 @@ public class Mapper {
         }
         if (MappedClasses.lO != null) {
             this.shadersConfig = new MRenderWorldLastEvent();
-            Vape.renderReady = true;
+            MiukiClient.renderReady = true;
         }
         if (MappedClasses.Ym != null) {
             this.gameSettingsGuiScaleValue = new MGameSettingsGuiScaleValue();

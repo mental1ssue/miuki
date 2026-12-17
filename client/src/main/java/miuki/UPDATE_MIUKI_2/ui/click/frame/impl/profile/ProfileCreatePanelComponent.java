@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.Profile;
@@ -65,7 +65,7 @@ extends GuiComponent {
     }
 
     private void startProfileCreation() {
-        Profile activeProfile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile activeProfile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         activeProfile.captureCurrentState();
         this.pendingProfile = activeProfile;
         Profile draftProfile = new Profile(activeProfile.getName(), "4.21");
@@ -77,7 +77,7 @@ extends GuiComponent {
         ApiServices.getInstance().getUserDataApi().reserveProfileId()
             .whenCompleteAsync((response, error) -> handleProfileIdResponse(draftProfile, response, error), (Executor)ClientSettings.UI_EXECUTOR)
             .exceptionally(ProfileCreatePanelComponent::ignoreProfileIdFailure);
-        Vape.INSTANCE.getProfilesManager().switchProfile(draftProfile);
+        MiukiClient.INSTANCE.getProfilesManager().switchProfile(draftProfile);
         PanelComponent popupContent = new PanelComponent(this.settingsFrame.A(), this.settingsFrame.getContentLayout().L());
         popupContent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         ProfileCreateSubmitNameInputComponent submitNameInput = new ProfileCreateSubmitNameInputComponent(this, "Type name", draftProfile);

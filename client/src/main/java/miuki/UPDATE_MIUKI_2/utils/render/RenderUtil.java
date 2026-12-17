@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.render.hud.FreeLookHudModule;
 import miuki.su.runtime.NativeBridge;
@@ -43,7 +43,7 @@ public class RenderUtil {
     }
 
     static {
-        globalOutlineBuffer = Vape.INSTANCE.getGlUtils();
+        globalOutlineBuffer = MiukiClient.INSTANCE.getGlUtils();
         boxFillBuffer = new GLUtils();
         boxFillBuffer.initializeVertexBuffer(48, 7);
         boxOutlineBuffer = new GLUtils();

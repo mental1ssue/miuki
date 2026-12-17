@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.BufferedGuiRenderPrimitives;
 import miuki.su.wrapper.impl.ForgeVersion;
 import miuki.su.wrapper.impl.ItemStack;
@@ -13,7 +13,7 @@ public class ItemStackRenderUtils {
     private static String legacyStatus;
 
     public static void renderItemOverlay(RenderItemTextBridge renderItemTextBridge, ItemStack itemStack, int x, int y) {
-        Vape.INSTANCE.getMappingsMapperCompat().DI.M(renderItemTextBridge.getObject(), itemStack.getObject(), x, y);
+        MiukiClient.INSTANCE.getMappingsMapperCompat().DI.M(renderItemTextBridge.getObject(), itemStack.getObject(), x, y);
     }
 
     public static void renderItemOverlay(ItemStack itemStack, int x, int y) {

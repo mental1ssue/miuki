@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
 import miuki.su.ui.click.component.GuiComponent;
@@ -36,7 +36,7 @@ extends ModuleCategoryFrame {
     public static void e() {
         U2.removeMarkedChildren();
         try {
-            CopyOnWriteArrayList<Mod> copyOnWriteArrayList = new CopyOnWriteArrayList<Mod>(Vape.INSTANCE.getModuleProfileMetadataCodec().getSelectedModules());
+            CopyOnWriteArrayList<Mod> copyOnWriteArrayList = new CopyOnWriteArrayList<Mod>(MiukiClient.INSTANCE.getModuleProfileMetadataCodec().getSelectedModules());
             for (Mod mod : copyOnWriteArrayList) {
                 ModuleComponent moduleComponent = new ModuleComponent(U2, mod);
                 U2.h(moduleComponent, new Object[0]);
@@ -44,7 +44,7 @@ extends ModuleCategoryFrame {
             }
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

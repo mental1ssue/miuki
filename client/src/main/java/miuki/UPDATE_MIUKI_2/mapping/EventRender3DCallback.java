@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventRender3D;
 import miuki.su.event.impl.EventRenderTracers3D;
 import miuki.su.mapping.InsertedEventCallback;
@@ -48,7 +48,7 @@ implements InsertedEventCallback {
                     gameSettings.O(bl4);
                 }
                 catch (Exception exception) {
-                    Vape.logThrowable(exception);
+                    MiukiClient.logThrowable(exception);
                 }
             } else {
                 SharedModuleControlClaims.renderPass.blockRender();

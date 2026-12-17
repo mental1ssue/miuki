@@ -2,7 +2,7 @@ package miuki.su.config;
 
 import com.google.gson.JsonArray;
 import com.google.gson.annotations.SerializedName;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.RefreshableSettingsPayload;
 import miuki.su.friend.OnlineFriend;
 import miuki.su.manager.client.OnlineConnectionManager;
@@ -109,7 +109,7 @@ implements RefreshableSettingsPayload {
     public void refreshFromCurrentSettings() {
         this.autoLogin = OnlineConnectionManager.INSTANCE.getSettings().getAutoLogin().getEffectiveValue();
         this.friendStates.clear();
-        for (OnlineFriend onlineFriend : Vape.INSTANCE.getOnlineFriendManager().getFriends()) {
+        for (OnlineFriend onlineFriend : MiukiClient.INSTANCE.getOnlineFriendManager().getFriends()) {
             if (!onlineFriend.isSyncWithFriends()) continue;
             this.friendStates.put(onlineFriend.getUser().getId(), true);
         }

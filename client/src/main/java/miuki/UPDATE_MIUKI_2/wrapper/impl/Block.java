@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.mappings.MBlock;
 import miuki.su.wrapper.Wrapper;
 
@@ -32,7 +32,7 @@ extends Wrapper {
 
     public int d(int n, int n2, int n3) {
         if (ForgeVersion.MC_1_16_5.d()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
             return 0;
         }
         if (ForgeVersion.MC_1_7_10.L()) {
@@ -73,7 +73,7 @@ extends Wrapper {
 
     public AxisAlignedBB Q(World world, int n, int n2, int n3) {
         if (ForgeVersion.MC_1_16_5.d()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
             return null;
         }
         return new AxisAlignedBB(MBlock.J(Block.vapeInstance.getMappings().qg, this.I, world.getObject(), n, n2, n3));

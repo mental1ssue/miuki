@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.render.hud.FpsDisplayHudModule;
 import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
 import miuki.su.ui.font.SmoothFontRenderer;
@@ -19,7 +19,7 @@ extends HudModuleConfigFrameBase {
 
     @Override
     public void renderHudContent() {
-        SmoothFontRenderer smoothFontRenderer = Vape.INSTANCE.getFontManager().W(1.2, false);
+        SmoothFontRenderer smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().W(1.2, false);
         String fpsText = Minecraft.l() + " FPS";
         float textX = (int)(this.G$src$D$1b2f02a() + this.A() / 2.0
                 - smoothFontRenderer.N(fpsText) / 2.0);

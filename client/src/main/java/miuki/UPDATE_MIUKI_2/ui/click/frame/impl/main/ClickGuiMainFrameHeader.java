@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.component.GlyphIconComponent;
 import miuki.su.ui.click.component.GuiComponent;
@@ -49,15 +49,15 @@ extends FrameHeaderComponent {
     }
 
     private void lambda$new$1() {
-        Vape.INSTANCE.getSyncThread().requestSave();
+        MiukiClient.INSTANCE.getSyncThread().requestSave();
         this.syncIcon.setVisible(false);
     }
 
     private static void lambda$new$0() {
         ClientSettings.INSTANCE.switchFrameStack(ClientSettings.mainStack);
-        Vape.INSTANCE.getPublicProfileSettings().guiStyle.setValue(Vape.INSTANCE.getPublicProfileSettings().framesGuiStyle);
-        Vape.INSTANCE.getPublicProfileSettings().guiStyle.setValue(Vape.INSTANCE.getPublicProfileSettings().centralGuiStyle);
-        Vape.INSTANCE.getNotificationManager().showInfo("Refreshed", "StandaloneGUI refreshed", 1000L);
+        MiukiClient.INSTANCE.getPublicProfileSettings().guiStyle.setValue(MiukiClient.INSTANCE.getPublicProfileSettings().framesGuiStyle);
+        MiukiClient.INSTANCE.getPublicProfileSettings().guiStyle.setValue(MiukiClient.INSTANCE.getPublicProfileSettings().centralGuiStyle);
+        MiukiClient.INSTANCE.getNotificationManager().showInfo("Refreshed", "StandaloneGUI refreshed", 1000L);
     }
 
     public void addSectionTab(ClickGuiSectionTabComponent clickGuiSectionTabComponent) {
@@ -66,7 +66,7 @@ extends FrameHeaderComponent {
     }
 
     private static void lambda$null$6(ThemeComponentGroupKey themeComponentGroupKey, ClickGuiMainFrame clickGuiMainFrame, String string, String string2) {
-        Map<ThemeComponentGroupKey, GuiComponent[]> map = ClientSettingsComponentFactory.d(J, Vape.INSTANCE.getClientSettings(), ClientSettings.INSTANCE, true);
+        Map<ThemeComponentGroupKey, GuiComponent[]> map = ClientSettingsComponentFactory.d(J, MiukiClient.INSTANCE.getClientSettings(), ClientSettings.INSTANCE, true);
         GuiComponent[] guiComponentArray = map.get(themeComponentGroupKey);
         clickGuiMainFrame.showOverlay(ClickGuiOverlaySpec.builder().title(string).initializeSidecar(arg_0 -> ClickGuiMainFrameHeader.lambda$null$4(string2, arg_0)).initializeContent(arg_0 -> ClickGuiMainFrameHeader.lambda$null$5(guiComponentArray, arg_0)).transitionMode(ClickGuiOverlayTransitionMode.PUSH).build());
     }
@@ -78,7 +78,7 @@ extends FrameHeaderComponent {
     @Override
     public void H() {
         double d;
-        if (!Vape.INSTANCE.getPublicProfileSettings().autoSave.getEffectiveValue().booleanValue() && Vape.INSTANCE.getSyncThread().hasPendingSave() && System.currentTimeMillis() > Vape.INSTANCE.getSyncThread().getLastSaveTime() + 60000L) {
+        if (!MiukiClient.INSTANCE.getPublicProfileSettings().autoSave.getEffectiveValue().booleanValue() && MiukiClient.INSTANCE.getSyncThread().hasPendingSave() && System.currentTimeMillis() > MiukiClient.INSTANCE.getSyncThread().getLastSaveTime() + 60000L) {
             this.syncIcon.setVisible(true);
         } else {
             this.syncIcon.setVisible(false);
@@ -130,7 +130,7 @@ extends FrameHeaderComponent {
 
     private static void lambda$null$7(ClickGuiMainFrame clickGuiMainFrame, PanelComponent panelComponent) {
         Object object;
-        Map<ThemeComponentGroupKey, GuiComponent[]> map = ClientSettingsComponentFactory.d(J, Vape.INSTANCE.getClientSettings(), ClientSettings.INSTANCE, true);
+        Map<ThemeComponentGroupKey, GuiComponent[]> map = ClientSettingsComponentFactory.d(J, MiukiClient.INSTANCE.getClientSettings(), ClientSettings.INSTANCE, true);
         for (Map.Entry<ThemeComponentGroupKey, GuiComponent[]> object22 : map.entrySet()) {
             object = object22.getKey();
             ThemeComponentGroupKey groupKey = (ThemeComponentGroupKey)object;
@@ -145,7 +145,7 @@ extends FrameHeaderComponent {
             clientSettingsFrameSectionLabelComponent.addClickListener(() -> ClickGuiMainFrameHeader.lambda$null$6(groupKey, clickGuiMainFrame, string, string2));
             panelComponent.h(clientSettingsFrameSectionLabelComponent, new Object[0]);
         }
-        List<GuiComponent> list = ClientSettingsComponentFactory.M(J, Vape.INSTANCE.getClientSettings(), ClientSettings.INSTANCE, true);
+        List<GuiComponent> list = ClientSettingsComponentFactory.M(J, MiukiClient.INSTANCE.getClientSettings(), ClientSettings.INSTANCE, true);
         Iterator iterator = list.iterator();
         while (iterator.hasNext()) {
             object = (GuiComponent)iterator.next();

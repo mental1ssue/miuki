@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.input;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.BindCaptureTask;
 import miuki.su.ui.click.component.input.BindableInputComponent;
 import miuki.su.unmap.Bendable;
@@ -15,7 +15,7 @@ extends BindCaptureTask {
     }
 
     public void saveSettings() {
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
     }
 
     @Override

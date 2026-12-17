@@ -4,7 +4,7 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.manager.ModManager;
 import miuki.su.module.Mod;
 import miuki.su.module.combat.AimAssist;
@@ -25,7 +25,7 @@ public class ModuleProfileMetadataCodec {
         this.selectedModules.add(module);
         module.setFavorite(true);
         VisibleModuleListFrame.e();
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
     }
 
     public int getVisibleModuleCount() {
@@ -49,7 +49,7 @@ public class ModuleProfileMetadataCodec {
         this.selectedModules.remove(module);
         module.setFavorite(false);
         VisibleModuleListFrame.e();
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
     }
 
     public void loadJson(JsonObject object) {
@@ -57,7 +57,7 @@ public class ModuleProfileMetadataCodec {
             this.selectedModules.clear();
             JsonArray modulesJson = object.get("modules").getAsJsonArray();
             for (JsonElement moduleElement : modulesJson) {
-                Mod module = Vape.INSTANCE.getModManager().getMod(moduleElement.getAsString());
+                Mod module = MiukiClient.INSTANCE.getModManager().getMod(moduleElement.getAsString());
                 if (module == null) continue;
                 this.addModuleWithoutSaving(module);
             }
@@ -74,7 +74,7 @@ public class ModuleProfileMetadataCodec {
     }
 
     public ModuleProfileMetadataCodec() {
-        ModManager modManager = Vape.INSTANCE.getModManager();
+        ModManager modManager = MiukiClient.INSTANCE.getModManager();
         this.addModuleWithoutSaving(modManager.getMod(LeftClicker.class));
         this.addModuleWithoutSaving(modManager.getMod(AimAssist.class));
         this.addModuleWithoutSaving(modManager.getMod(Reach.class));

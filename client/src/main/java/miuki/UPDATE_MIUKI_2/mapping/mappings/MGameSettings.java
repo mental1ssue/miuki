@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -463,7 +463,7 @@ extends Mapping {
         String string12 = "keyBindSneak";
         MGameSettings mGameSettings12 = this;
         this.P = this.J(string12, bl14, clazz12);
-        if (ForgeVersion.MC_1_7_10.L() && !Vape.INSTANCE.isVanillaMinecraftPresent()) {
+        if (ForgeVersion.MC_1_7_10.L() && !MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
             Class clazz13 = MappedClasses.DR;
             boolean bl15 = Wrapper.isNativeAvailable;
             String string13 = "field_152395_am";

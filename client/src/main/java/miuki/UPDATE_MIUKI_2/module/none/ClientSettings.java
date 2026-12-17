@@ -5,7 +5,7 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.PublicProfileSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventKeyPress;
@@ -286,7 +286,7 @@ extends Mod {
             this.inputEnabled = false;
         } else {
             Minecraft.gameSettings().P(this.savedChatKeyState);
-            Vape.debugLog((String)"Gui Closed 2");
+            MiukiClient.debugLog((String)"Gui Closed 2");
             this.inputEnabled = true;
         }
     }
@@ -297,7 +297,7 @@ extends Mod {
 
     public void renderFramesAndNotifications() {
         this.updateFrames();
-        NotificationManager notificationManager = Vape.INSTANCE.getNotificationManager();
+        NotificationManager notificationManager = MiukiClient.INSTANCE.getNotificationManager();
         notificationManager.renderNotifications();
     }
 
@@ -406,10 +406,10 @@ extends Mod {
     }
 
     public void updateGuiScale() {
-        Vape.INSTANCE.getClientSettings().guiColor.applyConfiguredColorTransform();
-        double currentGuiScale = Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+        MiukiClient.INSTANCE.getClientSettings().guiColor.applyConfiguredColorTransform();
+        double currentGuiScale = MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
         if (this.lastGuiScale != currentGuiScale && this.lastGuiScale != -1.0) {
-            FontManager fontManager = Vape.INSTANCE.getFontManager();
+            FontManager fontManager = MiukiClient.INSTANCE.getFontManager();
             for (Map<Integer, SmoothFontRenderer> map : fontManager.n().values()) {
                 for (SmoothFontRenderer smoothFontRenderer : map.values()) {
                     smoothFontRenderer.f();
@@ -436,7 +436,7 @@ extends Mod {
     }
 
     public void syncRainbowHue() {
-        MutableColor mutableColor = Vape.INSTANCE.getClientSettings().guiColor.getMutableColor();
+        MutableColor mutableColor = MiukiClient.INSTANCE.getClientSettings().guiColor.getMutableColor();
         float[] fArray = new float[3];
         Color.RGBtoHSB(mutableColor.getRed(), mutableColor.getGreen(), mutableColor.getBlue(), fArray);
         this.rainbowHue = fArray[0];
@@ -484,11 +484,11 @@ extends Mod {
         OpenGlBackendHolder.backend.setAlphaFunction(516, 0.0f);
         if (INSTANCE.isInputEnabled()) {
             OpenGlBackendHolder.backend.pushMatrix();
-            double guiScale = Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+            double guiScale = MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
             OpenGlBackendHolder.backend.scale(guiScale, guiScale, guiScale);
             if (INSTANCE.isInputEnabled()) {
                 this.renderFrames();
-                NotificationManager notificationManager = Vape.INSTANCE.getNotificationManager();
+                NotificationManager notificationManager = MiukiClient.INSTANCE.getNotificationManager();
                 notificationManager.renderNotifications();
             }
             OpenGlBackendHolder.backend.popMatrix();
@@ -617,14 +617,14 @@ extends Mod {
     }
 
     public Color getAccentColor() {
-        if (Vape.INSTANCE.getClientSettings().guiColor.isRainbowEnabled()) {
+        if (MiukiClient.INSTANCE.getClientSettings().guiColor.isRainbowEnabled()) {
             this.rainbowHue = (float)((double)this.rainbowHue - 0.03);
             if (this.rainbowHue <= 0.0f) {
                 this.rainbowHue = 1.0f - -this.rainbowHue;
             }
             return ColorUtil.createReadableHsbColor((float)this.rainbowHue, (float)0.9f, (float)1.0f);
         }
-        return Vape.INSTANCE.getClientSettings().guiColor.getMutableColor();
+        return MiukiClient.INSTANCE.getClientSettings().guiColor.getMutableColor();
     }
 
     public static void initializeFrames() {
@@ -632,7 +632,7 @@ extends Mod {
             frameStackManager.Y().clear();
         }
         allFrames.clear();
-        Vape.INSTANCE.initializeRender();
+        MiukiClient.INSTANCE.initializeRender();
         ClientSettings.registerHudFrames();
         ClientSettings.registerFrame((Frame)new ActiveModuleStackFrame(), hudEditorStack, mainStack);
         moduleSearchFrame = new ModuleSearchFrame();
@@ -643,8 +643,8 @@ extends Mod {
         ClientSettings.registerFrame((Frame)new ClientSettingsSectionFrame(), mainStack);
         legitModuleCategoryFrame = new ModuleCategoryFrame(Category.COMBAT);
         ClientSettings.registerFrame((Frame)legitModuleCategoryFrame, mainStack);
-        Vape vape = Vape.INSTANCE;
-        if (vape.isFeatureDisabled()) {
+        MiukiClient MiukiClient = MiukiClient.INSTANCE;
+        if (MiukiClient.isFeatureDisabled()) {
             ClientSettings.registerFrame((Frame)new ModuleCategoryFrame(Category.OTHER), mainStack);
         }
         ClientSettings.registerFrame((Frame)new ModuleCategoryFrame(Category.RENDER), mainStack);
@@ -724,7 +724,7 @@ extends Mod {
             return (T)popupFrame;
         }
         catch (Exception exception) {
-            Vape.logThrowable((Throwable)exception);
+            MiukiClient.logThrowable((Throwable)exception);
             return null;
         }
     }
@@ -759,7 +759,7 @@ extends Mod {
             }
             lastScreenRect = screenBounds;
             OpenGlBackendHolder.backend.pushMatrix();
-            double guiScale = Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+            double guiScale = MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
             OpenGlBackendHolder.backend.scale(guiScale, guiScale, guiScale);
             try {
                 UI_EXECUTOR.runPending();
@@ -773,7 +773,7 @@ extends Mod {
             GuiRenderPrimitives.D();
         }
         catch (Exception exception) {
-            Vape.logThrowable((Throwable)exception);
+            MiukiClient.logThrowable((Throwable)exception);
         }
         OpenGlBackendHolder.backend.setColor(1.0f, 1.0f, 1.0f, 1.0f);
     }
@@ -847,7 +847,7 @@ extends Mod {
     }
 
     private void updateStandaloneState() {
-        PublicProfileSettings publicProfileSettings = Vape.INSTANCE.getPublicProfileSettings();
+        PublicProfileSettings publicProfileSettings = MiukiClient.INSTANCE.getPublicProfileSettings();
         if (publicProfileSettings.guiStyle.isPersistenceSuppressed()) {
             return;
         }
@@ -908,7 +908,7 @@ extends Mod {
         this.integratedSearchBarMode = new ModeOption("Integrated", 0.8);
         this.noSearchBarMode = new ModeOption("None", 0.8);
         this.searchBarStyle = ModeValue.create((Object)((Object)this), (String)"Search bar style", (String)"Switch between search bar styles", (ModeSelection)this.floatingSearchBarMode, (ModeSelection[])new ModeSelection[]{this.integratedSearchBarMode, this.noSearchBarMode, this.floatingSearchBarMode});
-        PublicProfileSettings publicProfileSettings = Vape.INSTANCE.getPublicProfileSettings();
+        PublicProfileSettings publicProfileSettings = MiukiClient.INSTANCE.getPublicProfileSettings();
         publicProfileSettings.notifications.addDependentValues(new Value[]{publicProfileSettings.toggleAlerts});
         publicProfileSettings.notifications.addDependentValues(new Value[]{publicProfileSettings.profileSwitchNotifications});
         publicProfileSettings.notifications.addDependentValues(new Value[]{publicProfileSettings.friendNotifications});
@@ -917,7 +917,7 @@ extends Mod {
     }
 
     public void disableBlurShader() {
-        if (((ClientSettings)Vape.INSTANCE.getModManager().getMod(ClientSettings.class)).blurBackground.getEffectiveValue().booleanValue()) {
+        if (((ClientSettings)MiukiClient.INSTANCE.getModManager().getMod(ClientSettings.class)).blurBackground.getEffectiveValue().booleanValue()) {
             ShaderGroupRenderStateManager.getInstance().disable();
         }
     }
@@ -963,7 +963,7 @@ extends Mod {
     public void onTick() {
         if (!this.initialized) {
             this.initialized = true;
-            Vape.INSTANCE.getPublicProfileSettings().guiStyle.addChangeListener(this::onStandaloneModeChanged);
+            MiukiClient.INSTANCE.getPublicProfileSettings().guiStyle.addChangeListener(this::onStandaloneModeChanged);
             this.updateStandaloneState();
         }
         try {
@@ -1005,13 +1005,13 @@ extends Mod {
                     frame.T$src$V$1wse0de();
                 }
                 catch (Exception exception) {
-                    Vape.debugLog((String)("" + frame.getName()));
-                    Vape.logThrowable((Throwable)exception);
+                    MiukiClient.debugLog((String)("" + frame.getName()));
+                    MiukiClient.logThrowable((Throwable)exception);
                 }
             }
         }
         catch (Exception exception) {
-            Vape.logThrowable((Throwable)exception);
+            MiukiClient.logThrowable((Throwable)exception);
         }
     }
 

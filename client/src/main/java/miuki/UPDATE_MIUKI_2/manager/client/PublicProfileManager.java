@@ -1,6 +1,6 @@
 package miuki.su.manager.client;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.Profile;
@@ -27,13 +27,13 @@ public class PublicProfileManager {
 
 
     private static ApiResponse handlePopularTagsFailure(Throwable throwable) {
-        Vape.logThrowable(throwable);
+        MiukiClient.logThrowable(throwable);
         return null;
     }
 
     private void handlePopularTagsResponse(ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -50,7 +50,7 @@ public class PublicProfileManager {
         for (PublicProfile publicProfile : this.profilesById.values()) {
             Profile profile;
             PublicProfileShareInfo publicProfileShareInfo = publicProfile.getShareInfo();
-            if (publicProfileShareInfo == null || publicProfileShareInfo.getDerivedFrom() == null || (profile = Vape.INSTANCE.getProfilesManager().getProfileByOnlineId(publicProfileShareInfo.getDerivedFrom())) == null) continue;
+            if (publicProfileShareInfo == null || publicProfileShareInfo.getDerivedFrom() == null || (profile = MiukiClient.INSTANCE.getProfilesManager().getProfileByOnlineId(publicProfileShareInfo.getDerivedFrom())) == null) continue;
             derivedProfiles.add(profile);
         }
         return derivedProfiles;
@@ -82,7 +82,7 @@ public class PublicProfileManager {
     }
 
     public static void showInfo(String message) {
-        Vape.INSTANCE.getNotificationManager().show("Public Profiles", message, NotificationType.INFO, 5000L, true);
+        MiukiClient.INSTANCE.getNotificationManager().show("Public Profiles", message, NotificationType.INFO, 5000L, true);
     }
 
     public void addTags(Collection<String> tags) {
@@ -122,7 +122,7 @@ public class PublicProfileManager {
     }
 
     public static void showWarning(String message) {
-        Vape.INSTANCE.getNotificationManager().show("Public Profiles", message, NotificationType.WARNING, 5000L, true);
+        MiukiClient.INSTANCE.getNotificationManager().show("Public Profiles", message, NotificationType.WARNING, 5000L, true);
     }
 
     public void replaceProfiles(Collection<PublicProfile> profiles) {

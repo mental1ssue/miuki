@@ -1,6 +1,6 @@
 package miuki.su.module.blatant.blink;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
@@ -109,7 +109,7 @@ extends Mod {
                 packetSendDispatchGuardCallback.dispatch(this.dispatchGuard);
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
         this.pendingCallbacks.clear();

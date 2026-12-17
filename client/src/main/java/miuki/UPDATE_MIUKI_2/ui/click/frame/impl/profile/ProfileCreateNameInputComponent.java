@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.ui.click.component.TextInputComponentBase;
 
@@ -15,14 +15,14 @@ extends TextInputComponentBase {
             return;
         }
         String profileName = this.getText();
-        Profile existingProfile = Vape.INSTANCE.getProfilesManager().getProfileByName(profileName);
+        Profile existingProfile = MiukiClient.INSTANCE.getProfilesManager().getProfileByName(profileName);
         if (existingProfile != null) {
             return;
         }
         this.profile.setName(profileName);
         this.profile.setDirty(true);
-        Vape.INSTANCE.getProfilesManager().addProfile(this.profile, true);
-        Vape.INSTANCE.getProfilesManager().setActiveProfile(this.profile);
+        MiukiClient.INSTANCE.getProfilesManager().addProfile(this.profile, true);
+        MiukiClient.INSTANCE.getProfilesManager().setActiveProfile(this.profile);
         this.setText("");
     }
 

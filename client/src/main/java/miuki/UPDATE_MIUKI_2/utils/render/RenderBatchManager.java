@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.blatant.invwalk.InvWalkKeyLayout;
 import miuki.su.rotation.LocalPlayerRotationUtil;
 import miuki.su.utils.render.BufferedGuiRenderPrimitives;
@@ -303,7 +303,7 @@ public class RenderBatchManager {
 
     public void queueGuiBatch(RenderBatchBuilder builder) {
         if (builder.getTexture() == null) {
-            builder.setTexture(TextureAtlasRegistry.getInstance().get("vape_texture").getTexture());
+            builder.setTexture(TextureAtlasRegistry.getInstance().get("miuki_texture").getTexture());
         }
         if (this.shouldStartNewBatch(builder, this.lastGuiBuilder, false)) {
             this.guiBatches.add(new RenderBatch(builder));
@@ -516,9 +516,9 @@ public class RenderBatchManager {
             return;
         }
         this.framebufferFailureLogged = true;
-        Vape.debugLog("RenderBatchManager 26.2: " + reason);
+        MiukiClient.debugLog("RenderBatchManager 26.2: " + reason);
         if (error != null) {
-            Vape.logThrowable(error);
+            MiukiClient.logThrowable(error);
         }
     }
 
@@ -539,7 +539,7 @@ public class RenderBatchManager {
         }
         try {
             TextureAtlasRegistry textureAtlasRegistry = TextureAtlasRegistry.getInstance();
-            textureAtlasRegistry.setActiveAtlas(textureAtlasRegistry.getOrCreate("vape_texture"));
+            textureAtlasRegistry.setActiveAtlas(textureAtlasRegistry.getOrCreate("miuki_texture"));
         }
         catch (Throwable throwable) {
             throw RenderBatchManager.initializationFailure("texture atlas creation", throwable);

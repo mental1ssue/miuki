@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.wrapper.impl.GlStateManager;
 import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
@@ -98,7 +98,7 @@ public class GlFramebuffer {
     public void checkStatus() {
         int status = GL30.glCheckFramebufferStatus((int)36160);
         if (status != 36053) {
-            Vape.debugLog(FRAMEBUFFER_ERROR_PREFIX + status);
+            MiukiClient.debugLog(FRAMEBUFFER_ERROR_PREFIX + status);
         }
     }
 

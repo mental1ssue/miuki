@@ -1,6 +1,6 @@
 package miuki.su.mapping.expr;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventRender2D;
 import miuki.su.mapping.EntityRendererEventMappingTask;
 import miuki.su.wrapper.impl.ForgeVersion;
@@ -33,10 +33,10 @@ extends ExprEditor {
         if (ForgeVersion.MC_1_7_10.L() && !methodCall.getMethodName().equals("glAlphaFunc")) {
             return;
         }
-        if (ForgeVersion.MC_1_7_10.Y() && ForgeVersion.MC_1_16_5.v() && !methodCall.getMethodName().equals(Vape.INSTANCE.getMappings().Dt.q.getResolvedName())) {
+        if (ForgeVersion.MC_1_7_10.Y() && ForgeVersion.MC_1_16_5.v() && !methodCall.getMethodName().equals(MiukiClient.INSTANCE.getMappings().Dt.q.getResolvedName())) {
             return;
         }
-        if (ForgeVersion.MC_1_16_5.d() && ForgeVersion.MC_1_17.v() && !methodCall.getMethodName().equals(Vape.INSTANCE.getMappings().f.v.getResolvedName())) {
+        if (ForgeVersion.MC_1_16_5.d() && ForgeVersion.MC_1_17.v() && !methodCall.getMethodName().equals(MiukiClient.INSTANCE.getMappings().f.v.getResolvedName())) {
             return;
         }
         methodCall.replace("{ $_ = $proceed($$); " + EventRender2D.class.getName() + "#create(); }");

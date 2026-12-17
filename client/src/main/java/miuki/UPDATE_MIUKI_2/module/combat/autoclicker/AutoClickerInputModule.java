@@ -1,6 +1,6 @@
 package miuki.su.module.combat.autoclicker;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.click.AutoClickerTimingState;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPreRenderTick;
@@ -54,7 +54,7 @@ extends Mod {
 
     public AutoClickerInputModule() {
         super("InventoryFill", -12288, Category.INVENTORY, "Clicks items in inventory while holding shift");
-        this.timingState = new AutoClickerTimingState(Vape.INSTANCE.getAccountTier());
+        this.timingState = new AutoClickerTimingState(MiukiClient.INSTANCE.getAccountTier());
         this.addValue(this.cpsValue);
     }
 

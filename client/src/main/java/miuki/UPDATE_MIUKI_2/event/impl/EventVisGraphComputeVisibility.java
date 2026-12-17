@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.module.world.XRay;
@@ -16,7 +16,7 @@ extends Event {
 
     @Override
     public boolean fire() {
-        XRay xRay = Vape.INSTANCE.getModManager().getXRayModule();
+        XRay xRay = MiukiClient.INSTANCE.getModManager().getXRayModule();
         if (xRay == null || !xRay.boolean_r()) {
             return false;
         }
@@ -37,7 +37,7 @@ extends Event {
     }
 
     public static Object getVisibility() {
-        SetVisibility setVisibility = new SetVisibility(Vape.INSTANCE.getMappingsMapperCompat().setVisibility.constructor.newInstance(new Object[0]));
+        SetVisibility setVisibility = new SetVisibility(MiukiClient.INSTANCE.getMappingsMapperCompat().setVisibility.constructor.newInstance(new Object[0]));
         setVisibility.setAllVisible(true);
         return setVisibility.getObject();
     }

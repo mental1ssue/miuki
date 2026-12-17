@@ -2,7 +2,7 @@ package miuki.su.ui.click.frame.impl.hud;
 
 import com.google.gson.JsonObject;
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.GuiMouseEvent;
@@ -74,11 +74,11 @@ extends Frame {
     }
 
     public double getMaximumY() {
-        return Math.floor((double)Minecraft.h() / Vape.INSTANCE.getClientSettings().getGuiScaleFactor() / 2.0 - this.L() - 2.5);
+        return Math.floor((double)Minecraft.h() / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor() / 2.0 - this.L() - 2.5);
     }
 
     public double getMaximumX() {
-        return Math.floor((double)Minecraft.J() / Vape.INSTANCE.getClientSettings().getGuiScaleFactor() / 2.0 - this.A() - 2.5);
+        return Math.floor((double)Minecraft.J() / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor() / 2.0 - this.A() - 2.5);
     }
 
     protected void handleEditorMousePress(GuiMouseEvent guiMouseEvent) {

@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventMotion;
 import miuki.su.event.impl.EventMove;
@@ -27,7 +27,7 @@ extends Mod {
 
     @Override
     public void onEnable() {
-        Vape.INSTANCE.getClientSettings().onModuleChanged(this);
+        MiukiClient.INSTANCE.getClientSettings().onModuleChanged(this);
     }
 
     private void applyHorizontalMove(EventMove eventMove, double speed) {

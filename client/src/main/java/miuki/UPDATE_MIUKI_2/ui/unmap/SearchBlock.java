@@ -1,7 +1,7 @@
 package miuki.su.ui.unmap;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.Base64Util;
 import miuki.su.utils.BlockUtil;
 import miuki.su.utils.MutableColor;
@@ -72,7 +72,7 @@ public class SearchBlock {
 
     private void X() {
         String string = this.P;
-        Predicate<Character> predicate = Vape.INSTANCE.getItemHelper().findCharacterRule(string);
+        Predicate<Character> predicate = MiukiClient.INSTANCE.getItemHelper().findCharacterRule(string);
         if (predicate != null) {
             this.R = predicate;
             return;

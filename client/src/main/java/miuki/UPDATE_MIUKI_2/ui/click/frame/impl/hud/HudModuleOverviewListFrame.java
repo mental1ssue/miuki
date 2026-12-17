@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Mod;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.render.hud.HudModule;
@@ -23,7 +23,7 @@ extends Frame {
     public void refreshFavorites() {
         this.removeMarkedChildren();
         int moduleIndex = 0;
-        ArrayList<Mod> mods = new ArrayList<Mod>(Vape.INSTANCE.getModManager().collectMods());
+        ArrayList<Mod> mods = new ArrayList<Mod>(MiukiClient.INSTANCE.getModManager().collectMods());
         mods.sort(new NameComparator());
         for (Mod mod : mods) {
             HudModule hudModule;
@@ -63,7 +63,7 @@ extends Frame {
 
 
     private boolean hasFavoriteModule() {
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             HudModule hudModule;
             if (!(mod instanceof HudModule) || !(hudModule = (HudModule)mod).isFavorite()) continue;
             return true;

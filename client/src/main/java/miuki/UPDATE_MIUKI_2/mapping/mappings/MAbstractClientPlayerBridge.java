@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -25,7 +25,7 @@ extends Mapping {
     private MAbstractClientPlayerBridge(GuiComponent[] guiComponentArray) {
         super(MappedClasses.zt);
         if (guiComponentArray != null) {
-            if (ForgeVersion.MC_1_21_10.d() && Vape.INSTANCE.isFabricMinecraftPresent()) {
+            if (ForgeVersion.MC_1_21_10.d() && MiukiClient.INSTANCE.isFabricMinecraftPresent()) {
                 this.locationSkinMethod = this.registerInstanceMethodForOwner(
                         MappedClasses.lB, "getSkin", true, MappedClasses.uZ, new Class[]{});
             } else {

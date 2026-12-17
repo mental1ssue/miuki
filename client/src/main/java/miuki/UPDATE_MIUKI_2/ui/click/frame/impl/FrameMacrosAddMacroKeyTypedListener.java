@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Macro;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.component.GuiKeyTypedListener;
@@ -25,7 +25,7 @@ implements GuiKeyTypedListener {
             this.d.submit();
             if (FrameMacrosAddMacroInputComponent.j(this.d) != null) {
                 Macro macro = Macro.create(FrameMacrosAddMacroInputComponent.j(this.d));
-                if (Vape.INSTANCE.getMacrosManager().getMacro(FrameMacrosAddMacroInputComponent.j(this.d)) != null) {
+                if (MiukiClient.INSTANCE.getMacrosManager().getMacro(FrameMacrosAddMacroInputComponent.j(this.d)) != null) {
                     this.d.setText("");
                     ClientSettings.activeComponent = null;
                     return;

@@ -1,6 +1,6 @@
 package miuki.su.module.combat.silentaura;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
@@ -359,7 +359,7 @@ extends Mod {
 
     private EntityLivingBase getSilentAuraTargetUnderCrosshair() {
         if (this.silentAura == null) {
-            this.silentAura = Vape.INSTANCE.getModManager().getMod(SilentAura.class);
+            this.silentAura = MiukiClient.INSTANCE.getModManager().getMod(SilentAura.class);
         }
         if (this.silentAura == null || !this.silentAura.isEnabled() || !this.silentAura.canClickAttack()) {
             return new EntityLivingBase(null);

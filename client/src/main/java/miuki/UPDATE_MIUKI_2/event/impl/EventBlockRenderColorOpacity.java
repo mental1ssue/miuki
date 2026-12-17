@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.module.world.XRay;
@@ -39,7 +39,7 @@ extends Event {
 
     @Override
     public boolean fire() {
-        XRay xRay = Vape.INSTANCE.getModManager().getXRayModule();
+        XRay xRay = MiukiClient.INSTANCE.getModManager().getXRayModule();
         if (xRay != null && xRay.isEnabled()) {
             int blue;
             int green;

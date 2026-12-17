@@ -1,7 +1,7 @@
 package miuki.su.module.render;
 
 import com.google.common.collect.Lists;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPreRenderEntity;
@@ -76,7 +76,7 @@ extends Mod {
 
     @EventHandler
     public void onRenderPlayerPost(EventRenderPlayerPost event) {
-        if (Vape.INSTANCE.getClientSettings().isBot(event.getEntityPlayer()) && this.hideBots.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getClientSettings().isBot(event.getEntityPlayer()) && this.hideBots.getEffectiveValue().booleanValue()) {
             return;
         }
         if (this.colored.getEffectiveValue().booleanValue()) {
@@ -109,13 +109,13 @@ extends Mod {
 
     @EventHandler
     public void onRenderPlayerPre(EventRenderPlayerPre event) {
-        if (this.hideBots.getEffectiveValue().booleanValue() && Vape.INSTANCE.getClientSettings().isBot(event.getEntityPlayer())) {
+        if (this.hideBots.getEffectiveValue().booleanValue() && MiukiClient.INSTANCE.getClientSettings().isBot(event.getEntityPlayer())) {
             return;
         }
         if (ClientSettings.isReservedEntity(event.getEntityPlayer())) {
             return;
         }
-        ESP esp = Vape.INSTANCE.getModManager().getMod(ESP.class);
+        ESP esp = MiukiClient.INSTANCE.getModManager().getMod(ESP.class);
         if (this.renderingChamsPass || this.renderPass == PASS_LEGACY || esp.isEnabled() && esp.isOutlineModeActive()) {
             return;
         }

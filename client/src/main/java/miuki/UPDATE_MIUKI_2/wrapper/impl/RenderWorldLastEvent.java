@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.mappings.MRenderWorldLastEvent;
 import miuki.su.wrapper.Wrapper;
 
@@ -8,7 +8,7 @@ public class RenderWorldLastEvent
 extends Wrapper {
 
     public static float getRenderResolutionMultiplier() {
-        if (!Vape.renderReady) {
+        if (!MiukiClient.renderReady) {
             return 1.0f;
         }
         return MRenderWorldLastEvent.getRenderResolutionMultiplier(RenderWorldLastEvent.vapeInstance.getMappingsMapperCompat().shadersConfig);

@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventClickMouse;
 import miuki.su.event.impl.EventMouseOverUpdate;
 import miuki.su.event.impl.EventPostTick;
@@ -26,8 +26,8 @@ extends JavassistMappingTask {
     @Override
     public void transform() {
         try {
-            MappingMethod mappingMethod = Vape.INSTANCE.getMappings().U.a;
-            CtBehavior ctBehavior = this.F(Vape.INSTANCE.getMappings().U.v);
+            MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().U.a;
+            CtBehavior ctBehavior = this.F(MiukiClient.INSTANCE.getMappings().U.v);
             boolean[] blArray = new boolean[]{false};
             ctBehavior.instrument(new MinecraftTickCallbackExprEditor(this, mappingMethod, blArray));
             if (!blArray[0]) {
@@ -35,10 +35,10 @@ extends JavassistMappingTask {
                 this.j(mappingMethod, EventPostTick.class, "", "");
             }
             if (ForgeVersion.MC_1_20_6.d()) {
-                MappingMethod mappingMethod2 = Vape.INSTANCE.getMappings().U.q;
+                MappingMethod mappingMethod2 = MiukiClient.INSTANCE.getMappings().U.q;
                 this.O(mappingMethod2, EventClickMouse.class, "", "false");
-                if (ForgeVersion.MC_26_1.d() && Vape.INSTANCE.getMappings().U.i != null && !Vape.INSTANCE.getMappings().U.i.hasResolutionFailed()) {
-                    this.k(Vape.INSTANCE.getMappings().U.i, EventMouseOverUpdate.class, "$1");
+                if (ForgeVersion.MC_26_1.d() && MiukiClient.INSTANCE.getMappings().U.i != null && !MiukiClient.INSTANCE.getMappings().U.i.hasResolutionFailed()) {
+                    this.k(MiukiClient.INSTANCE.getMappings().U.i, EventMouseOverUpdate.class, "$1");
                 }
             }
         }

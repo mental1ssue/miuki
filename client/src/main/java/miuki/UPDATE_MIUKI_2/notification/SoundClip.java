@@ -1,6 +1,6 @@
 package miuki.su.notification;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import java.io.ByteArrayInputStream;
 import javax.sound.sampled.AudioInputStream;
 import javax.sound.sampled.AudioSystem;
@@ -19,7 +19,7 @@ public class SoundClip {
     private static byte[] loadAudioData(String resourceName) {
         if (resourceName.contains(".")) {
             String resourcePath = "sounds/" + resourceName;
-            byte[] data = Vape.readResource(resourcePath);
+            byte[] data = MiukiClient.readResource(resourcePath);
             if (data != null) {
                 return data;
             }
@@ -27,7 +27,7 @@ public class SoundClip {
         }
         for (String extension : SUPPORTED_EXTENSIONS) {
             String resourcePath = "sounds/" + resourceName + extension;
-            byte[] data = Vape.readResource(resourcePath);
+            byte[] data = MiukiClient.readResource(resourcePath);
             if (data == null) continue;
             return data;
         }
@@ -47,7 +47,7 @@ public class SoundClip {
                 this.clip.open(audioStream);
             }
             catch (Exception error) {
-                Vape.logThrowable(error);
+                MiukiClient.logThrowable(error);
             }
         }
         if (this.clip == null) {

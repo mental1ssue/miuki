@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.click.ClickButton;
 import miuki.su.click.ClickEngine;
 import miuki.su.event.EventHandler;
@@ -48,7 +48,7 @@ extends ClickerMod {
 
     @Override
     public boolean shouldSimulateBlockHit(ClickEngine clickEngine, EntityPlayerSP player) {
-        Animations animations = Vape.INSTANCE.getModManager().getMod(Animations.class);
+        Animations animations = MiukiClient.INSTANCE.getModManager().getMod(Animations.class);
         if (Packet.A()) {
             boolean animationsEnabled = animations.shouldBlock();
             GuiComponent.setLegacyComponentState(new GuiComponent[2]);
@@ -90,7 +90,7 @@ extends ClickerMod {
 
     @Override
     public boolean isHitSelectActive() {
-        HitSelect hitSelect = Vape.INSTANCE.getModManager().getMod(HitSelect.class);
+        HitSelect hitSelect = MiukiClient.INSTANCE.getModManager().getMod(HitSelect.class);
         if (hitSelect == null) {
             return false;
         }

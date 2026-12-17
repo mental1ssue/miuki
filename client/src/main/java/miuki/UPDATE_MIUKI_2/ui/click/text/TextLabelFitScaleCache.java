@@ -1,6 +1,6 @@
 package miuki.su.ui.click.text;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.text.TextLabelFitSpec;
 import miuki.su.ui.font.SmoothFontRenderer;
 import java.math.BigDecimal;
@@ -17,7 +17,7 @@ public class TextLabelFitScaleCache {
         }
         double fittedScale = fitSpec.getMaxScale();
         while (fittedScale >= fitSpec.getMinScale() && fittedScale <= fitSpec.getMaxScale()) {
-            SmoothFontRenderer fontRenderer = fitSpec.isBold() ? Vape.INSTANCE.getFontManager().W(fittedScale, false) : Vape.INSTANCE.getFontManager().E(fittedScale, false);
+            SmoothFontRenderer fontRenderer = fitSpec.isBold() ? MiukiClient.INSTANCE.getFontManager().W(fittedScale, false) : MiukiClient.INSTANCE.getFontManager().E(fittedScale, false);
             if (!(fontRenderer.N(fitSpec.getText()) > fitSpec.getMaxWidth())) break;
             fittedScale = new BigDecimal(fittedScale).subtract(BigDecimal.valueOf(fitSpec.getScaleIncrement())).setScale(1, 4).doubleValue();
         }

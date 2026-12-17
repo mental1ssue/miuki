@@ -1,6 +1,6 @@
 package miuki.su.module.macro;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
 import miuki.su.event.impl.EventKeyPress;
@@ -45,7 +45,7 @@ implements EventListener {
     public void onMouseButton(EventMouseButton event) {
         if (event.getButtonState()) {
             int binding = -100 + event.getButton();
-            List<Macro> macros = Vape.INSTANCE.getMacrosManager().getMacros(binding);
+            List<Macro> macros = MiukiClient.INSTANCE.getMacrosManager().getMacros(binding);
             for (Macro macro : macros) {
                 if (macro.activateIfMatched(binding) && this.startMacro(macro)) {
                     break;
@@ -66,7 +66,7 @@ implements EventListener {
             return;
         }
         int binding = event.getKey();
-        List<Macro> macros = Vape.INSTANCE.getMacrosManager().getMacros(binding);
+        List<Macro> macros = MiukiClient.INSTANCE.getMacrosManager().getMacros(binding);
         for (Macro macro : macros) {
             if (macro.activateIfMatched(binding) && this.startMacro(macro)) {
                 break;

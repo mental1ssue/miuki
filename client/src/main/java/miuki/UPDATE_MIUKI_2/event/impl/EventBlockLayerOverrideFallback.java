@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 
@@ -16,7 +16,7 @@ extends Event {
 
     @Override
     public boolean fire() {
-        if (!Vape.INSTANCE.isEnabled()) {
+        if (!MiukiClient.INSTANCE.isEnabled()) {
             this.setCancelled(true);
         }
         return super.fire();

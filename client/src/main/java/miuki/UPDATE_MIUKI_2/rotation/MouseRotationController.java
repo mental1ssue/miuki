@@ -1,6 +1,6 @@
 package miuki.su.rotation;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventPostRenderTick;
 import miuki.su.event.impl.EventPreEntityRendererMouseUpdate;
 import miuki.su.event.impl.EventPreRenderTick;
@@ -201,7 +201,7 @@ public abstract class MouseRotationController {
         float pitchDelta = (float)pitchSteps * mouseScale;
         int pitchDirection = -1;
         if (freecam == null) {
-            freecam = Vape.INSTANCE.getModManager().getMod(Freecam.class);
+            freecam = MiukiClient.INSTANCE.getModManager().getMod(Freecam.class);
         }
         if ((freecam == null || !freecam.isEnabled()) && screen.isNull()) {
             this.applyMouseDelta(yawDelta, pitchDelta * (float)pitchDirection);

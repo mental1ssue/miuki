@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.unmap.ImageParser;
 import miuki.su.unmap.ImageParser$Format;
 import miuki.su.utils.render.GlImageTexture;
@@ -152,7 +152,7 @@ public class TextureAtlas {
             ImageIO.write((RenderedImage)this.image, "PNG", file);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 
@@ -188,7 +188,7 @@ public class TextureAtlas {
             this.uploadTexture();
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

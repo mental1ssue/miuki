@@ -3,7 +3,7 @@ package miuki.su.config;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiHttpClient;
 import miuki.su.module.Mod;
 import miuki.su.unmap.Bendable;
@@ -71,11 +71,11 @@ implements Comparable<Profile> {
 
     public JsonObject serializeCurrentData(boolean forPublication) {
         JsonObject serializedData = new JsonObject();
-        serializedData.add("modules", (JsonElement)Vape.INSTANCE.getModManager().toJson(forPublication));
-        serializedData.add("favorites", (JsonElement)Vape.INSTANCE.getModuleProfileMetadataCodec().toJson());
-        serializedData.add("values", (JsonElement)Vape.INSTANCE.getValueManager().toJson());
-        serializedData.add("macros", (JsonElement)Vape.INSTANCE.getMacrosManager().toJson());
-        serializedData.add("search", (JsonElement)Vape.INSTANCE.getSearch().toJson());
+        serializedData.add("modules", (JsonElement)MiukiClient.INSTANCE.getModManager().toJson(forPublication));
+        serializedData.add("favorites", (JsonElement)MiukiClient.INSTANCE.getModuleProfileMetadataCodec().toJson());
+        serializedData.add("values", (JsonElement)MiukiClient.INSTANCE.getValueManager().toJson());
+        serializedData.add("macros", (JsonElement)MiukiClient.INSTANCE.getMacrosManager().toJson());
+        serializedData.add("search", (JsonElement)MiukiClient.INSTANCE.getSearch().toJson());
         serializedData.add("frames", (JsonElement)miuki.su.module.none.ClientSettings.INSTANCE.serializeFrameStates());
         return serializedData;
     }
@@ -127,7 +127,7 @@ implements Comparable<Profile> {
             this.clientVersion = "4.21";
         }
         object.addProperty("name", this.name.length() > 48 ? this.name.substring(0, 47) : this.name);
-        object.addProperty(useRemoteFormat ? "vapeVersion" : "version", this.clientVersion);
+        object.addProperty(useRemoteFormat ? "clientVersion" : "version", this.clientVersion);
         this.data.add("keybinds", (JsonElement)this.serializeBoundInputs());
         this.data.addProperty("sortOrder", (Number)this.getCurrentSortIndex());
         object.add("data", (JsonElement)this.data);
@@ -140,7 +140,7 @@ implements Comparable<Profile> {
     }
 
     public List<Mod> getEnabledModules() {
-        return Vape.INSTANCE.getModManager().getProfileModules(this.enabledModuleStates);
+        return MiukiClient.INSTANCE.getModManager().getProfileModules(this.enabledModuleStates);
     }
 
     public void setUseCount(int useCount) {
@@ -154,7 +154,7 @@ implements Comparable<Profile> {
 
     @Override
     public boolean isActive() {
-        return Vape.INSTANCE.getProfilesManager().getActiveProfile().equals(this);
+        return MiukiClient.INSTANCE.getProfilesManager().getActiveProfile().equals(this);
     }
 
     private void updateTimestamp() {
@@ -171,7 +171,7 @@ implements Comparable<Profile> {
     }
 
     public void applyEnabledModuleStates() {
-        Vape.INSTANCE.getModManager().applyProfileModuleStates(this);
+        MiukiClient.INSTANCE.getModManager().applyProfileModuleStates(this);
     }
 
     public long getUpdatedAt() {
@@ -192,36 +192,36 @@ implements Comparable<Profile> {
 
     public void loadData(boolean applyModuleStates) {
         JsonArray array;
-        if (applyModuleStates && Vape.INSTANCE.getPublicProfileSettings().autoLoadModuleStates.getEffectiveValue().booleanValue()) {
-            Vape.INSTANCE.getModManager().disableNonHudModules();
+        if (applyModuleStates && MiukiClient.INSTANCE.getPublicProfileSettings().autoLoadModuleStates.getEffectiveValue().booleanValue()) {
+            MiukiClient.INSTANCE.getModManager().disableNonHudModules();
         }
         if (this.data.get("values") != null && !this.data.get("values").isJsonNull()) {
-            Vape.INSTANCE.getValueManager().loadJson(this.data.get("values").getAsJsonArray());
+            MiukiClient.INSTANCE.getValueManager().loadJson(this.data.get("values").getAsJsonArray());
         }
         if (this.data.get("modules") != null && !this.data.get("modules").isJsonNull()) {
-            Vape.INSTANCE.getModManager().loadJson(this.data.get("modules").getAsJsonArray());
+            MiukiClient.INSTANCE.getModManager().loadJson(this.data.get("modules").getAsJsonArray());
         }
         if (this.data.get("favorites") != null && !this.data.get("favorites").isJsonNull()) {
-            Vape.INSTANCE.getModuleProfileMetadataCodec().loadJson(this.data.get("favorites").getAsJsonObject());
+            MiukiClient.INSTANCE.getModuleProfileMetadataCodec().loadJson(this.data.get("favorites").getAsJsonObject());
         }
         if (this.data.get("macros") != null && !this.data.get("macros").isJsonNull()) {
-            Vape.INSTANCE.getMacrosManager().loadJson(this.data.get("macros").getAsJsonArray());
+            MiukiClient.INSTANCE.getMacrosManager().loadJson(this.data.get("macros").getAsJsonArray());
         }
         if (this.data.get("search") != null && !this.data.get("search").isJsonNull()) {
             array = this.data.get("search").getAsJsonArray();
-            Vape.INSTANCE.getSearch().loadJson(array);
+            MiukiClient.INSTANCE.getSearch().loadJson(array);
         }
-        if (applyModuleStates && Vape.INSTANCE.getPublicProfileSettings().autoLoadModuleStates.getEffectiveValue().booleanValue()) {
+        if (applyModuleStates && MiukiClient.INSTANCE.getPublicProfileSettings().autoLoadModuleStates.getEffectiveValue().booleanValue()) {
             this.applyEnabledModuleStates();
         }
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             if (!mod.isEnabled()) continue;
             mod.syncSubModuleStates(true, true);
         }
-        Vape.INSTANCE.getModManager().disableHiddenModules();
+        MiukiClient.INSTANCE.getModManager().disableHiddenModules();
         miuki.su.module.none.ClientSettings.refreshModuleCategoryHeaders();
         miuki.su.module.none.ClientSettings.closeListDropdowns();
-        if (this.data.get("frames") != null && !this.data.get("frames").isJsonNull() && Vape.INSTANCE.getPublicProfileSettings().framePositionsPerProfile.getEffectiveValue().booleanValue()) {
+        if (this.data.get("frames") != null && !this.data.get("frames").isJsonNull() && MiukiClient.INSTANCE.getPublicProfileSettings().framePositionsPerProfile.getEffectiveValue().booleanValue()) {
             array = this.data.get("frames").getAsJsonArray();
             JsonArray frameGroups = new JsonArray();
             frameGroups.add((JsonElement)array);
@@ -259,7 +259,7 @@ implements Comparable<Profile> {
 
     @Override
     public void onBindActivated() {
-        Vape.INSTANCE.getProfilesManager().switchProfile(this);
+        MiukiClient.INSTANCE.getProfilesManager().switchProfile(this);
     }
 
     public int compareSortOrder(@NotNull Profile profile) {
@@ -298,7 +298,7 @@ implements Comparable<Profile> {
     }
 
     public int getCurrentSortIndex() {
-        return Vape.INSTANCE.getProfilesManager().getProfiles().indexOf(this);
+        return MiukiClient.INSTANCE.getProfilesManager().getProfiles().indexOf(this);
     }
 
     public JsonObject getEnabledModuleStates() {
@@ -306,7 +306,7 @@ implements Comparable<Profile> {
     }
 
     public void applyLegitEnabledModuleStates() {
-        Vape.INSTANCE.getModManager().applyHudModuleStates(this.legitEnabledModuleStates);
+        MiukiClient.INSTANCE.getModManager().applyHudModuleStates(this.legitEnabledModuleStates);
     }
 
     private void parseData(JsonObject data) {
@@ -342,7 +342,7 @@ implements Comparable<Profile> {
     }
 
     private void captureLegitEnabledModuleStates() {
-        this.legitEnabledModuleStates = Vape.INSTANCE.getModManager().getEnabledHudModuleStates();
+        this.legitEnabledModuleStates = MiukiClient.INSTANCE.getModManager().getEnabledHudModuleStates();
     }
 
     public UUID getLocalId() {
@@ -355,7 +355,7 @@ implements Comparable<Profile> {
     }
 
     public void captureEnabledModuleStates() {
-        this.enabledModuleStates = Vape.INSTANCE.getModManager().getEnabledNonHudModuleStates();
+        this.enabledModuleStates = MiukiClient.INSTANCE.getModManager().getEnabledNonHudModuleStates();
     }
 
     public Profile(String name, String clientVersion) {
@@ -418,7 +418,7 @@ implements Comparable<Profile> {
         Long parsedUpdatedAt;
         JsonObject parsedData;
         Boolean legacyPublicFlag;
-        String vapeVersion;
+        String clientVersion;
         String profileId;
         String parsedName;
         String uuid = ConfigJsonUtils.getString(object, "uuid");
@@ -442,8 +442,8 @@ implements Comparable<Profile> {
         if (version != null) {
             this.clientVersion = version;
         }
-        if ((vapeVersion = ConfigJsonUtils.getString(object, "vapeVersion")) != null) {
-            this.clientVersion = vapeVersion;
+        if ((clientVersion = ConfigJsonUtils.getString(object, "clientVersion")) != null) {
+            this.clientVersion = clientVersion;
         }
         if ((legacyPublicFlag = ConfigJsonUtils.getBoolean(object, "version")) != null) {
             this.publicProfileFlag = legacyPublicFlag;

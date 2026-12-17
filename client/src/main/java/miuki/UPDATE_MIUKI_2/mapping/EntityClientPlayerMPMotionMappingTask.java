@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventMotion;
 import miuki.su.event.impl.EventPostMotion;
 import miuki.su.event.impl.EventPreMotion;
@@ -49,20 +49,20 @@ extends JavassistMappingTask {
 
     private void s() throws CannotCompileException, NotFoundException {
         String string;
-        this.J = Vape.INSTANCE.getMappings().q_.M;
-        this.q = Vape.INSTANCE.getMappings().RQ.n.getResolvedName();
-        this.M = Vape.INSTANCE.getMappings().RQ.n.getDescriptor();
-        String string2 = ForgeVersion.MC_1_16_5.d() ? Vape.INSTANCE.getMappings().Rr.jz.getResolvedName() : null;
-        this.y = Vape.INSTANCE.getMappings().Rr.jv.getResolvedName();
-        this.u = Vape.INSTANCE.getMappings().Rr.jT.getResolvedName();
-        this.b = Vape.INSTANCE.getMappings().Rr.U.getResolvedName();
+        this.J = MiukiClient.INSTANCE.getMappings().q_.M;
+        this.q = MiukiClient.INSTANCE.getMappings().RQ.n.getResolvedName();
+        this.M = MiukiClient.INSTANCE.getMappings().RQ.n.getDescriptor();
+        String string2 = ForgeVersion.MC_1_16_5.d() ? MiukiClient.INSTANCE.getMappings().Rr.jz.getResolvedName() : null;
+        this.y = MiukiClient.INSTANCE.getMappings().Rr.jv.getResolvedName();
+        this.u = MiukiClient.INSTANCE.getMappings().Rr.jT.getResolvedName();
+        this.b = MiukiClient.INSTANCE.getMappings().Rr.U.getResolvedName();
         this.p = this.i(MappedClasses.uk);
         String string3 = EventMotion.class.getName();
         CtBehavior ctBehavior = this.F(this.J);
         this.c(this.J, EventPreMotion.class, "$0");
         this.k(this.J, EventPostMotion.class, "$0");
-        boolean bl = Vape.INSTANCE.isForgeAbsent();
-        if (bl && NativeBridge.gc(string = "aaa") == null || ForgeVersion.MC_1_7_10.L() && Vape.INSTANCE.isVanillaMinecraftPresent()) {
+        boolean bl = MiukiClient.INSTANCE.isForgeAbsent();
+        if (bl && NativeBridge.gc(string = "aaa") == null || ForgeVersion.MC_1_7_10.L() && MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
             bl = false;
         }
         boolean bl2 = bl;

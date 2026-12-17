@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.Profile;
@@ -55,11 +55,11 @@ extends GlyphIconComponent {
 
     private static void handleProfileResponse(PublicProfilesFrame profilesFrame, ApiResponse response, Throwable error) {
         if (error != null) {
-            Vape.logThrowable(error);
+            MiukiClient.logThrowable(error);
             return;
         }
         if (!response.isSuccessful()) {
-            Vape.debugLog("Failed to load public profile data: " + response.getError());
+            MiukiClient.debugLog("Failed to load public profile data: " + response.getError());
             return;
         }
         if (response.getData() == null) {

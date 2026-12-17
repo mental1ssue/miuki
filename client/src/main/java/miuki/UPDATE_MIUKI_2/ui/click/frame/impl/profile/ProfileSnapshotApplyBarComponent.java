@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.config.ProfileSnapshot;
 import miuki.su.module.none.ClientSettings;
@@ -73,7 +73,7 @@ extends FlowLayoutComponent {
             if (resetAction) {
                 ConfirmationDialogComponent.showStandard(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), "Are you sure you want to reset all settings?", "Reset", "reset_circle", () -> this.handleResetConfirmed(profileSnapshotFrame));
             } else {
-                Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfileOrNull();
+                Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfileOrNull();
                 Profile snapshotProfile = this.getSnapshot().getProfile();
                 profile.captureCurrentState();
                 if (snapshotProfile != null && snapshotProfile.equals(profile)) {

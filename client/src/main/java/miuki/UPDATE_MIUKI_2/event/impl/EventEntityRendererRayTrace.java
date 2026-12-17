@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.mapping.MappedClasses;
@@ -36,10 +36,10 @@ extends Event {
     @Override
     public boolean fire() {
         if (mouseDelayFix == null) {
-            mouseDelayFix = Vape.INSTANCE.getModManager().getMod(MouseDelayFix.class);
-            scaffold = Vape.INSTANCE.getModManager().getMod(Scaffold.class);
-            clutch = Vape.INSTANCE.getModManager().getMod(Clutch.class);
-            blockIn = Vape.INSTANCE.getModManager().getMod(BlockIn.class);
+            mouseDelayFix = MiukiClient.INSTANCE.getModManager().getMod(MouseDelayFix.class);
+            scaffold = MiukiClient.INSTANCE.getModManager().getMod(Scaffold.class);
+            clutch = MiukiClient.INSTANCE.getModManager().getMod(Clutch.class);
+            blockIn = MiukiClient.INSTANCE.getModManager().getMod(BlockIn.class);
         }
         if (!mouseDelayFix.boolean_r() && !scaffold.boolean_r()) {
             if (!blockIn.boolean_r()) {
@@ -52,7 +52,7 @@ extends Event {
     }
 
     public Object getVec() {
-        return Vape.INSTANCE.getMappingsMapperCompat().Rr.jL.invokeNativeBridge(this.entityHandle, Float.valueOf(this.partialTicks));
+        return MiukiClient.INSTANCE.getMappingsMapperCompat().Rr.jL.invokeNativeBridge(this.entityHandle, Float.valueOf(this.partialTicks));
     }
 
 

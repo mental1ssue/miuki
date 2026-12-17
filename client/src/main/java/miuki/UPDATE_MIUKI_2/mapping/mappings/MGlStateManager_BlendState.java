@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -23,7 +23,7 @@ extends Mapping {
     private MGlStateManager_BlendState(int initializationState) {
         super(MappedClasses.Yk);
         if (initializationState != 0) {
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 this.blendEnabledStateField = this.J("blend", true, MappedClasses.U);
             } else if (ForgeVersion.MC_1_20_6.d()) {
                 this.blendEnabledStateField = this.fieldBuilder("mode", MappedClasses.U).buildField();
@@ -32,7 +32,7 @@ extends Mapping {
             }
             return;
         }
-        if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+        if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
             this.blendEnabledStateField = this.fieldBuilder("mode", MappedClasses.U).buildField();
         }
         this.blendEnabledStateField = this.J("field_179213_a", Wrapper.isNativeAvailable, MappedClasses.U);

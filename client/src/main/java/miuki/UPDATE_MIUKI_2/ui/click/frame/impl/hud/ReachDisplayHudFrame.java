@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.render.hud.ReachDisplayHudModule;
 import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
 import miuki.su.ui.font.SmoothFontRenderer;
@@ -18,7 +18,7 @@ extends HudModuleConfigFrameBase {
 
     @Override
     public void renderHudContent() {
-        SmoothFontRenderer smoothFontRenderer = Vape.INSTANCE.getFontManager().K(1.0, true);
+        SmoothFontRenderer smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().K(1.0, true);
         String distanceText = this.distanceFormat.format(this.reachDisplay.getLastReach());
         if (this.reachDisplay.getLastReach() == 0.0f) {
             distanceText = "0.00";

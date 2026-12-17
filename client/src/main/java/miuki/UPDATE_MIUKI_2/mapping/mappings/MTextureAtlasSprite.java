@@ -109,7 +109,7 @@ extends Mapping {
             String string9 = "x";
             MTextureAtlasSprite mTextureAtlasSprite9 = this;
             this.secondaryPositionField = this.J(string9, bl9, clazz9);
-            Class clazz10 = MappedClasses.V4;
+            Class clazz10 = MappedClasses.SPRITE_CONTENTS;
             boolean bl10 = true;
             String string10 = "contents";
             MTextureAtlasSprite mTextureAtlasSprite10 = this;

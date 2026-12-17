@@ -1,6 +1,6 @@
 package miuki.su.movement;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
 import miuki.su.event.EventPriority;
@@ -67,7 +67,7 @@ implements EventListener {
                 this.activeTask.applyMovementInput(eventPreTick);
             }
             catch (NullPointerException nullPointerException) {
-                Vape.logThrowable(nullPointerException);
+                MiukiClient.logThrowable(nullPointerException);
             }
         }
     }

@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
 import miuki.su.event.impl.EventMove;
@@ -87,7 +87,7 @@ extends Mod {
 
     @Override
     public void onEnable() {
-        Vape.INSTANCE.getClientSettings().onModuleChanged(this);
+        MiukiClient.INSTANCE.getClientSettings().onModuleChanged(this);
         this.moveSpeed = this.defaultSpeed();
         this.lastHorizontalDistance = 0.0;
         this.stage = 2;

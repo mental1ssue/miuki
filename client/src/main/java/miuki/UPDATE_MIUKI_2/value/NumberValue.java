@@ -1,6 +1,6 @@
 package miuki.su.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.MathUtil;
 import miuki.su.value.ColorValue;
 import miuki.su.value.Value;
@@ -146,7 +146,7 @@ extends Value<Double, NumberValue> {
             decimalFormat = new DecimalFormat(this.formatPattern);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             decimalFormat = new DecimalFormat(DEFAULT_FORMAT_PATTERN);
         }
         decimalFormat.setMinimumIntegerDigits(1);

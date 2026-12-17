@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
@@ -44,20 +44,20 @@ extends Event {
     @Override
     public boolean fire() {
         try {
-            if (Vape.INSTANCE.isTickActionPending()) {
+            if (MiukiClient.INSTANCE.isTickActionPending()) {
                 miuki.su.module.none.ClientSettings.INSTANCE.openGui();
-                Vape.INSTANCE.setPendingTickAction(false);
+                MiukiClient.INSTANCE.setPendingTickAction(false);
             }
             if (Minecraft.theWorld().isNotNull()) {
                 ClientSettings.pendingSanityReset = true;
             }
             if ((KeyboardInput.isKeyDown(163) || KeyboardInput.isKeyDown(162) || KeyboardInput.isKeyDown(161)) && KeyboardInput.isKeyDown(36) && this instanceof EventPostTick && Minecraft.currentScreen().isNull()) {
-                Vape.INSTANCE.getModManager().getMod(miuki.su.module.none.ClientSettings.class).toggle();
+                MiukiClient.INSTANCE.getModManager().getMod(miuki.su.module.none.ClientSettings.class).toggle();
             }
             ShaderProgram.setCurrentProgramId(-1);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
         return super.fire();
     }

@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.SleepUtil;
 import miuki.su.utils.render.RemoteImageTextureCache;
 import miuki.su.utils.render.RemoteImageTextureManager;
@@ -11,7 +11,7 @@ extends Thread {
 
     @Override
     public void run() {
-        while (!Vape.INSTANCE.isEnabled()) {
+        while (!MiukiClient.INSTANCE.isEnabled()) {
             SleepUtil.sleep(50L);
             for (Integer imageSize : RemoteImageTextureManager.getCaches(this.manager).keySet()) {
                 ((RemoteImageTextureCache)RemoteImageTextureManager.getCaches(this.manager).get(imageSize)).processPendingDownloads();

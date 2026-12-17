@@ -1,6 +1,6 @@
 package miuki.su.wrapper;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiComponent;
 import java.util.HashMap;
 import java.util.Map;
@@ -12,7 +12,7 @@ public class Wrapper {
     private static GuiComponent[] obfuscationState;
     public static boolean isNativeAvailable;
     protected Object I;
-    public static Vape vapeInstance;
+    public static MiukiClient vapeInstance;
 
     public String toString() {
         if (this.I == null) {
@@ -50,7 +50,7 @@ public class Wrapper {
     static {
         Wrapper.setObfuscationState(null);
         nullInstanceText = "Null instance";
-        vapeInstance = Vape.INSTANCE;
+        vapeInstance = MiukiClient.INSTANCE;
         isNativeAvailable = vapeInstance.isForgeAbsent();
         nativeDisabled = false;
         wrapperIdCache = new HashMap<String, Integer>();

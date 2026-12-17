@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.PublicProfileSortMode;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.component.PanelComponent;
@@ -103,7 +103,7 @@ extends PanelComponent {
                 Thread.sleep(200L);
             }
             catch (InterruptedException interruptedException) {
-                Vape.logThrowable(interruptedException);
+                MiukiClient.logThrowable(interruptedException);
             }
             String string2 = this.tokenSelector.getInput().getText().trim();
             if (string2.equalsIgnoreCase(initialQuery)) {
@@ -115,7 +115,7 @@ extends PanelComponent {
                 this.searchCallback.run();
             }
             catch (Throwable throwable) {
-                Vape.logThrowable(throwable);
+                MiukiClient.logThrowable(throwable);
             }
             searchPending.set(false);
             return;
@@ -136,7 +136,7 @@ extends PanelComponent {
         boolean bl;
         String string = this.tokenSelector.getInput().getText().trim();
         boolean bl2 = bl = !string.isEmpty();
-        List<String> arrayList = !bl ? new ArrayList<String>(Vape.INSTANCE.getPublicProfileManager().getTags()) : ((listValueSuggestionProvider = this.tokenSelector.getInput().getSuggestionProvider()) != null ? listValueSuggestionProvider.getSuggestions() : new ArrayList<String>());
+        List<String> arrayList = !bl ? new ArrayList<String>(MiukiClient.INSTANCE.getPublicProfileManager().getTags()) : ((listValueSuggestionProvider = this.tokenSelector.getInput().getSuggestionProvider()) != null ? listValueSuggestionProvider.getSuggestions() : new ArrayList<String>());
         this.suggestionsPanel.removeMarkedChildren();
         double d = 0.0;
         for (String string2 : arrayList) {

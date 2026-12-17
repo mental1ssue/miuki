@@ -1,6 +1,6 @@
 package miuki.su.module.utility;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
 import miuki.su.event.impl.EventClickMouse;
@@ -95,7 +95,7 @@ implements InventoryActionModule {
         for (int slot = 9; slot <= 45; ++slot) {
             ItemMappingEntry itemMappingEntry;
             ItemStack itemStack = localPlayer.F$src$Lgg_vape_wrapper_impl_Container_$152y6lm().getSlot(slot).getStack();
-            if (itemStack.isNull() || (itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack)) == null || !itemMappingEntry.getResourceKey().toLowerCase().contains("totem_of_undying")) continue;
+            if (itemStack.isNull() || (itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack)) == null || !itemMappingEntry.getResourceKey().toLowerCase().contains("totem_of_undying")) continue;
             count += itemStack.t();
         }
         return count;
@@ -252,7 +252,7 @@ implements InventoryActionModule {
                 this.blockMovementKeys(eventPrePlayerTick.getGameSettings());
             }
         }
-        if (Vape.INSTANCE.getModManager().isOtherInventoryActionActive(AutoTotem.class) || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+        if (MiukiClient.INSTANCE.getModManager().isOtherInventoryActionActive(AutoTotem.class) || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             this.clickQueue.clear();
             return;
         }
@@ -302,7 +302,7 @@ implements InventoryActionModule {
             return;
         }
         ItemStack itemStack = localPlayer.F$src$Lgg_vape_wrapper_impl_Container_$152y6lm().getSlot(45).getStack();
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         if (itemMappingEntry != null && itemMappingEntry.getResourceKey().toLowerCase().contains("totem_of_undying")) {
             if (this.inventoryOpen && this.clickQueue.isEmpty()) {
                 this.closePending = true;
@@ -372,7 +372,7 @@ implements InventoryActionModule {
         for (int slot = 9; slot < 45; ++slot) {
             ItemMappingEntry itemMappingEntry;
             ItemStack itemStack = localPlayer.F$src$Lgg_vape_wrapper_impl_Container_$152y6lm().getSlot(slot).getStack();
-            if (itemStack.isNull() || (itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack)) == null || !itemMappingEntry.getResourceKey().toLowerCase().contains("totem_of_undying")) continue;
+            if (itemStack.isNull() || (itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack)) == null || !itemMappingEntry.getResourceKey().toLowerCase().contains("totem_of_undying")) continue;
             if (!this.randomSlot.getEffectiveValue().booleanValue()) {
                 return slot;
             }
@@ -415,7 +415,7 @@ implements InventoryActionModule {
 
     private boolean isSilentOpenBlocked() {
         if (freecam == null) {
-            freecam = Vape.INSTANCE.getModManager().getMod(Freecam.class);
+            freecam = MiukiClient.INSTANCE.getModManager().getMod(Freecam.class);
         }
         return freecam != null && freecam.isEnabled() || this.rotationClaim.isBlockedFor(this) && !this.rotationClaim.acquire(this, true);
     }

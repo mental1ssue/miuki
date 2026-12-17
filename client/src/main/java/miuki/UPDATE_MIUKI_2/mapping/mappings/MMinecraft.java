@@ -1,7 +1,7 @@
 package miuki.su.mapping.mappings;
 
 import com.google.common.util.concurrent.ListenableFuture;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.matcher.MethodNodeMatcher;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
@@ -485,7 +485,7 @@ extends Mapping {
             String string = "thePlayer";
             MMinecraft mMinecraft = this;
             this.I = mMinecraft.J(string, bl, clazz);
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 Class clazz2 = MappedClasses.uQ;
                 boolean bl2 = true;
                 String string2 = "fontRendererObj";

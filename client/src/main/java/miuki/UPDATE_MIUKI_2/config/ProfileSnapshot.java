@@ -3,7 +3,7 @@ package miuki.su.config;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiHttpClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.config.Profile;
@@ -94,7 +94,7 @@ public class ProfileSnapshot {
                 moduleJsonByName.put(moduleName, moduleJson);
             }
         }
-        for (Mod module : Vape.INSTANCE.getModManager().getTopLevelModules()) {
+        for (Mod module : MiukiClient.INSTANCE.getModManager().getTopLevelModules()) {
             this.moduleSnapshots.add(new ProfileModuleSnapshot(this, module, moduleJsonByName.get(module.getName())));
         }
         this.moduleSnapshots.sort(new NameComparator());
@@ -119,10 +119,10 @@ public class ProfileSnapshot {
             : null;
         assert publicProfile.getShareInfo() != null;
         Profile localProfile = publicProfile.getShareInfo().getDerivedFrom() != null
-            ? Vape.INSTANCE.getProfilesManager().getProfileByOnlineId(publicProfile.getShareInfo().getDerivedFrom())
+            ? MiukiClient.INSTANCE.getProfilesManager().getProfileByOnlineId(publicProfile.getShareInfo().getDerivedFrom())
             : null;
         if (localProfile != null) {
-            if (localProfile.equals(Vape.INSTANCE.getProfilesManager().getActiveProfile())) {
+            if (localProfile.equals(MiukiClient.INSTANCE.getProfilesManager().getActiveProfile())) {
                 localProfile.captureCurrentState();
             }
             return localProfile.createSnapshot(true);

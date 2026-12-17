@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventBlockRenderColorOverride;
 import miuki.su.mapping.expr.EventBlockRenderColorOverrideExprEditor;
 import miuki.su.wrapper.impl.ForgeVersion;
@@ -20,7 +20,7 @@ extends JavassistMappingTask {
     public void transform() {
         MappingMethod mappingMethod;
         if (ForgeVersion.MC_1_8_9.d()) {
-            mappingMethod = Vape.INSTANCE.getMappings().CP.O;
+            mappingMethod = MiukiClient.INSTANCE.getMappings().CP.O;
             String string = EventBlockRenderColorOverride.class.getName();
             CtBehavior ctBehavior = this.F(mappingMethod);
             this.O(mappingMethod, EventBlockRenderColorOverride.class, "", "false");
@@ -28,11 +28,11 @@ extends JavassistMappingTask {
                 ctBehavior.instrument(new EventBlockRenderColorOverrideExprEditor(this, string));
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
-        if (ForgeVersion.MC_1_7_10.L() && Vape.INSTANCE.isForgeAbsent()) {
-            mappingMethod = Vape.INSTANCE.getMappings().CP.r;
+        if (ForgeVersion.MC_1_7_10.L() && MiukiClient.INSTANCE.isForgeAbsent()) {
+            mappingMethod = MiukiClient.INSTANCE.getMappings().CP.r;
             this.c(mappingMethod, EventPreRenderEntityForgeCallback.class, "$1, $2, $3, $4");
         }
     }

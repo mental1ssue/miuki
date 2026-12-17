@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.LegacyRenderStringEventRender3DCallback;
 import miuki.su.mapping.MappedClasses;
@@ -19,13 +19,13 @@ extends JavassistMappingTask {
     @Override
     public void transform() {
         LegacyRenderStringHookMappingTask.p(LegacyRenderStringEventRender3DCallback.class);
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().C5.A;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().C5.A;
         CtBehavior ctBehavior = this.F(mappingMethod);
         try {
             ctBehavior.insertBefore("{" + LegacyRenderStringEventRender3DCallback.class.getName() + c);
         }
         catch (CannotCompileException cannotCompileException) {
-            Vape.logThrowable(cannotCompileException);
+            MiukiClient.logThrowable(cannotCompileException);
         }
     }
 }

@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.ui.OnlineFriendsFrame;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.Category;
@@ -69,7 +69,7 @@ extends ModuleCategoryFrame {
         }
 
         String normalizedQuery = StringUtils.y(query);
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             if (mod.getCategory().equals(Category.NONE)) {
                 continue;
             }
@@ -219,7 +219,7 @@ extends ModuleCategoryFrame {
         this.addDefaultMenuComponent(new ModuleCategoryNavigationButtonComponent("Utility", Category.UTILITY.getIconKey()));
         this.addDefaultMenuComponent(new ModuleCategoryNavigationButtonComponent("World", Category.WORLD.getIconKey()));
         this.addDefaultMenuComponent(new ModuleCategoryNavigationButtonComponent("Inventory", Category.INVENTORY.getIconKey()).Q(-1));
-        if (Vape.INSTANCE.isFeatureDisabled()) {
+        if (MiukiClient.INSTANCE.isFeatureDisabled()) {
             this.addDefaultMenuComponent(new ModuleCategoryNavigationButtonComponent("Other", "other").Q(1));
         }
         this.addDefaultMenuComponent(new SpacerComponent(1.0, 2.0));

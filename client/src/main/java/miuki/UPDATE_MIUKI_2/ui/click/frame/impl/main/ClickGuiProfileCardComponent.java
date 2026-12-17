@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.main;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.ui.click.GuiMouseEvent;
 import miuki.su.ui.click.MouseButton;
@@ -66,7 +66,7 @@ extends InteractiveComponent {
                 return;
             }
             if (this.profile != null) {
-                Vape.INSTANCE.getProfilesManager().switchProfile(this.profile);
+                MiukiClient.INSTANCE.getProfilesManager().switchProfile(this.profile);
                 this.getClickCooldown().setActive(true);
             }
         }

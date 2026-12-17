@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.config.Profile;
 import miuki.su.event.EventListeners;
@@ -49,12 +49,12 @@ extends EventKeyInputBase {
     public boolean fire() {
         int inputCode = -100 + this.getButton();
         if (this.getButtonState()) {
-            for (Profile profile : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+            for (Profile profile : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
                 if (!profile.activateIfMatched(inputCode)) continue;
                 return this.isCanceled();
             }
         }
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             if (mod.getBind().getBoundInputs().isEmpty()) continue;
             mod.getBind().handleInput(inputCode, this.getButtonState());
         }

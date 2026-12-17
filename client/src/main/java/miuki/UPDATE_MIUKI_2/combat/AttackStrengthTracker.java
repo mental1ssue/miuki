@@ -1,6 +1,6 @@
 package miuki.su.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
 import miuki.su.event.impl.EventEntityJoinWorld;
@@ -137,11 +137,11 @@ implements EventListener {
     }
 
     public boolean isHealthPredictionEnabled() {
-        return Vape.INSTANCE.getClientSettings().healthPrediction.getEffectiveValue();
+        return MiukiClient.INSTANCE.getClientSettings().healthPrediction.getEffectiveValue();
     }
 
     public boolean shouldEstimateFoodHealing() {
-        return Vape.INSTANCE.getClientSettings().estimateFoodHealing.getEffectiveValue();
+        return MiukiClient.INSTANCE.getClientSettings().estimateFoodHealing.getEffectiveValue();
     }
 
     private static float calculateInstantHealthFromPotion(EntityPlayer player, ItemStack potionStack,
@@ -232,7 +232,7 @@ implements EventListener {
 
 
     public boolean shouldEstimateFallDamage() {
-        return Vape.INSTANCE.getClientSettings().estimateFallDamage.getEffectiveValue();
+        return MiukiClient.INSTANCE.getClientSettings().estimateFallDamage.getEffectiveValue();
     }
 }
 

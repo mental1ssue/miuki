@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.MappingMethod;
@@ -14,13 +14,13 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().glCommandEncoder.drawFromBuffersMethod;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().glCommandEncoder.drawFromBuffersMethod;
         CtBehavior ctBehavior = this.F(mappingMethod);
         try {
             ctBehavior.insertBefore("{" + RenderBatchFlushCallbackMarker.class.getName() + c);
         }
         catch (CannotCompileException cannotCompileException) {
-            Vape.logThrowable(cannotCompileException);
+            MiukiClient.logThrowable(cannotCompileException);
         }
     }
 

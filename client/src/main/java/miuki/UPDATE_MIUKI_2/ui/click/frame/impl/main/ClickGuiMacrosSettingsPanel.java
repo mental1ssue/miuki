@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.main;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.BindCaptureTask;
 import miuki.su.module.Macro;
 import miuki.su.ui.click.component.PanelComponent;
@@ -184,11 +184,11 @@ extends PanelComponent {
         jsonObject.remove("name");
         if (this.creatingNew) {
             Macro macro = Macro.create(string).loadJson(jsonObject);
-            Vape.INSTANCE.getMacrosManager().addMacro(macro);
+            MiukiClient.INSTANCE.getMacrosManager().addMacro(macro);
         } else {
             Macro macro = Macro.create(string).loadJson(jsonObject);
-            Vape.INSTANCE.getMacrosManager().removeMacro(this.macro);
-            Vape.INSTANCE.getMacrosManager().addMacro(macro);
+            MiukiClient.INSTANCE.getMacrosManager().removeMacro(this.macro);
+            MiukiClient.INSTANCE.getMacrosManager().addMacro(macro);
         }
         if (this.saveAction != null) {
             this.saveAction.run();

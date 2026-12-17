@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.config.Profile;
 import miuki.su.event.EventBus;
@@ -35,11 +35,11 @@ extends EventKeyInputBase {
             return handled;
         }
         if (this.getKey() > 0 && this.isDown() && Minecraft.currentScreen().getObject() == null) {
-            for (Profile profile : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+            for (Profile profile : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
                 if (!profile.activateIfMatched(this.getKey())) continue;
             }
         }
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             mod.u(this);
         }
         OnlineConnectionManager.INSTANCE.getSettings().handleKeyPress(this);

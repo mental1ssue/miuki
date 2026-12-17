@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventVisGraphComputeVisibility;
 import miuki.su.event.impl.EventVisGraphSetOpaqueCube;
 import miuki.su.mapping.EventInjectionSpec;
@@ -14,11 +14,11 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        MappingMethod computeVisibilityMethod = Vape.INSTANCE.getMappings().visGraph.computeVisibilityMethod;
+        MappingMethod computeVisibilityMethod = MiukiClient.INSTANCE.getMappings().visGraph.computeVisibilityMethod;
         EventInjectionSpec computeVisibilityInjection = new EventInjectionSpec(computeVisibilityMethod, EventVisGraphComputeVisibility.class);
         computeVisibilityInjection.setReturnExpression(VISIBILITY_RETURN_EXPRESSION);
         this.registerEventInjection(computeVisibilityInjection);
-        MappingMethod setOpaqueCubeMethod = Vape.INSTANCE.getMappings().visGraph.setOpaqueCubeMethod;
+        MappingMethod setOpaqueCubeMethod = MiukiClient.INSTANCE.getMappings().visGraph.setOpaqueCubeMethod;
         EventInjectionSpec setOpaqueCubeInjection = new EventInjectionSpec(setOpaqueCubeMethod, EventVisGraphSetOpaqueCube.class);
         setOpaqueCubeInjection.setInsertBefore(true);
         this.registerEventInjection(setOpaqueCubeInjection);

@@ -3,7 +3,7 @@ package miuki.su.module;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.event.EventBus;
 import miuki.su.event.EventListener;
@@ -169,7 +169,7 @@ EventListener {
         this.toggleNotification.setDefaultDuration(1500L);
         this.toggleNotification.withTitle("§f" + this.getName())
                 .withMessage(this.isEnabled() ? "§2Enabled" : "§cDisabled").reset();
-        Vape.INSTANCE.getNotificationManager().show(this.toggleNotification);
+        MiukiClient.INSTANCE.getNotificationManager().show(this.toggleNotification);
     }
 
     @Nullable
@@ -265,13 +265,13 @@ EventListener {
     public void setEnabled(boolean enabled, boolean bypassVisibilityCheck) {
         boolean stateChanged = this.enabled != enabled;
         if (!bypassVisibilityCheck && !this.isVisible() && this.category != Category.NONE && enabled) {
-            if (Vape.INSTANCE.getNotificationManager() != null) {
-                Vape.INSTANCE.getNotificationManager().show("Hidden Module", "Attempted to toggle " + this.getName() + "!", NotificationType.WARNING, 2500L);
+            if (MiukiClient.INSTANCE.getNotificationManager() != null) {
+                MiukiClient.INSTANCE.getNotificationManager().show("Hidden Module", "Attempted to toggle " + this.getName() + "!", NotificationType.WARNING, 2500L);
             }
             return;
         }
         if (enabled && this.isBlatantMod()) {
-            Vape.INSTANCE.getPrimaryMappingTaskSet().f();
+            MiukiClient.INSTANCE.getPrimaryMappingTaskSet().f();
         }
         if (!enabled) {
             this.onBeforeDisable();
@@ -290,7 +290,7 @@ EventListener {
         }
         this.syncSubModuleStates(enabled, bypassVisibilityCheck);
         if (stateChanged && this.category != Category.NONE) {
-            Vape.INSTANCE.saveAndStop();
+            MiukiClient.INSTANCE.saveAndStop();
         }
     }
 
@@ -328,9 +328,9 @@ EventListener {
 
     public void K(boolean bl) {
         if (bl) {
-            Vape.INSTANCE.getModuleProfileMetadataCodec().addModule(this);
+            MiukiClient.INSTANCE.getModuleProfileMetadataCodec().addModule(this);
         } else {
-            Vape.INSTANCE.getModuleProfileMetadataCodec().removeModule(this);
+            MiukiClient.INSTANCE.getModuleProfileMetadataCodec().removeModule(this);
         }
     }
 
@@ -462,7 +462,7 @@ EventListener {
     public void j() {
         if (!this.developmentWarningShown && this.Q()) {
             this.developmentWarningShown = true;
-            Vape.INSTANCE.getNotificationManager().show("Module in development", this.getName() + " is in development\n\nUse with caution and report issues to support", NotificationType.WARNING, 10000L);
+            MiukiClient.INSTANCE.getNotificationManager().show("Module in development", this.getName() + " is in development\n\nUse with caution and report issues to support", NotificationType.WARNING, 10000L);
         }
     }
 

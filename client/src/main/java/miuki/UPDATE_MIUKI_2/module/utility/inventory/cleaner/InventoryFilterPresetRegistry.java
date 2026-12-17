@@ -3,7 +3,7 @@ package miuki.su.module.utility.inventory.cleaner;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.module.utility.InventoryManager;
 
@@ -53,7 +53,7 @@ public class InventoryFilterPresetRegistry {
     }
 
     public void clearReferencesTo(SharedInventoryFilterPreset sharedInventoryFilterPreset) {
-        InventoryManager inventoryManager = Vape.INSTANCE.getModManager().getMod(InventoryManager.class);
+        InventoryManager inventoryManager = MiukiClient.INSTANCE.getModManager().getMod(InventoryManager.class);
         for (InventoryCleanerProfile inventoryCleanerProfile : inventoryManager.getProfileValue().getProfiles()) {
             for (ItemInventoryFilterRule itemInventoryFilterRule : inventoryCleanerProfile.getItemRules()) {
                 if (!sharedInventoryFilterPreset.equals(itemInventoryFilterRule.resolvePreset())) continue;

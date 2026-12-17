@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.target;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.frame.impl.target.TargetInfoStatStripComponent;
 import miuki.su.ui.font.SmoothFontRenderer;
 import miuki.su.utils.render.ImageRenderer;
@@ -30,7 +30,7 @@ extends TargetInfoStatStripComponent {
             bl = true;
         }
         ImageRenderer.drawImage(color, (float)this.G$src$D$1b2f02a() + 4.0f, (float)this.n() + 2.0f, "armor_header", 6.0f, 6.0f, false);
-        SmoothFontRenderer smoothFontRenderer = Vape.INSTANCE.getFontManager().K(0.9f, true);
+        SmoothFontRenderer smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().K(0.9f, true);
         smoothFontRenderer.d(string, (double)((float)this.G$src$D$1b2f02a()) + this.A() - smoothFontRenderer.N(string) - 5.0 + (bl ? 1.0 : 0.0), (float)this.n() + 1.0f, color);
     }
 }

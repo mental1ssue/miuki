@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventBlockModelRender;
 import miuki.su.mapping.EventInjectionSpec;
 import miuki.su.mapping.JavassistMappingTask;
@@ -15,7 +15,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        MappingMethod renderModelMethod = Vape.INSTANCE.getMappings().hE.renderModelMethod;
+        MappingMethod renderModelMethod = MiukiClient.INSTANCE.getMappings().hE.renderModelMethod;
         EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(renderModelMethod, EventBlockModelRender.class);
         eventInjectionSpec.setConstructorArguments("$0, $1, $2, $3, $4, $5, $6");
         eventInjectionSpec.setReturnExpression("$event.getResult()");

@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.helper.DescUtils;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
@@ -637,7 +637,7 @@ extends Mapping {
                 MEntityRenderer mEntityRenderer31 = this;
                 this.J = this.Y(string32, bl28, clazz36, classArray13);
             } else {
-                if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+                if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                     Class[] classArray14 = new Class[]{Float.TYPE, Long.TYPE};
                     Class<Void> clazz37 = Void.TYPE;
                     boolean bl29 = true;

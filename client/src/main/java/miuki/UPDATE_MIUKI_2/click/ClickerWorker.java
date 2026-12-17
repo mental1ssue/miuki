@@ -1,6 +1,6 @@
 package miuki.su.click;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.combat.ClickerMod;
 import miuki.su.utils.SleepUtil;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -47,7 +47,7 @@ implements Runnable {
             this.clickerModule.runClickCycle();
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

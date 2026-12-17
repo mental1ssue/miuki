@@ -2,7 +2,7 @@ package miuki.su.manager.client;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.ExternalFriend;
 import miuki.su.friend.Friend;
 import miuki.su.friend.FriendEntry;
@@ -105,10 +105,10 @@ public class FriendManager {
             ArrayList<FriendEntry> matches = this.getFriendsByName(name);
             if (matches.isEmpty()) {
                 this.addFriend(new Friend(name, name));
-                Vape.INSTANCE.getNotificationManager().showInfo("\u00a7aAdded\u00a7r " + name + " to friends", "", 2000L);
+                MiukiClient.INSTANCE.getNotificationManager().showInfo("\u00a7aAdded\u00a7r " + name + " to friends", "", 2000L);
             } else {
                 this.removeFriend(matches.get(0));
-                Vape.INSTANCE.getNotificationManager().showInfo("\u00a7cRemoved\u00a7r " + name + " from friends", "", 2000L);
+                MiukiClient.INSTANCE.getNotificationManager().showInfo("\u00a7cRemoved\u00a7r " + name + " from friends", "", 2000L);
             }
         }
     }

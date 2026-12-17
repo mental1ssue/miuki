@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Mod;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.render.hud.HudModule;
@@ -26,7 +26,7 @@ extends InsetFrameBase {
     public void refreshModules() {
         this.removeMarkedChildren();
         int moduleIndex = 0;
-        ArrayList<Mod> mods = Vape.INSTANCE.getModManager().getActiveModuleList();
+        ArrayList<Mod> mods = MiukiClient.INSTANCE.getModManager().getActiveModuleList();
         this.setVisible(true);
         for (Mod mod : mods) {
             if (!(mod instanceof HudModule)) continue;
@@ -106,7 +106,7 @@ extends InsetFrameBase {
     }
 
     private boolean hasFavoriteModule() {
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             HudModule hudModule;
             if (!(mod instanceof HudModule) || !(hudModule = (HudModule)mod).isFavorite()) continue;
             return true;

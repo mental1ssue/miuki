@@ -1,6 +1,6 @@
 package miuki.su.event.listener;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
 import miuki.su.event.EventPriority;
@@ -35,7 +35,7 @@ implements EventListener {
     public void onPostRenderTick(EventPostRenderTick eventPostRenderTick) {
         int errorCode;
         if (!this.errorReported && (errorCode = GL11.glGetError()) != 0) {
-            Vape.INSTANCE.getNotificationManager().show("GL Error " + errorCode, "Please contact support and report this error code", NotificationType.ALERT, 10000L);
+            MiukiClient.INSTANCE.getNotificationManager().show("GL Error " + errorCode, "Please contact support and report this error code", NotificationType.ALERT, 10000L);
             this.errorReported = true;
         }
     }

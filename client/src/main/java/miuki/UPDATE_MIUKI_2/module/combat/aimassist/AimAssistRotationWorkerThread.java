@@ -1,6 +1,6 @@
 package miuki.su.module.combat.aimassist;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 
 public class AimAssistRotationWorkerThread
 extends Thread {
@@ -12,7 +12,7 @@ extends Thread {
 
     @Override
     public void run() {
-        while (!Vape.INSTANCE.isEnabled()) {
+        while (!MiukiClient.INSTANCE.isEnabled()) {
             try {
                 Thread.sleep(1L);
                 if (!this.rotationModule.isEnabled() || !this.rotationModule.isSelectedSubModule()) continue;

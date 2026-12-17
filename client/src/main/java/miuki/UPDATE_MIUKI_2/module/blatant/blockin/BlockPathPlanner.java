@@ -1,6 +1,6 @@
 package miuki.su.module.blatant.blockin;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.blatant.blockin.AbstractBlockInMovementController;
@@ -202,7 +202,7 @@ public class BlockPathPlanner {
     }
 
     public void adjustMovementForRotation() {
-        ModeSelection modeSelection = (ModeSelection)Vape.INSTANCE.getClientSettings().movementCorrection.getValue();
+        ModeSelection modeSelection = (ModeSelection)MiukiClient.INSTANCE.getClientSettings().movementCorrection.getValue();
         if (modeSelection.equals(ClientSettings.NO_MOVEMENT_CORRECTION)) {
             return;
         }

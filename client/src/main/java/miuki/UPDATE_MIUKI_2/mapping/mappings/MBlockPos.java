@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingMethod;
@@ -99,7 +99,7 @@ extends Mapping {
             MBlockPos mBlockPos2 = this;
             this.T = this.Y(string2, bl2, clazz2, classArray2);
         }
-        if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+        if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
             Class[] classArray3 = new Class[]{};
             Class clazz3 = MappedClasses.lf;
             boolean bl3 = true;

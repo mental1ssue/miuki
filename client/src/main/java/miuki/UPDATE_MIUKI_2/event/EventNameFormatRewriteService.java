@@ -1,6 +1,6 @@
 package miuki.su.event;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventChat;
 import miuki.su.event.impl.EventChatMessageRender;
 import miuki.su.event.impl.EventEntityRenderState;
@@ -33,7 +33,7 @@ extends FriendAliasDisplayNameListener {
             this.rewriteLegacyStringComponents(component);
             return component;
         }
-        Vape.notifyNativeStackTrace();
+        MiukiClient.notifyNativeStackTrace();
         return component;
     }
 

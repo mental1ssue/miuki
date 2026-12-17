@@ -45,7 +45,7 @@ extends GuiComponent {
     public ClickGuiQuickActionsComponent() {
         this.v = new ArrayList<ClickGuiQuickActionActiveFrameIndicator>();
         this.setDisabledOverlayColor(ClickGuiQuickActionsComponent.J.i);
-        this.O = new ClickGuiQuickActionsOnlineSettingsButton(this, "vape_online", 0.75);
+        this.O = new ClickGuiQuickActionsOnlineSettingsButton(this, "miuki_online", 0.75);
         this.Q = new ClickGuiQuickActionsFrameButton(this, "newoverlays", 0.6);
         this.Q.addClickListener(new ClickGuiQuickActionsFrameToggleClickHandler(this));
         this.Q.w("Open overlays menu");

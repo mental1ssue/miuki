@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -31,7 +31,7 @@ extends Mapping {
             }
         }
         catch (Exception exception) {
-            Vape.debugLog("[FontManagerHook] Error getting FontSet for " + string + ": " + exception.getMessage());
+            MiukiClient.debugLog("[FontManagerHook] Error getting FontSet for " + string + ": " + exception.getMessage());
         }
         return this.x(object);
     }
@@ -44,7 +44,7 @@ extends Mapping {
         super(MappedClasses.lr);
         if (string != null) {
             if (MappedClasses.lr == null) {
-                Vape.debugLog("[FontManagerHook] FontManagerClass is null - not available on this version");
+                MiukiClient.debugLog("[FontManagerHook] FontManagerClass is null - not available on this version");
                 return;
             }
             Class<Map> clazz = Map.class;
@@ -93,7 +93,7 @@ extends Mapping {
             }
         }
         catch (Exception exception) {
-            Vape.debugLog("[FontManagerHook] Error getting default FontSet: " + exception.getMessage());
+            MiukiClient.debugLog("[FontManagerHook] Error getting default FontSet: " + exception.getMessage());
         }
         return this.x(object);
     }

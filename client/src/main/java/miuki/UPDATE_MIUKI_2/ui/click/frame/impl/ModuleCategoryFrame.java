@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
 import miuki.su.module.ModuleDisplayScope;
@@ -37,7 +37,7 @@ implements CollapsibleFrame {
     public void s$src$V$1a2f6mi() {
         this.HF = new ModuleCategoryFrameHeader(this, this.Hp.getIconKey(), this.HK);
         this.Y(this.HF);
-        ArrayList<Mod> arrayList = new ArrayList<Mod>(Vape.INSTANCE.getModManager().collectMods());
+        ArrayList<Mod> arrayList = new ArrayList<Mod>(MiukiClient.INSTANCE.getModManager().collectMods());
         Collections.sort(arrayList, new NameComparator());
         for (Mod mod : arrayList) {
             if (!mod.getCategory().equals(this.Hp) || mod.getModuleDisplayScope() == ModuleDisplayScope.STANDALONE_ONLY) continue;

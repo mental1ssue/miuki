@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
@@ -17,18 +17,18 @@ extends Event {
 
     @Override
     public boolean fire() {
-        if (ClientSettings.pendingSanityReset && Vape.INSTANCE.getClientSettings().sanityCheck.getEffectiveValue().booleanValue()) {
+        if (ClientSettings.pendingSanityReset && MiukiClient.INSTANCE.getClientSettings().sanityCheck.getEffectiveValue().booleanValue()) {
             ClientSettings.pendingSanityReset = false;
             boolean modulesDisabled = false;
             if (this.guiScreen.isInstance(MappedClasses.u5) || this.guiScreen.isInstance(MappedClasses.D6) || this.guiScreen.isInstance(MappedClasses.F_)) {
-                for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+                for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
                     if (mod instanceof HudModule || mod.getCategory() == Category.NONE || !mod.isEnabled()) continue;
                     mod.setEnabled(false);
                     modulesDisabled = true;
                 }
             }
             if (modulesDisabled) {
-                Vape.INSTANCE.getNotificationManager().showInfo("Sanity Check", "All modules have been disabled!", 5000L);
+                MiukiClient.INSTANCE.getNotificationManager().showInfo("Sanity Check", "All modules have been disabled!", 5000L);
             }
         }
         return super.fire();

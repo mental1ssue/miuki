@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.Event;
 import miuki.su.event.EventHandler;
@@ -123,7 +123,7 @@ extends Mod {
     private boolean isValidTarget(Entity entity) {
         if (this.shieldCheck.getEffectiveValue()) {
             boolean enforceShieldCheck = true;
-            HitSwap hitSwap = Vape.INSTANCE.getModManager().getMod(HitSwap.class);
+            HitSwap hitSwap = MiukiClient.INSTANCE.getModManager().getMod(HitSwap.class);
             if (hitSwap != null && hitSwap.isEnabled() && hitSwap.hasAlternateAxe()) {
                 enforceShieldCheck = false;
             }
@@ -168,7 +168,7 @@ extends Mod {
         if (!RotationUtil.u(Minecraft.thePlayer())) {
             return false;
         }
-        HitSwap hitSwap = Vape.INSTANCE.getModManager().getMod(HitSwap.class);
+        HitSwap hitSwap = MiukiClient.INSTANCE.getModManager().getMod(HitSwap.class);
         if (!hitSwap.isEnabled()) {
             ItemStack mainHandItem = Minecraft.thePlayer().i(EnumHand.mainHand());
             return mainHandItem.isNotNull() && mainHandItem.getItem().isInstance(MappedClasses.zx)

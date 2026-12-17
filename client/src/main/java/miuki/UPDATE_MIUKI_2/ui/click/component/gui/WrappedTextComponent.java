@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.gui;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.SimpleTextLabelComponent;
 import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
@@ -29,7 +29,7 @@ extends SimpleTextLabelComponent {
     }
 
     private void renderWrappedLines() {
-        SmoothFontRenderer fontRenderer = this.bold ? Vape.INSTANCE.getFontManager().W(this.fontScale, false) : Vape.INSTANCE.getFontManager().E(this.fontScale, false);
+        SmoothFontRenderer fontRenderer = this.bold ? MiukiClient.INSTANCE.getFontManager().W(this.fontScale, false) : MiukiClient.INSTANCE.getFontManager().E(this.fontScale, false);
         double currentY = this.n();
         for (String line : this.getWrappedLines()) {
             if (this.centered) {
@@ -47,7 +47,7 @@ extends SimpleTextLabelComponent {
 
     public List<String> getWrappedLines() {
         if (this.wrappedLines == null) {
-            SmoothFontRenderer fontRenderer = this.bold ? Vape.INSTANCE.getFontManager().W(this.fontScale, false) : Vape.INSTANCE.getFontManager().E(this.fontScale, false);
+            SmoothFontRenderer fontRenderer = this.bold ? MiukiClient.INSTANCE.getFontManager().W(this.fontScale, false) : MiukiClient.INSTANCE.getFontManager().E(this.fontScale, false);
             this.wrappedLines = this.wrapLines(Arrays.asList(this.text.split("\n")), fontRenderer);
         }
         return this.wrappedLines;

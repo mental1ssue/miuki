@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventMotion;
@@ -96,7 +96,7 @@ extends Mod {
     @EventHandler
     public void onTick(EventPrePlayerTick event) {
         if (!event.getPlayer().isInstance(MappedClasses.z5)
-                || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()
+                || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()
                 || Minecraft.currentScreen().isNotNull()) {
             return;
         }
@@ -428,7 +428,7 @@ extends Mod {
     @EventHandler
     public void onPlayerTick(EventPostPlayerTick event) {
         if (!event.getPlayer().isInstance(MappedClasses.z5)
-                || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+                || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             return;
         }
         this.manageInventory(event.getThePlayer());

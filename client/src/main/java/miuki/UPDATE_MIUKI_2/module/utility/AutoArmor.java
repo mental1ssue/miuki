@@ -1,6 +1,6 @@
 package miuki.su.module.utility;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
@@ -53,7 +53,7 @@ implements InventoryActionModule {
 
     @EventHandler
     public void onTick(EventPrePlayerTick event) {
-        if (Vape.INSTANCE.getModManager().isOtherInventoryActionActive(AutoArmor.class) || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+        if (MiukiClient.INSTANCE.getModManager().isOtherInventoryActionActive(AutoArmor.class) || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             this.clickQueue.clear();
             return;
         }
@@ -193,7 +193,7 @@ implements InventoryActionModule {
     }
 
     private int armorSlotFor(ItemStack itemStack) {
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         if (itemMappingEntry == null || itemMappingEntry.getResourceKey() == null) {
             return -1;
         }

@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory.cleaner.ui;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.utility.inventory.cleaner.EmptyInventoryFilterCondition;
 import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
@@ -259,11 +259,11 @@ extends Frame {
     }
 
     private void deletePresetConfirmed(InventoryFilterPreset inventoryFilterPreset, InventoryFilterRule inventoryFilterRule) {
-        Vape.INSTANCE.getInventoryFilterPresetRegistry().clearReferencesTo((SharedInventoryFilterPreset)inventoryFilterPreset);
+        MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().clearReferencesTo((SharedInventoryFilterPreset)inventoryFilterPreset);
         if (inventoryFilterRule instanceof SlotInventoryFilterRule) {
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().remove((SharedInventoryFilterPreset)inventoryFilterPreset);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().remove((SharedInventoryFilterPreset)inventoryFilterPreset);
         } else {
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets().remove((SharedInventoryFilterPreset)inventoryFilterPreset);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets().remove((SharedInventoryFilterPreset)inventoryFilterPreset);
         }
         this.closePopup();
     }
@@ -294,9 +294,9 @@ extends Frame {
         rule.setPreset(newSharedPreset);
         SharedInventoryFilterPreset previousSharedPreset = currentPreset instanceof SharedInventoryFilterPreset ? (SharedInventoryFilterPreset)currentPreset : null;
         if (slotRule) {
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().replace(previousSharedPreset, newSharedPreset);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().replace(previousSharedPreset, newSharedPreset);
         } else {
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets().replace(previousSharedPreset, newSharedPreset);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets().replace(previousSharedPreset, newSharedPreset);
         }
         this.closePopup();
     }

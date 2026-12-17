@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.helper.Local;
 import miuki.su.asm.transform.ClassTransformer;
 import miuki.su.event.impl.EventPostLocalPlayerTick;
@@ -15,7 +15,7 @@ extends ClassTransformer {
         if (ForgeVersion.MC_1_21_10.v()) {
             return;
         }
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().CC.z;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().CC.z;
         this.injectEventAtEntry(mappingMethod, EventPreLocalPlayerTick.class, new Local("this").setDescriptorClass(Object.class));
         this.injectEventAtExit(mappingMethod, EventPostLocalPlayerTick.class, new Local("this").setDescriptorClass(Object.class));
     }

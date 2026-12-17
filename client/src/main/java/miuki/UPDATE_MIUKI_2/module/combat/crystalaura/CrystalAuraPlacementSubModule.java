@@ -1,6 +1,6 @@
 package miuki.su.module.combat.crystalaura;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPacketReceive;
@@ -1234,7 +1234,7 @@ extends SubModule<CrystalAura> {
         this.rotationManager = RotationManager.INSTANCE;
         this.rotationClaim = SharedModuleControlClaims.rotation;
         this.mouseOverClaim = SharedModuleControlClaims.mouseOverUpdate;
-        this.friendManager = Vape.INSTANCE.getFriendManager();
+        this.friendManager = MiukiClient.INSTANCE.getFriendManager();
         this.delayTimer = new TimerUtil();
         this.crystalAura = (CrystalAura)parent;
         this.showTarget.addDependentValues(this.targetColor, this.attackColor);

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.Friend;
 import miuki.su.friend.FriendEntry;
 import miuki.su.friend.LocalOnlineFriend;
@@ -68,7 +68,7 @@ extends ClickGuiPageBase {
         this.searchResultsPanel.removeMarkedChildren();
         ClickGuiFriendsFriendActionComponent clickGuiFriendsFriendActionComponent = new ClickGuiFriendsFriendActionComponent("\"" + searchQuery + "\"", "Search Result");
         clickGuiFriendsFriendActionComponent.o(this.contentPanel.A());
-        boolean alreadyFriend = Vape.INSTANCE.getFriendManager().isFriend(searchQuery);
+        boolean alreadyFriend = MiukiClient.INSTANCE.getFriendManager().isFriend(searchQuery);
         clickGuiFriendsFriendActionComponent.setRemoveMode(alreadyFriend);
         clickGuiFriendsFriendActionComponent.setAddPrimaryClickListener(() -> this.addFriendByName(searchQuery));
         clickGuiFriendsFriendActionComponent.setRemovePrimaryClickListener(() -> this.removeFriendByName(searchQuery));
@@ -84,7 +84,7 @@ extends ClickGuiPageBase {
                 arrayList.add(nearbyPlayerName);
                 ClickGuiFriendsFriendActionComponent nearbyPlayerComponent = new ClickGuiFriendsFriendActionComponent(nearbyPlayerName, "Nearby", entityPlayer);
                 nearbyPlayerComponent.o(this.contentPanel.A());
-                boolean nearbyPlayerIsFriend = Vape.INSTANCE.getFriendManager().isFriend(nearbyPlayerName);
+                boolean nearbyPlayerIsFriend = MiukiClient.INSTANCE.getFriendManager().isFriend(nearbyPlayerName);
                 nearbyPlayerComponent.setRemoveMode(nearbyPlayerIsFriend);
                 nearbyPlayerComponent.setAddPrimaryClickListener(() -> this.addFriendByName(nearbyPlayerName));
                 nearbyPlayerComponent.setRemovePrimaryClickListener(() -> this.removeFriendByName(nearbyPlayerName));
@@ -99,7 +99,7 @@ extends ClickGuiPageBase {
                 arrayList.add(onlinePlayerName);
                 ClickGuiFriendsFriendActionComponent clickGuiFriendsFriendActionComponent2 = new ClickGuiFriendsFriendActionComponent(onlinePlayerName, "Online Player", null, playerInfo);
                 clickGuiFriendsFriendActionComponent2.o(this.contentPanel.A());
-                boolean bl3 = Vape.INSTANCE.getFriendManager().isFriend(onlinePlayerName);
+                boolean bl3 = MiukiClient.INSTANCE.getFriendManager().isFriend(onlinePlayerName);
                 clickGuiFriendsFriendActionComponent2.setRemoveMode(bl3);
                 clickGuiFriendsFriendActionComponent2.setAddPrimaryClickListener(() -> this.addFriendByName(onlinePlayerName));
                 clickGuiFriendsFriendActionComponent2.setRemovePrimaryClickListener(() -> this.removeFriendByName(onlinePlayerName));
@@ -114,7 +114,7 @@ extends ClickGuiPageBase {
 
     private void renderOnlinePlaceholder() {
         this.getMainContent().removeMarkedChildren();
-        SimpleTextLabelComponent simpleTextLabelComponent = new SimpleTextLabelComponent("Under construction. Use frames GUI mode to use Vape friends for now.");
+        SimpleTextLabelComponent simpleTextLabelComponent = new SimpleTextLabelComponent("Under construction. Use frames GUI mode to use Friends for now.");
         simpleTextLabelComponent.setFontScale(0.8);
         simpleTextLabelComponent.setTextColor(ClickGuiFriendsPage.J.A);
         simpleTextLabelComponent.setOffsetX(0.0f);
@@ -136,13 +136,13 @@ extends ClickGuiPageBase {
         this.getSidebarContent().removeMarkedChildren();
         FriendModuleInteractiveComponent friendModuleInteractiveComponent = new FriendModuleInteractiveComponent("Minecraft Friends", null, this::isMinecraftSource, null, "expandarrow");
         friendModuleInteractiveComponent.addClickListener(this::selectMinecraftSource);
-        FriendModuleInteractiveComponent friendModuleInteractiveComponent2 = new FriendModuleInteractiveComponent("VAPE Friends", null, this::isOnlineSource, ClickGuiFriendsPage::getOnlineSourceBadgeCount, "expandarrow");
+        FriendModuleInteractiveComponent friendModuleInteractiveComponent2 = new FriendModuleInteractiveComponent("Friends", null, this::isOnlineSource, ClickGuiFriendsPage::getOnlineSourceBadgeCount, "expandarrow");
         friendModuleInteractiveComponent2.addClickListener(this::selectOnlineSource);
         this.getSidebarContent().h((GuiComponent)new PaddedComponent(0.0, 3.0, 0.0, 0.0, (GuiComponent)friendModuleInteractiveComponent), new Object[]{"wrap"});
         this.getSidebarContent().h((GuiComponent)new PaddedComponent(0.0, 3.0, 0.0, 0.0, (GuiComponent)friendModuleInteractiveComponent2), new Object[]{"wrap"});
-        PartyManager partyManager = Vape.INSTANCE.getOnlineManager().getPartyManager();
+        PartyManager partyManager = MiukiClient.INSTANCE.getOnlineManager().getPartyManager();
         boolean bl = partyManager.getCurrentParty() != null;
-        LocalOnlineFriend localOnlineFriend = Vape.INSTANCE.getOnlineManager().getLocalFriend();
+        LocalOnlineFriend localOnlineFriend = MiukiClient.INSTANCE.getOnlineManager().getLocalFriend();
         OnlineStatus onlineStatus = localOnlineFriend != null ? localOnlineFriend.getStatus() : null;
         String string = this.firstNonBlank(localOnlineFriend != null ? localOnlineFriend.getDisplayName() : null, "You");
         String string2 = onlineStatus != null ? onlineStatus.getDisplayName() : "Offline";
@@ -211,8 +211,8 @@ extends ClickGuiPageBase {
     }
 
     private void removeFriend(FriendEntry friendEntry) {
-        Vape.INSTANCE.getFriendManager().removeFriend(friendEntry);
-        Vape.INSTANCE.getNotificationManager().showInfo("\u00a7cRemoved\u00a7r " + friendEntry.getName() + " from friends", "", 2000L);
+        MiukiClient.INSTANCE.getFriendManager().removeFriend(friendEntry);
+        MiukiClient.INSTANCE.getNotificationManager().showInfo("\u00a7cRemoved\u00a7r " + friendEntry.getName() + " from friends", "", 2000L);
         this.refreshSearchResults();
     }
 
@@ -297,10 +297,10 @@ extends ClickGuiPageBase {
     }
 
     private void removeFriendByName(String string) {
-        FriendEntry friendEntry = Vape.INSTANCE.getFriendManager().findTargetedFriend(string);
+        FriendEntry friendEntry = MiukiClient.INSTANCE.getFriendManager().findTargetedFriend(string);
         if (friendEntry != null) {
-            Vape.INSTANCE.getFriendManager().removeFriend(friendEntry);
-            Vape.INSTANCE.getNotificationManager().showInfo("\u00a7cRemoved\u00a7r " + string + " from friends", "", 2000L);
+            MiukiClient.INSTANCE.getFriendManager().removeFriend(friendEntry);
+            MiukiClient.INSTANCE.getNotificationManager().showInfo("\u00a7cRemoved\u00a7r " + string + " from friends", "", 2000L);
             this.refreshSearchResults();
         }
     }
@@ -309,7 +309,7 @@ extends ClickGuiPageBase {
         boolean bl = !string.isEmpty();
         boolean bl2 = bl;
         if (bl) {
-            for (FriendEntry friendEntry : Vape.INSTANCE.getFriendManager().getFriends()) {
+            for (FriendEntry friendEntry : MiukiClient.INSTANCE.getFriendManager().getFriends()) {
                 String friendName = friendEntry.getName();
                 String string2 = friendEntry.getDisplayName();
                 boolean bl4 = friendName != null && friendName.toLowerCase().contains(string);
@@ -327,7 +327,7 @@ extends ClickGuiPageBase {
             }
             return;
         }
-        for (FriendEntry friendEntry : Vape.INSTANCE.getFriendManager().getFriends()) {
+        for (FriendEntry friendEntry : MiukiClient.INSTANCE.getFriendManager().getFriends()) {
             ClickGuiFriendsFriendRequestComponent clickGuiFriendsFriendRequestComponent = new ClickGuiFriendsFriendRequestComponent(friendEntry);
             clickGuiFriendsFriendRequestComponent.o(this.contentPanel.A());
             clickGuiFriendsFriendRequestComponent.setRemovePrimaryClickListener(() -> this.removeFriend(friendEntry));
@@ -342,8 +342,8 @@ extends ClickGuiPageBase {
     }
 
     private void addFriendByName(String string) {
-        Vape.INSTANCE.getFriendManager().addFriend((FriendEntry)new Friend(string, string));
-        Vape.INSTANCE.getNotificationManager().showInfo("\u00a7aAdded\u00a7r " + string + " to friends", "", 2000L);
+        MiukiClient.INSTANCE.getFriendManager().addFriend((FriendEntry)new Friend(string, string));
+        MiukiClient.INSTANCE.getNotificationManager().showInfo("\u00a7aAdded\u00a7r " + string + " to friends", "", 2000L);
         this.refreshSearchResults();
     }
     private void renderCurrentSource() {
@@ -406,7 +406,7 @@ extends ClickGuiPageBase {
         Object object;
         int onlineFriend = 0;
         this.getMainContent().removeMarkedChildren();
-        PartyManager partyManager = Vape.INSTANCE.getOnlineManager().getPartyManager();
+        PartyManager partyManager = MiukiClient.INSTANCE.getOnlineManager().getPartyManager();
         Collection<PartyInvite> collection = partyManager.getInvites();
         boolean bl = partyManager.getCurrentParty() != null;
         this.getMainContent().h((GuiComponent)new PaddedComponent(0.0, 3.0, 0.0, 0.0, (GuiComponent)this.createSectionLabel("Party")), new Object[]{"wrap"});
@@ -428,13 +428,13 @@ extends ClickGuiPageBase {
         } else {
             this.getMainContent().h((GuiComponent)new SpacerComponent(0.0, 6.0), new Object[0]);
         }
-        ArrayList<OnlineFriend> arrayList = new ArrayList<OnlineFriend>(Vape.INSTANCE.getOnlineFriendManager().getFriends());
+        ArrayList<OnlineFriend> arrayList = new ArrayList<OnlineFriend>(MiukiClient.INSTANCE.getOnlineFriendManager().getFriends());
         arrayList.sort(Comparator.comparingInt(ClickGuiFriendsPage::getOnlineStatusOrder).thenComparing(ClickGuiFriendsPage::getOnlineFriendName, String.CASE_INSENSITIVE_ORDER));
         int n = arrayList.size();
-        object = n > 0 ? "VAPE Friends (" + n + ")" : "VAPE Friends";
+        object = n > 0 ? "Friends (" + n + ")" : "Friends";
         this.getMainContent().h((GuiComponent)new PaddedComponent(0.0, 3.0, 0.0, 0.0, (GuiComponent)this.createSectionLabel((String)object)), new Object[]{"wrap"});
         if (arrayList.isEmpty()) {
-            this.getMainContent().h((GuiComponent)new PaddedComponent(0.0, 0.0, 0.0, 0.0, (GuiComponent)this.createInfoLabel("No VAPE friends online yet.")), new Object[]{"wrap"});
+            this.getMainContent().h((GuiComponent)new PaddedComponent(0.0, 0.0, 0.0, 0.0, (GuiComponent)this.createInfoLabel("No Friends online yet.")), new Object[]{"wrap"});
             this.updateMainChildWidths();
             return;
         }
@@ -705,7 +705,7 @@ extends ClickGuiPageBase {
             }
             friend.setAlias(string2);
         }
-        Vape.INSTANCE.getFriendManager().refreshPlayerNames();
+        MiukiClient.INSTANCE.getFriendManager().refreshPlayerNames();
         OnlineFriendUiHelper.refreshMinecraftFriends();
     }
 

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
 import miuki.su.module.none.ClientSettings;
@@ -21,7 +21,7 @@ extends ModuleCategoryFrame {
         if (string == null || string.length() < 1) {
             return;
         }
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             if (mod.getCategory().equals(Category.NONE)) continue;
             String string2 = StringUtils.y(mod.getName());
             String string3 = StringUtils.y(string);
@@ -61,7 +61,7 @@ extends ModuleCategoryFrame {
     }
 
     public void p() {
-        this.M((double)Minecraft.J() / (4.0 * Vape.INSTANCE.getClientSettings().getGuiScaleFactor()) - this.A() / 2.0, 7.0);
+        this.M((double)Minecraft.J() / (4.0 * MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor()) - this.A() / 2.0, 7.0);
     }
 
 

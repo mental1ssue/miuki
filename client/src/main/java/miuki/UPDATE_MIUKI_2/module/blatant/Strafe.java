@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
@@ -34,7 +34,7 @@ extends Mod {
     }
 
     private void initAimAssist() {
-        this.aimAssist = Vape.INSTANCE.getModManager().getMod(AimAssist.class);
+        this.aimAssist = MiukiClient.INSTANCE.getModManager().getMod(AimAssist.class);
     }
 
     private void applyStrafe() {

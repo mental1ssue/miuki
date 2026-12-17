@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventPlayerTabOverlayDisplayNameLegacy;
 import miuki.su.mapping.EventInjectionSpec;
 import miuki.su.mapping.JavassistMappingTask;
@@ -14,7 +14,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(Vape.INSTANCE.getMappings().hP.O, EventPlayerTabOverlayDisplayNameLegacy.class);
+        EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(MiukiClient.INSTANCE.getMappings().hP.O, EventPlayerTabOverlayDisplayNameLegacy.class);
         eventInjectionSpec.setConstructorArguments("$0, $1");
         eventInjectionSpec.setReturnExpression("$event.getDisplayName()");
         this.registerEventInjection(eventInjectionSpec);

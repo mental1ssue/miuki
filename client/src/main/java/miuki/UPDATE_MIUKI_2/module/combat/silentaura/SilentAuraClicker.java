@@ -1,6 +1,6 @@
 package miuki.su.module.combat.silentaura;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.click.ClickButton;
 import miuki.su.click.ClickEngine;
 import miuki.su.module.Category;
@@ -25,7 +25,7 @@ extends ClickerMod {
 
     @Override
     public boolean shouldSimulateBlockHit(ClickEngine clickEngine, EntityPlayerSP player) {
-        Animations animations = Vape.INSTANCE.getModManager().getMod(Animations.class);
+        Animations animations = MiukiClient.INSTANCE.getModManager().getMod(Animations.class);
         return animations != null && animations.shouldBlock();
     }
 

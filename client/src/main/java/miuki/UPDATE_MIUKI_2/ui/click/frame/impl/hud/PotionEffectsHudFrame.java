@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.render.hud.PotionEffectsHudModule;
 import miuki.su.ui.click.frame.impl.hud.HudModuleConfigFrameBase;
@@ -90,9 +90,9 @@ extends HudModuleConfigFrameBase {
         double effectY = this.n();
         double rowHeight = 30.0;
         this.maximumTextWidth = 0;
-        SmoothFontRenderer smoothFontRenderer = Vape.INSTANCE.getFontManager().K(0.85, true);
+        SmoothFontRenderer smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().K(0.85, true);
         if (I18n.getLanguage().isUnicode()) {
-            smoothFontRenderer = Vape.INSTANCE.getFontManager().b(FontFamily.NOTO, 0.85f, false);
+            smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().b(FontFamily.NOTO, 0.85f, false);
         }
         for (PotionEffect effect : effects) {
             boolean hidden = false;

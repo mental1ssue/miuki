@@ -3,7 +3,7 @@ package miuki.su.module.utility;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
@@ -207,7 +207,7 @@ implements InventoryActionModule {
                 this.queueSlot(slot.getSlotNumber());
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
         return true;
@@ -272,7 +272,7 @@ implements InventoryActionModule {
 
     @EventHandler
     public void onTick(EventPrePlayerTick event) {
-        if (Vape.INSTANCE.getModManager().isOtherInventoryActionActive(InvCleaner.class) || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+        if (MiukiClient.INSTANCE.getModManager().isOtherInventoryActionActive(InvCleaner.class) || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             this.active = false;
             return;
         }

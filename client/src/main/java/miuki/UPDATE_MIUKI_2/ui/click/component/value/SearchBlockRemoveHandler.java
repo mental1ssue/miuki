@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiClickListener;
 import miuki.su.ui.click.component.value.SearchBlockListDropdownLayer;
 import miuki.su.ui.unmap.SearchBlock;
@@ -12,7 +12,7 @@ implements GuiClickListener {
 
     @Override
     public void onPrimaryClick() {
-        Vape.INSTANCE.getSearch().removeSearchBlock(this.searchBlock);
+        MiukiClient.INSTANCE.getSearch().removeSearchBlock(this.searchBlock);
         this.dropdownLayer.refreshContents();
     }
 

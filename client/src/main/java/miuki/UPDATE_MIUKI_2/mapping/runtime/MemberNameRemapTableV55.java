@@ -1,6 +1,6 @@
 package miuki.su.mapping.runtime;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.runtime.MemberNameRemapTable;
 import java.util.List;
@@ -871,8 +871,8 @@ extends MemberNameRemapTable {
     protected void AL() {
         this.t(MappedClasses.uQ, "func_238421_b_", "m_92883_");
         this.t(MappedClasses.uQ, "func_243247_a", "m_92841_");
-        this.t(MappedClasses.uQ, "func_243246_a", Vape.INSTANCE.isVanillaMinecraftPresent() ? "drawShadow" : "m_92763_");
-        this.t(MappedClasses.uQ, "func_243248_b", Vape.INSTANCE.isVanillaMinecraftPresent() ? "draw" : "m_92889_");
+        this.t(MappedClasses.uQ, "func_243246_a", MiukiClient.INSTANCE.isVanillaMinecraftPresent() ? "drawShadow" : "m_92763_");
+        this.t(MappedClasses.uQ, "func_243248_b", MiukiClient.INSTANCE.isVanillaMinecraftPresent() ? "draw" : "m_92889_");
     }
 
     protected void n() {

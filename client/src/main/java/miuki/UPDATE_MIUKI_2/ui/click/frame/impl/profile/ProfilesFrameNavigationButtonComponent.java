@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.ui.click.frame.FrameNavigationButtonComponent;
 import miuki.su.ui.click.frame.impl.profile.ProfilesSettingsFrame;
@@ -20,7 +20,7 @@ extends FrameNavigationButtonComponent {
     public void H() {
         double d;
         super.H();
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfile();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile();
         String string = profile.getName();
         boolean bl = profile.isPublicProfileFlag();
         if (bl) {

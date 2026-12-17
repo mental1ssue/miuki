@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.GlImageTexture;
 import miuki.su.utils.render.ImageRenderer;
 import java.awt.Color;
@@ -34,12 +34,12 @@ public class LocalImageDebugRenderer {
         try {
             GlImageTexture texture = LocalImageDebugRenderer.loadDebugTexture();
             if (texture != null) {
-                Vape.debugLog("drawing");
+                MiukiClient.debugLog("drawing");
                 ImageRenderer.drawTexture(Color.BLACK, 10.0f, 10.0f, texture, 20.0f, 20.0f, true);
             }
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

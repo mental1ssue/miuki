@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingMethod;
@@ -35,12 +35,12 @@ extends Mapping {
                 this.renderModelAmbientOcclusionMethod = this.Y("func_187498_b", Wrapper.isNativeAvailable, Boolean.TYPE, new Class[]{MappedClasses.zR, MappedClasses.lc, MappedClasses.Vv, MappedClasses.lf, MappedClasses.lX, Boolean.TYPE, Long.TYPE});
             }
         } else {
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 this.renderModelMethod = this.Y("renderModel", true, Boolean.TYPE, new Class[]{MappedClasses.zR, MappedClasses.lc, MappedClasses.Vv, MappedClasses.lf, MappedClasses.lX, Boolean.TYPE});
             } else {
                 this.renderModelMethod = this.Y("func_178267_a", Wrapper.isNativeAvailable, Boolean.TYPE, new Class[]{MappedClasses.zR, MappedClasses.lc, MappedClasses.Vv, MappedClasses.lf, MappedClasses.lX, Boolean.TYPE});
             }
-            if (Wrapper.isNativeAvailable && !Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (Wrapper.isNativeAvailable && !MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 this.renderModelAmbientOcclusionMethod = this.Y("a", false, Boolean.TYPE, new Class[]{MappedClasses.zR, MappedClasses.lc, MappedClasses.Zk, MappedClasses.lf, MappedClasses.lX, Boolean.TYPE});
             } else {
                 this.renderModelAmbientOcclusionMethod = this.Y("renderModelAmbientOcclusion", true, Boolean.TYPE, new Class[]{MappedClasses.zR, MappedClasses.lc, MappedClasses.Zk, MappedClasses.lf, MappedClasses.lX, Boolean.TYPE});

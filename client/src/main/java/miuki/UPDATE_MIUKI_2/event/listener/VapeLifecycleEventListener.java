@@ -13,8 +13,8 @@ implements EventListener {
     public void onPacketReceive(EventPacketReceive eventPacketReceive) {
         PlayerEventNameFormat resourcePackPacket;
         String resourcePackUrl;
-        if (eventPacketReceive.getPacket().isInstance(MappedClasses.l3) && (resourcePackUrl = (resourcePackPacket = new PlayerEventNameFormat(eventPacketReceive.getPacket())).getUrl()).contains("vapeclient")) {
-            resourcePackPacket.setUrl(resourcePackUrl.replace("vapeclient", "-"));
+        if (eventPacketReceive.getPacket().isInstance(MappedClasses.l3) && (resourcePackUrl = (resourcePackPacket = new PlayerEventNameFormat(eventPacketReceive.getPacket())).getUrl()).contains("miukiclient")) {
+            resourcePackPacket.setUrl(resourcePackUrl.replace("miukiclient", "-"));
         }
     }
 }

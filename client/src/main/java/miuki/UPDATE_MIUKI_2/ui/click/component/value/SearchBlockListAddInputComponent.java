@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.TextInputComponentBase;
 import miuki.su.ui.click.component.value.SearchBlockListDropdownLayer;
 import miuki.su.ui.unmap.SearchBlock;
@@ -57,7 +57,7 @@ extends TextInputComponentBase {
             return;
         }
         SearchBlock searchBlock = new SearchBlock(this.getText(), ColorUtil.createRandomReadableColor().getRGB());
-        Vape.INSTANCE.getSearch().addSearchBlock(searchBlock);
+        MiukiClient.INSTANCE.getSearch().addSearchBlock(searchBlock);
         if (this.afterAdd != null) {
             this.afterAdd.run();
         } else {

@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPreEntityUpdate;
 import miuki.su.module.Category;
@@ -27,7 +27,7 @@ extends Mod {
     @EventHandler
     public void onPreEntityUpdate(EventPreEntityUpdate event) {
         if (this.scaffold == null) {
-            this.scaffold = Vape.INSTANCE.getModManager().getMod(Scaffold.class);
+            this.scaffold = MiukiClient.INSTANCE.getModManager().getMod(Scaffold.class);
         }
         if (!Minecraft.currentScreen().isNull()) {
             return;

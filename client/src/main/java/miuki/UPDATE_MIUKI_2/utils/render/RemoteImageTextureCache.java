@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.unmap.ImageParser$Format;
 import miuki.su.utils.render.GlImageTexture;
 import miuki.su.utils.render.ImageRenderer;
@@ -53,7 +53,7 @@ class RemoteImageTextureCache {
             texture = new GlImageTexture(new ByteArrayInputStream(imageData), 9729, ImageParser$Format.RGBA);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             texture = ImageRenderer.loadResource("default_user", false, false);
         }
         this.textures.put(username, texture);

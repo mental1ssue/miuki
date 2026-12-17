@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.module;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Mod;
 import miuki.su.ui.click.component.GuiClickListener;
 import miuki.su.ui.click.component.module.ModuleComponent;
@@ -20,7 +20,7 @@ implements GuiClickListener {
 
     @Override
     public void onPrimaryClick() {
-        Vape.INSTANCE.getModuleProfileMetadataCodec().removeModule(this.module);
+        MiukiClient.INSTANCE.getModuleProfileMetadataCodec().removeModule(this.module);
         this.categoryFrame.l$src$Z$193vdc5();
     }
 }

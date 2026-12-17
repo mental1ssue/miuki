@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.utils.StringUtils;
 import miuki.su.wrapper.Wrapper;
@@ -123,7 +123,7 @@ public class PotionEntry {
             map.remove(this.statusEffect.getObject());
             entityLiving.C(true);
         }
-        Vape.INSTANCE.getMappings().qU.b(this.getResolvedObject(), entityLivingBase.getObject(), object, n);
+        MiukiClient.INSTANCE.getMappings().qU.b(this.getResolvedObject(), entityLivingBase.getObject(), object, n);
     }
 
     @Nullable

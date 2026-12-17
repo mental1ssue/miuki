@@ -1,6 +1,6 @@
 package miuki.su.module.render.animations;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventMouseButton;
@@ -91,11 +91,11 @@ extends AnimationsMode {
     }
 
     private boolean isAutoClickerActive() {
-        LeftClicker leftClicker = Vape.INSTANCE.getModManager().getMod(LeftClicker.class);
+        LeftClicker leftClicker = MiukiClient.INSTANCE.getModManager().getMod(LeftClicker.class);
         if (leftClicker.isEnabled()) {
             return true;
         }
-        SilentAura silentAura = Vape.INSTANCE.getModManager().getMod(SilentAura.class);
+        SilentAura silentAura = MiukiClient.INSTANCE.getModManager().getMod(SilentAura.class);
         return silentAura.isEnabled();
     }
 }

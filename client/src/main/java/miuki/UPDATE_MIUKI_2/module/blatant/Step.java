@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventStepHeightOverride;
 import miuki.su.event.impl.EventStepSnapshot;
@@ -21,7 +21,7 @@ extends Mod {
     public void onStepHeightOverride(EventStepHeightOverride eventStepHeightOverride) {
         EntityPlayerSP localPlayer = Minecraft.thePlayer();
         if (eventStepHeightOverride.getRealHeight() > 0.5 && eventStepHeightOverride.getStepHeight() > 0.0 && !localPlayer.movementInput().G() && localPlayer.u$src$Z$g120nz()) {
-            Vape.INSTANCE.getModManager().getMod(Speed.class).setStage(-4);
+            MiukiClient.INSTANCE.getModManager().getMod(Speed.class).setStage(-4);
             if (eventStepHeightOverride.getRealHeight() >= 0.87) {
                 double stepHeight = eventStepHeightOverride.getRealHeight();
                 double firstOffset = stepHeight * 0.42;

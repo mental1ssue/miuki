@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.EntityClientPlayerMPMotionMappingTask;
 import miuki.su.wrapper.impl.ForgeVersion;
 import javassist.CannotCompileException;
@@ -37,7 +37,7 @@ extends ExprEditor {
             }
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

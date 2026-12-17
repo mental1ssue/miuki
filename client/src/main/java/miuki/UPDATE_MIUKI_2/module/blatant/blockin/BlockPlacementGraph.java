@@ -1,6 +1,6 @@
 package miuki.su.module.blatant.blockin;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.combat.Sprint;
 import miuki.su.rotation.AdaptiveRotationController;
 import miuki.su.rotation.MouseRotationController;
@@ -163,7 +163,7 @@ public class BlockPlacementGraph {
         this.sneakKeyDown = blockPathPlanner.isSneakKeyDown();
         this.jumpKeyDown = blockPathPlanner.isJumpKeyDown();
         if (sprintMod == null) {
-            sprintMod = Vape.INSTANCE.getModManager().getMod(Sprint.class);
+            sprintMod = MiukiClient.INSTANCE.getModManager().getMod(Sprint.class);
         }
         this.sprintKeyDown = blockPathPlanner.isSprintKeyDown() || sprintMod.isEnabled();
     }
@@ -321,7 +321,7 @@ public class BlockPlacementGraph {
         this.sneakKeyDown = gameSettings.d$src$Lgg_vape_wrapper_impl_KeyBinding_$adn2z0().isKeyDown();
         this.jumpKeyDown = gameSettings.O().isKeyDown();
         if (sprintMod == null) {
-            sprintMod = Vape.INSTANCE.getModManager().getMod(Sprint.class);
+            sprintMod = MiukiClient.INSTANCE.getModManager().getMod(Sprint.class);
         }
         this.sprintKeyDown = gameSettings.r().isKeyDown() || sprintMod.isEnabled();
     }

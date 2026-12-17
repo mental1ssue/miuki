@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappingTask;
 import miuki.su.notification.NotificationType;
 import java.util.ArrayList;
@@ -27,20 +27,20 @@ public class MappingTaskSet {
             }
             catch (Throwable throwable) {
                 n2 = -1;
-                Vape.debugLog("Mapping task " + n + " failed during " + phase
+                MiukiClient.debugLog("Mapping task " + n + " failed during " + phase
                     + ": " + mappingTask.getClass().getName()
                     + " -> " + MappingTaskSet.targetName(mappingTask));
-                Vape.logThrowable(throwable);
+                MiukiClient.logThrowable(throwable);
             }
             if (n2 == 0) continue;
             String string = n2 + " " + n;
             if (n2 != -1) {
-                Vape.debugLog("Mapping task " + n + " commit returned " + n2
+                MiukiClient.debugLog("Mapping task " + n + " commit returned " + n2
                     + ": " + mappingTask.getClass().getName()
                     + " -> " + MappingTaskSet.targetName(mappingTask));
             }
-            if (Vape.INSTANCE.getNotificationManager() == null) continue;
-            Vape.INSTANCE.getNotificationManager().show("Error with injection", "Please report to support:\nError code " + string + "\n\nSome features may not function", NotificationType.ALERT, 30000L, true);
+            if (MiukiClient.INSTANCE.getNotificationManager() == null) continue;
+            MiukiClient.INSTANCE.getNotificationManager().show("Error with injection", "Please report to support:\nError code " + string + "\n\nSome features may not function", NotificationType.ALERT, 30000L, true);
         }
     }
 

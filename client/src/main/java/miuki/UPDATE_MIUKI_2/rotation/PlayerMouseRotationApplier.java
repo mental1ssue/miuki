@@ -1,6 +1,6 @@
 package miuki.su.rotation;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.render.hud.FreeLookHudModule;
 import miuki.su.rotation.RotationManager;
 import miuki.su.wrapper.impl.EntityPlayer;
@@ -27,7 +27,7 @@ public class PlayerMouseRotationApplier {
     }
 
     private static void syncFreeLookRotation() {
-        FreeLookHudModule freeLook = Vape.INSTANCE.getModManager().getMod(FreeLookHudModule.class);
+        FreeLookHudModule freeLook = MiukiClient.INSTANCE.getModManager().getMod(FreeLookHudModule.class);
         EntityPlayerSP player = Minecraft.thePlayer();
         freeLook.capturePlayerRotation(player.J(), player.V());
     }

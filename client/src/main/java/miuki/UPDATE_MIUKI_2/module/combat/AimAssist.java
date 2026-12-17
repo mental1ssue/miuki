@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.Category;
@@ -139,7 +139,7 @@ extends Mod {
         if (RotationUtil.a(Minecraft.thePlayer(), target) > ((Double)this.maxAngle.getValue()).intValue() / 2) {
             return false;
         }
-        if (Vape.INSTANCE.getFriendManager().isFriend(target)) {
+        if (MiukiClient.INSTANCE.getFriendManager().isFriend(target)) {
             return false;
         }
         if (target.equals(Minecraft.thePlayer().S$src$Lgg_vape_wrapper_impl_Entity_$dgzs12())) {

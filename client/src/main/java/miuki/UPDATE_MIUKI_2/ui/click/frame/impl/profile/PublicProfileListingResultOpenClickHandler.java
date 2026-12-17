@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.PublicProfile;
@@ -25,7 +25,7 @@ implements GuiMouseListener {
 
 
     private static ApiResponse lambda$onClick$1(Throwable throwable) {
-        Vape.logThrowable(throwable);
+        MiukiClient.logThrowable(throwable);
         return null;
     }
 
@@ -46,12 +46,12 @@ implements GuiMouseListener {
         }
         detailsPanel.T((CompletableFuture<?>)null);
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             PublicProfilesFrame.k(this.profilesFrame, detailsPanel.E());
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to get public response details of " + summary.getProfileId() + ": " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to get public response details of " + summary.getProfileId() + ": " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to view profile: " + apiResponse.getError());
             PublicProfilesFrame.k(this.profilesFrame, detailsPanel.E());
             return;
@@ -59,7 +59,7 @@ implements GuiMouseListener {
         if (!ASSERTIONS_DISABLED && apiResponse.getData() == null) {
             throw new AssertionError();
         }
-        Vape.INSTANCE.getPublicProfileManager().addProfileTags((PublicProfile)apiResponse.getData());
+        MiukiClient.INSTANCE.getPublicProfileManager().addProfileTags((PublicProfile)apiResponse.getData());
         this.profilesFrame.l((PublicProfile)apiResponse.getData());
     }
 

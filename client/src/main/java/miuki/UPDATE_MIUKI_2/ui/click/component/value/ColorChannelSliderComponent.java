@@ -1,7 +1,7 @@
 package miuki.su.ui.click.component.value;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.MouseInput;
 import miuki.su.ui.click.GuiMouseEvent;
 import miuki.su.ui.click.MouseButton;
@@ -243,7 +243,7 @@ extends SliderComponentBase {
         }
         resolvedBackgroundColor = this.getDisabledOverlayColor().equals(Color.WHITE) ? this.fallbackColorComponent.getDisabledOverlayColor() : this.getDisabledOverlayColor();
         double handleSize = this.handleHoverAnimation.getInterpolatedValue();
-        GuiRenderPrimitives.Y((float)(this.handleBounds.o() + this.handleBounds.e() / 2.0 - handleSize / 2.0), (float)(this.handleBounds.W() + this.handleBounds.R() / 2.0 - handleSize / 2.0), (float)handleSize, (float)(0.8 / Vape.INSTANCE.getClientSettings().getGuiScaleFactor()), ColorChannelSliderComponent.J.A, 0.0, null);
+        GuiRenderPrimitives.Y((float)(this.handleBounds.o() + this.handleBounds.e() / 2.0 - handleSize / 2.0), (float)(this.handleBounds.W() + this.handleBounds.R() / 2.0 - handleSize / 2.0), (float)handleSize, (float)(0.8 / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor()), ColorChannelSliderComponent.J.A, 0.0, null);
     }
 
     public ColorChannelSliderComponent(ColorChannelType channelType, ColorValue colorValue) {

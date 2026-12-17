@@ -1,6 +1,6 @@
 package miuki.su.config;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ModuleProfileMetadataCodec;
 import miuki.su.config.Profile;
 import miuki.su.manager.ModManager;
@@ -14,7 +14,7 @@ extends Profile {
     private static GuiComponent[] sharedGuiComponents;
 
     private static void clearSelectedModules() {
-        ModuleProfileMetadataCodec metadataCodec = Vape.INSTANCE.getModuleProfileMetadataCodec();
+        ModuleProfileMetadataCodec metadataCodec = MiukiClient.INSTANCE.getModuleProfileMetadataCodec();
         for (Mod module : new ArrayList<Mod>(metadataCodec.getSelectedModules())) {
             metadataCodec.removeModule(module);
         }
@@ -32,12 +32,12 @@ extends Profile {
     }
 
     protected final void selectModule(Class<? extends Mod> moduleClass) {
-        ModManager modManager = Vape.INSTANCE.getModManager();
+        ModManager modManager = MiukiClient.INSTANCE.getModManager();
         Mod module = modManager.getMod(moduleClass);
         if (module == null) {
             return;
         }
-        Vape.INSTANCE.getModuleProfileMetadataCodec().addModule(module);
+        MiukiClient.INSTANCE.getModuleProfileMetadataCodec().addModule(module);
     }
 
     protected abstract void configureModules();

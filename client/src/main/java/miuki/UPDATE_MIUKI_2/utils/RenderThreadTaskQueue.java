@@ -1,6 +1,6 @@
 package miuki.su.utils;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;
 
@@ -29,8 +29,8 @@ public class RenderThreadTaskQueue {
                     task.run();
                 }
                 catch (Exception error) {
-                    Vape.debugLog(EXECUTION_ERROR_MESSAGE);
-                    Vape.logThrowable(error);
+                    MiukiClient.debugLog(EXECUTION_ERROR_MESSAGE);
+                    MiukiClient.logThrowable(error);
                 }
             }
             if (System.nanoTime() - startTimeNanos <= MAX_EXECUTION_NANOS) continue;

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.GuiMouseListener;
 import miuki.su.ui.click.MouseClickButton;
 import miuki.su.ui.click.component.value.SearchBlockEditorComponent;
@@ -21,6 +21,6 @@ implements GuiMouseListener {
     @Override
     public void g(Point point, MouseClickButton mouseClickButton) {
         this.searchBlock.H(SearchBlockEditorComponent.getTracersValueCompat(this.editor).getEffectiveValue());
-        Vape.debugLog(DEBUG_MESSAGE);
+        MiukiClient.debugLog(DEBUG_MESSAGE);
     }
 }

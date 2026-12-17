@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.helper.DescUtils;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
@@ -147,7 +147,7 @@ extends Mapping {
             Class<Enum> clazz8 = Enum.class;
             MEnumFacing mEnumFacing = this;
             this.F = mEnumFacing.registerInstanceFieldForOwner(clazz8, string, bl, clazz);
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 Class clazz9 = MappedClasses.q0;
                 String string8 = "faceList";
                 MEnumFacing mEnumFacing8 = this;

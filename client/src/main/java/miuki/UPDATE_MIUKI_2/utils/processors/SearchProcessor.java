@@ -1,6 +1,6 @@
 package miuki.su.utils.processors;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.unmap.SearchBlock;
 import miuki.su.utils.RotationUtil;
 import miuki.su.utils.datas.SearchResultData;
@@ -141,7 +141,7 @@ implements Runnable {
                 }
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
     }

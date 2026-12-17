@@ -1,6 +1,6 @@
 package miuki.su.module.utility;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Mod;
 import miuki.su.module.UtilityMod;
 import miuki.su.value.BooleanValue;
@@ -43,7 +43,7 @@ extends UtilityMod {
         } else {
             this.reEnableActive = false;
         }
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             if (!mod.isEnabled() || mod == this) continue;
             mod.setEnabled(false);
             if (!this.reEnable.getEffectiveValue().booleanValue()) continue;

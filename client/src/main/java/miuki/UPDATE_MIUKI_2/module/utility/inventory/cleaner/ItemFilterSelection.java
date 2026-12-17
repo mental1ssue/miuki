@@ -4,7 +4,7 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
 import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
@@ -35,7 +35,7 @@ implements Cloneable {
         if (itemStack.isNull()) {
             return false;
         }
-        ItemMappingEntry mappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry mappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         return mappingEntry != null && name.equals(mappingEntry.getResourceKey());
     }
 
@@ -57,7 +57,7 @@ implements Cloneable {
             this.resolvedStack = null;
             return;
         }
-        ItemMappingEntry mappingEntry = Vape.INSTANCE.getItemStackResolver().findByName(normalized);
+        ItemMappingEntry mappingEntry = MiukiClient.INSTANCE.getItemStackResolver().findByName(normalized);
         if (mappingEntry != null) {
             this.resolvedStack = mappingEntry.resolveItemStack();
             if (this.resolvedStack == null || this.resolvedStack.isNull()) {

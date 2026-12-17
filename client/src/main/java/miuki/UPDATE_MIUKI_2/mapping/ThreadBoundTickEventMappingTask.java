@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.InjectionParameterSpec;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -18,8 +18,8 @@ extends JavassistMappingTask {
     public void transform() {
         ThreadBoundTickEventMappingTask.p(ThreadBoundEventPreTickCallback.class);
         ThreadBoundTickEventMappingTask.p(ThreadBoundEventPostTickCallback.class);
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().itemBucketUse.useMethod;
-        MappingMethod mappingMethod2 = Vape.INSTANCE.getMappings().CF.p;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().itemBucketUse.useMethod;
+        MappingMethod mappingMethod2 = MiukiClient.INSTANCE.getMappings().CF.p;
         this.k(mappingMethod, mappingMethod2, ThreadBoundEventPreTickCallback.class.getName() + "#call", true, false, new InjectionParameterSpec[0]);
         this.k(mappingMethod, mappingMethod2, ThreadBoundEventPostTickCallback.class.getName() + "#call", false, false, new InjectionParameterSpec[0]);
     }

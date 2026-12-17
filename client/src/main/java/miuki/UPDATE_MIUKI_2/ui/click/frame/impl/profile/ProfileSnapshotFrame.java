@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.config.ProfileModuleSnapshot;
 import miuki.su.config.ProfileSnapshot;
@@ -70,9 +70,9 @@ extends Frame {
 
     private void applyChanges() {
         this.snapshot.applyToProfile();
-        Profile profile = Vape.INSTANCE.getProfilesManager().getActiveProfileOrNull();
+        Profile profile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfileOrNull();
         if (this.snapshot.getProfile() != null && this.snapshot.getProfile().equals(profile)) {
-            Vape.INSTANCE.getProfilesManager().setActiveProfile(this.snapshot.getProfile());
+            MiukiClient.INSTANCE.getProfilesManager().setActiveProfile(this.snapshot.getProfile());
         }
     }
 

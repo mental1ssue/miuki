@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.input;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiClickListener;
 import miuki.su.ui.click.component.input.BindableInputComponent;
 
@@ -21,7 +21,7 @@ implements GuiClickListener {
         }
         if (this.owner.supportsActivationModeConfiguration() && this.owner.isShiftPressed()) {
             this.owner.getBendable().toggleActivationMode();
-            Vape.INSTANCE.saveAndStop();
+            MiukiClient.INSTANCE.saveAndStop();
             return;
         }
         this.owner.getCaptureTask().run();

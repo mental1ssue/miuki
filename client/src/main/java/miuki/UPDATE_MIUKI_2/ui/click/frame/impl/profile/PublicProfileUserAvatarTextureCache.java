@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.unmap.ImageParser$Format;
 import miuki.su.utils.render.GlImageTexture;
 import java.awt.Color;
@@ -31,7 +31,7 @@ public class PublicProfileUserAvatarTextureCache {
             return new ByteArrayInputStream(byteArrayOutputStream.toByteArray());
         }
         catch (IOException iOException) {
-            Vape.logThrowable(iOException);
+            MiukiClient.logThrowable(iOException);
             return null;
         }
     }
@@ -65,7 +65,7 @@ public class PublicProfileUserAvatarTextureCache {
             messageDigest = MessageDigest.getInstance("SHA-256");
         }
         catch (NoSuchAlgorithmException noSuchAlgorithmException) {
-            Vape.logThrowable(noSuchAlgorithmException);
+            MiukiClient.logThrowable(noSuchAlgorithmException);
             return 0L;
         }
         byte[] byArray2 = messageDigest.digest(byArray);
@@ -91,7 +91,7 @@ public class PublicProfileUserAvatarTextureCache {
             return glImageTexture2;
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             return null;
         }
     }

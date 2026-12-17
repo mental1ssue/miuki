@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.mappings.MStringTextComponent;
 
 public class ScorePlayerTeamTextComponent
@@ -12,14 +12,14 @@ extends MutableTextComponent {
 
     public static ScorePlayerTeamTextComponent P(String string) {
         if (ForgeVersion.MC_1_20_6.v()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return new ScorePlayerTeamTextComponent(MStringTextComponent.s(ScorePlayerTeamTextComponent.vapeInstance.getMappings().Dh, string));
     }
 
     public String Y() {
         if (ForgeVersion.MC_1_16_5_ACTUAL.v()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return ScorePlayerTeamTextComponent.vapeInstance.getMappings().Dh.W(this.getObject());
     }

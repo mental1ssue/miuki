@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory.cleaner.ui;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.ui.OnlineRadarPreviewState;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.module.none.ClientSettings;
@@ -90,14 +90,14 @@ extends PanelComponent {
         String query = this.searchInput.getText().toLowerCase();
         if (query.trim().isEmpty()) {
             for (ItemStack commonStack : HotbarSlotRuleItemListFrame.DEFAULT_ITEMS) {
-                ItemMappingEntry mappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(commonStack);
+                ItemMappingEntry mappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(commonStack);
                 if (mappingEntry == null || this.selectedItemIds.contains(mappingEntry.getResourceKey()) || (resolvedStack = mappingEntry.resolveItemStack()) == null || resolvedStack.isNull()) continue;
                 matchingItems.put(mappingEntry, resolvedStack);
             }
         }
         for (ItemStack candidateStack : ItemStackScoreUtil.S()) {
             ItemMappingEntry mappingEntry;
-            if (this.filterMatcher != null && !this.filterMatcher.matches(candidateStack) || (mappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(candidateStack)) == null || (resolvedStack = mappingEntry.resolveItemStack()) == null || resolvedStack.isNull() || !mappingEntry.getModernId().contains(query) && !mappingEntry.getModernId().replace("_", " ").contains(query) && !resolvedStack.x().toLowerCase().contains(query) || this.selectedItemIds.contains(mappingEntry.getResourceKey())) continue;
+            if (this.filterMatcher != null && !this.filterMatcher.matches(candidateStack) || (mappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(candidateStack)) == null || (resolvedStack = mappingEntry.resolveItemStack()) == null || resolvedStack.isNull() || !mappingEntry.getModernId().contains(query) && !mappingEntry.getModernId().replace("_", " ").contains(query) && !resolvedStack.x().toLowerCase().contains(query) || this.selectedItemIds.contains(mappingEntry.getResourceKey())) continue;
             matchingItems.put(mappingEntry, resolvedStack);
         }
         ArrayList<OnlineRadarPreviewState<ItemStack, ItemMappingEntry>> results = new ArrayList<>();
@@ -144,7 +144,7 @@ extends PanelComponent {
         BiFunction<ItemStack, ItemMappingEntry, GuiComponent> previewFactory = this::createSelectedItemPreview;
         for (String selectedId : selectedIds) {
             ItemStack selectedStack;
-            ItemMappingEntry selectedEntry = Vape.INSTANCE.getItemStackResolver().findByName(selectedId);
+            ItemMappingEntry selectedEntry = MiukiClient.INSTANCE.getItemStackResolver().findByName(selectedId);
             if (selectedEntry == null || (selectedStack = selectedEntry.resolveItemStack()) == null) continue;
             selectedItemsPanel.h(previewFactory.apply(selectedStack, selectedEntry), selectedItemsPanel.f().size() % 6 == 5 ? "wrap" : "widthwrap");
         }
@@ -265,7 +265,7 @@ extends PanelComponent {
         this.allItemsPanel.h(paddedCommonItems, new Object[0]);
         int commonItemCount = 0;
         for (String commonItemId : COMMON_ITEM_IDS) {
-            ItemMappingEntry itemEntry = Vape.INSTANCE.getItemStackResolver().findByName(commonItemId);
+            ItemMappingEntry itemEntry = MiukiClient.INSTANCE.getItemStackResolver().findByName(commonItemId);
             ItemStack itemStack;
             if (itemEntry == null || (itemStack = itemEntry.resolveItemStack()) == null || itemStack.isNull()) continue;
             InventoryItemPreviewComponent itemPreview = new InventoryItemPreviewComponent(itemStack, false);

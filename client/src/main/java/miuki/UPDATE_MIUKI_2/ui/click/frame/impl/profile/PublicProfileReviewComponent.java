@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.PublicProfile;
 import miuki.su.config.PublicProfileReview;
 import miuki.su.config.PublicProfileReviewDisplayType;
@@ -84,7 +84,7 @@ extends GuiComponent {
     }
 
     private void openResponsePanel() {
-        Vape.debugLog("parentFrame = " + this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa());
+        MiukiClient.debugLog("parentFrame = " + this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa());
         ClientSettings.getFrame(PublicProfilesFrame.class).y(this.l$src$Lmiuki_su_ui_click_frame_Frame_$1djx6sa(), new PublicProfileReviewResponsePanel(this.publicProfile, this.review));
     }
 

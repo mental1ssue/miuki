@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventPostRenderHand;
 import miuki.su.event.impl.EventPreRenderHand;
 import miuki.su.mapping.JavassistMappingTask;
@@ -10,9 +10,9 @@ public class RenderHandEventMappingTask
 extends JavassistMappingTask {
     @Override
     public void transform() {
-        if (Vape.INSTANCE.getMappings().RY.x != null && !Vape.INSTANCE.getMappings().RY.x.hasResolutionFailed()) {
-            this.c(Vape.INSTANCE.getMappings().RY.x, EventPreRenderHand.class, "");
-            this.k(Vape.INSTANCE.getMappings().RY.x, EventPostRenderHand.class, "");
+        if (MiukiClient.INSTANCE.getMappings().RY.x != null && !MiukiClient.INSTANCE.getMappings().RY.x.hasResolutionFailed()) {
+            this.c(MiukiClient.INSTANCE.getMappings().RY.x, EventPreRenderHand.class, "");
+            this.k(MiukiClient.INSTANCE.getMappings().RY.x, EventPostRenderHand.class, "");
         }
     }
 

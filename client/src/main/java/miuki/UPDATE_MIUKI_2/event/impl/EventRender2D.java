@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.module.none.ClientSettings;
@@ -27,7 +27,7 @@ extends Event {
         displayHeight = Minecraft.h();
         GlStateManager.tryBlendFuncSeparate(770, 771, 1, 0);
         GuiRenderPrimitives.o(displayWidth, displayHeight);
-        Vape.INSTANCE.getModManager().getMod(ClientSettings.class).renderHudOverlay();
+        MiukiClient.INSTANCE.getModManager().getMod(ClientSettings.class).renderHudOverlay();
         EventRender2D eventRender2D = new EventRender2D();
         eventRender2D.fire();
         GuiRenderPrimitives.L(displayWidth, displayHeight);

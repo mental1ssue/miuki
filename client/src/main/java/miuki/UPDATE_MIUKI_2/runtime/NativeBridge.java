@@ -1,6 +1,6 @@
 package miuki.su.runtime;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.reflect.Type;
 import miuki.su.ui.click.GuiScreenNativeCallbackBridge;
 import miuki.su.utils.Base64Util;
@@ -335,24 +335,24 @@ public class NativeBridge {
     public static void start() throws Throwable {
         forgeAbsent = !isClassPresent("net.minecraftforge.common.ForgeVersion")
                 && !isClassPresent("net.minecraftforge.fml.loading.FMLLoader");
-        Vape vape = new Vape();
-        NativeBridge.invokeVoidInit(vape, "loadMappings");
+        MiukiClient MiukiClient = new MiukiClient();
+        NativeBridge.invokeVoidInit(MiukiClient, "loadMappings");
         NativeBridge.sce("LOAD initAccountInfo");
-        if (!vape.initAccountInfo()) {
+        if (!MiukiClient.initAccountInfo()) {
             NativeBridge.sce("WARN initAccountInfo; continuing without account information");
         } else {
             NativeBridge.sce("OK initAccountInfo");
         }
-        NativeBridge.invokeVoidInit(vape, "initializeManagers");
+        NativeBridge.invokeVoidInit(MiukiClient, "initializeManagers");
     }
 
-    private static void invokeVoidInit(Vape vape, String name) {
-        for (Method method : Vape.class.getDeclaredMethods()) {
+    private static void invokeVoidInit(MiukiClient MiukiClient, String name) {
+        for (Method method : MiukiClient.class.getDeclaredMethods()) {
             if (!method.getName().equals(name) || !method.getReturnType().equals(Void.TYPE)) continue;
             NativeBridge.sce("LOAD " + name);
             method.setAccessible(true);
             try {
-                method.invoke(vape, new Object[0]);
+                method.invoke(MiukiClient, new Object[0]);
                 NativeBridge.sce("OK " + name);
             }
             catch (java.lang.reflect.InvocationTargetException wrapper) {

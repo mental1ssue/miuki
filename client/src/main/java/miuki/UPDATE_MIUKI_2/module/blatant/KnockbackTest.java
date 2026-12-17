@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
 import miuki.su.value.NumberValue;
@@ -15,7 +15,7 @@ extends Mod {
 
     @Override
     public void onEnable() {
-        Vape.debugLog("Trying to knockback " + Minecraft.thePlayer().z() + " " + Minecraft.thePlayer().N() + " " + Minecraft.thePlayer().h());
+        MiukiClient.debugLog("Trying to knockback " + Minecraft.thePlayer().z() + " " + Minecraft.thePlayer().N() + " " + Minecraft.thePlayer().h());
         Minecraft.thePlayer().E((Double)this.xValue.getValue(), (Double)this.yValue.getValue(), (Double)this.zValue.getValue());
         this.setEnabled(false);
     }

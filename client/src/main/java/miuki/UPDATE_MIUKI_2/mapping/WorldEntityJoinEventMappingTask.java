@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventEntityJoinWorld;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -11,7 +11,7 @@ public class WorldEntityJoinEventMappingTask
 extends JavassistMappingTask {
     @Override
     public void transform() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().Cy.q;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().Cy.q;
         String string = ForgeVersion.MC_1_20_6.d() ? "$1" : "$2";
         this.c(mappingMethod, EventEntityJoinWorld.class, string);
     }

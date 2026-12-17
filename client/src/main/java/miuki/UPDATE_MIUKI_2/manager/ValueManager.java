@@ -3,7 +3,7 @@ package miuki.su.manager;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Macro;
 import miuki.su.module.Mod;
 import miuki.su.module.UtilityMod;
@@ -35,7 +35,7 @@ public class ValueManager {
 
 
     private void loadConfigSettings(JsonObject serializedValue) {
-        for (Mod mod : Vape.INSTANCE.getModManager().getAllModules()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().getAllModules()) {
             if (!(mod instanceof ConfigSettingsModule)) continue;
             ((ConfigSettingsModule)mod).loadMatchingValues(serializedValue);
         }

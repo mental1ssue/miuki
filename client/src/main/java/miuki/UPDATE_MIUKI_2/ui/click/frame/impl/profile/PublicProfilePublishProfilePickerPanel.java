@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.GuiMouseEvent;
@@ -37,7 +37,7 @@ extends PanelComponent {
         IconTextActionRowComponent iconTextActionRowComponent = new IconTextActionRowComponent("Current settings");
         iconTextActionRowComponent.o(this.A());
         iconTextActionRowComponent.setClickListener(() -> {
-            UUID uUID = Vape.INSTANCE.getProfilesManager().getActiveProfile().getOnlineId();
+            UUID uUID = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile().getOnlineId();
             Profile profile = new Profile("Current settings", "4.21");
             profile.setDraft(true);
             profile.setOnlineId(uUID);
@@ -60,8 +60,8 @@ extends PanelComponent {
         panelComponent.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
         panelComponent.t(panelComponent.L());
         this.h(panelComponent, "widthwrap");
-        List<Profile> list = Vape.INSTANCE.getPublicProfileManager().getDerivedProfiles();
-        for (Profile profile : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+        List<Profile> list = MiukiClient.INSTANCE.getPublicProfileManager().getDerivedProfiles();
+        for (Profile profile : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
             if (list.contains(profile)) continue;
             IconTextActionRowComponent iconTextActionRowComponent2 = new IconTextActionRowComponent(profile.getName());
             iconTextActionRowComponent2.o(this.A());

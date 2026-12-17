@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.ITramsformNode;
 import miuki.su.asm.helper.DescUtils;
 import miuki.su.asm.helper.TypedIndexedLocal;
@@ -16,7 +16,7 @@ extends ClassTransformer {
 
     @Override
     public void transform() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().RY.J;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().RY.J;
         if (ForgeVersion.MC_1_21_4.d()) {
             this.injectEventAtEntry(mappingMethod, EventPreRenderTick.class, new TypedIndexedLocal(1, DescUtils.getDescriptor(MappedClasses.uy)).setDescriptorClass(Object.class));
             this.injectEventAtExit(mappingMethod, EventPostRenderTick.class, new ITramsformNode[0]);

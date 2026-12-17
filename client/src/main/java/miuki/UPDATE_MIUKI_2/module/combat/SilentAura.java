@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
@@ -202,7 +202,7 @@ extends Mod {
         if (RotationUtil.a(Minecraft.thePlayer(), candidate) > ((Double)this.maxAngle.getValue()).intValue() / 2) {
             return false;
         }
-        if (Vape.INSTANCE.getFriendManager().isFriend(candidate)) {
+        if (MiukiClient.INSTANCE.getFriendManager().isFriend(candidate)) {
             return false;
         }
         if (candidate.equals(Minecraft.thePlayer().S$src$Lgg_vape_wrapper_impl_Entity_$dgzs12())) {
@@ -361,7 +361,7 @@ extends Mod {
             return;
         }
         if (clicker == null) {
-            clicker = Vape.INSTANCE.getModManager().getMod(SilentAuraClicker.class);
+            clicker = MiukiClient.INSTANCE.getModManager().getMod(SilentAuraClicker.class);
         }
         if (!clicker.isEnabled()) {
             clicker.setEnabled(true);
@@ -637,7 +637,7 @@ extends Mod {
 
     private boolean shouldSkip() {
         if (freecam == null) {
-            freecam = Vape.INSTANCE.getModManager().getMod(Freecam.class);
+            freecam = MiukiClient.INSTANCE.getModManager().getMod(Freecam.class);
         }
         return this.toggledOff || freecam != null && freecam.isEnabled() || this.breakingBlocks || this.rotationClaim.isBlockedFor(this) && !this.rotationClaim.acquire(this, true);
     }

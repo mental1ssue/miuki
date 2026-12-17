@@ -1,6 +1,6 @@
 package miuki.su.event.listener;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
 import miuki.su.event.impl.EventPreRenderTick;
@@ -27,7 +27,7 @@ implements EventListener {
 
     private ClientSettings getClientSettings() {
         if (this.clientSettings == null) {
-            this.clientSettings = Vape.INSTANCE.getModManager().getMod(ClientSettings.class);
+            this.clientSettings = MiukiClient.INSTANCE.getModManager().getMod(ClientSettings.class);
         }
         return this.clientSettings;
     }

@@ -1,6 +1,6 @@
 package miuki.su.module.utility;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
 import miuki.su.input.KeyBindingHelper;
@@ -203,7 +203,7 @@ implements InventoryActionModule {
     @EventHandler
     public void onTick(EventPrePlayerTick event) {
         Container container;
-        if (Vape.INSTANCE.getModManager().isOtherInventoryActionActive(AutoHotbar.class) || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+        if (MiukiClient.INSTANCE.getModManager().isOtherInventoryActionActive(AutoHotbar.class) || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             this.clickQueue.clear();
             this.clickTimer.reset();
             this.touchedSlots.clear();

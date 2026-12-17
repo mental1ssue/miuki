@@ -1,6 +1,6 @@
 package miuki.su.module.render.esp;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPreRenderLiving;
 import miuki.su.event.impl.EventRender2D;
@@ -41,7 +41,7 @@ extends SubModule<ESP> {
         if (OffscreenRenderContext.isRenderingOffscreen()) {
             return;
         }
-        SmoothFontRenderer fontRenderer = Vape.INSTANCE.getFontManager().W(0.9, true);
+        SmoothFontRenderer fontRenderer = MiukiClient.INSTANCE.getFontManager().W(0.9, true);
         OpenGlBackendHolder.backend.pushMatrix();
         float renderScale = 1.0f;
         float coordinateScale = 2.0f;
@@ -171,7 +171,7 @@ extends SubModule<ESP> {
                     if (this.parentEsp.useDisplayName.getEffectiveValue().booleanValue()) {
                         displayName = displayName.replaceAll(NON_ASCII_PATTERN, "");
                     }
-                    if (friend && (friendEntry = Vape.INSTANCE.getFriendManager().findTargetedFriend(projectedEntityBounds.context.getName())) != null) {
+                    if (friend && (friendEntry = MiukiClient.INSTANCE.getFriendManager().findTargetedFriend(projectedEntityBounds.context.getName())) != null) {
                         displayName = friendEntry.getDisplayName();
                     }
                     textWidth = fontRenderer.N(displayName);

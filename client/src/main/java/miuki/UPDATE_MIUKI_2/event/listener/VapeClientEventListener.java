@@ -18,7 +18,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-public class VapeClientEventListener
+public class miukiclientEventListener
 implements EventListener {
     private final TimerUtil resourceCheckTimer = new TimerUtil();
     private Set<String> resourceManagerEntries;

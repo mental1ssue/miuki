@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.PublicProfile;
@@ -36,7 +36,7 @@ extends GuiComponent {
         this.contentPanel = new PanelComponent(d, d2);
         this.contentPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.contentPanel.setShowDisabledOverlay(false);
-        this.avatar = new PublicProfileUserAvatarComponent(Vape.INSTANCE.getAccountInfo().getUserId(), 10.0, 10.0);
+        this.avatar = new PublicProfileUserAvatarComponent(MiukiClient.INSTANCE.getAccountInfo().getUserId(), 10.0, 10.0);
         this.avatar.setInset(2.0f);
         this.submitOrCloseButton = new IconButtonComponent("newclose", 0.8);
         this.submitOrCloseButton.setNormalColor(PublicProfileReviewReplyComposerComponent.J.f);
@@ -74,7 +74,7 @@ extends GuiComponent {
     private void handleResponseSaved(PublicProfileReview publicProfileReview, ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
             PublicProfileManager.showWarning("Failed to leave response.");
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {

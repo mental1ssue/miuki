@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventChatMessageRender;
 import miuki.su.mapping.EventInjectionSpec;
 import miuki.su.mapping.JavassistMappingTask;
@@ -19,7 +19,7 @@ extends JavassistMappingTask {
     }
 
     private void registerChatMessageRenderEvent() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().chatMessageRenderTarget.addMessageMethod;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().chatMessageRenderTarget.addMessageMethod;
         if (mappingMethod != null && !mappingMethod.hasResolutionFailed()) {
             EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventChatMessageRender.class);
             eventInjectionSpec.setConstructorArguments("$0, $1, $2, $3");

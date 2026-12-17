@@ -1,6 +1,6 @@
 package miuki.su.utils.network;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.utils.network.PacketDispatchMarkerRegistry;
 import miuki.su.wrapper.impl.NetworkManager;
@@ -31,7 +31,7 @@ public class PacketDispatchTask {
                 }
                 catch (Exception exception) {
                     if (!this.A()) break block6;
-                    Vape.logThrowable(exception);
+                    MiukiClient.logThrowable(exception);
                 }
             }
         }

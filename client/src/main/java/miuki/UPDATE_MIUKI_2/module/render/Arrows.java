@@ -1,6 +1,6 @@
 package miuki.su.module.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventRender2D;
 import miuki.su.event.impl.EventRender3D;
@@ -155,13 +155,13 @@ extends Mod {
             return false;
         }
         EntityPlayer player = new EntityPlayer(entity.getObject());
-        if (Vape.INSTANCE.getClientSettings().isBot(player)) {
+        if (MiukiClient.INSTANCE.getClientSettings().isBot(player)) {
             return false;
         }
-        if (Vape.INSTANCE.getClientSettings().isTeammate(player)) {
+        if (MiukiClient.INSTANCE.getClientSettings().isTeammate(player)) {
             return false;
         }
-        return !Vape.INSTANCE.getFriendManager().isFriend(player.getName());
+        return !MiukiClient.INSTANCE.getFriendManager().isFriend(player.getName());
     }
 
     public Arrows() {

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.PublicProfile;
@@ -45,7 +45,7 @@ extends GuiComponent {
     private void lambda$submit$4(boolean bl, boolean bl2, ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
             PublicProfileManager.showWarning("Failed to leave review.");
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -121,7 +121,7 @@ extends GuiComponent {
         this.container = new PanelComponent(20.0, 20.0);
         this.container.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("widthwrap");
         this.container.setShowDisabledOverlay(false);
-        this.avatar = new PublicProfileUserAvatarComponent(Vape.INSTANCE.getAccountInfo().getUserId(), 15.0, 15.0);
+        this.avatar = new PublicProfileUserAvatarComponent(MiukiClient.INSTANCE.getAccountInfo().getUserId(), 15.0, 15.0);
         this.avatar.setInset(2.0f);
         Color color = bl ? PublicProfileReviewComposerComponent.J.B : PublicProfileReviewComposerComponent.J.d;
         Color color2 = bl ? PublicProfileReviewComposerComponent.J.O : PublicProfileReviewComposerComponent.J.c;

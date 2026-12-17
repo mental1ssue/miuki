@@ -3,7 +3,7 @@ package miuki.su.manager.client;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.value.Value;
 import java.util.ArrayList;
@@ -20,13 +20,13 @@ public class IndependentSettingsManager {
             result.add((JsonElement)value.toJson(false));
         }
         JsonObject enemies = new JsonObject();
-        enemies.add("enemies", (JsonElement)Vape.INSTANCE.getEnemyManager().toJson());
+        enemies.add("enemies", (JsonElement)MiukiClient.INSTANCE.getEnemyManager().toJson());
         result.add((JsonElement)enemies);
         JsonObject frames = new JsonObject();
         frames.add("frames", (JsonElement)ClientSettings.INSTANCE.serializeFrameStates());
         result.add((JsonElement)frames);
         JsonObject inventoryManager = new JsonObject();
-        inventoryManager.add("inventoryManager", (JsonElement)Vape.INSTANCE.getInventoryFilterPresetRegistry().toJson());
+        inventoryManager.add("inventoryManager", (JsonElement)MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().toJson());
         result.add((JsonElement)inventoryManager);
         return result;
     }
@@ -50,11 +50,11 @@ public class IndependentSettingsManager {
             }
             if (setting.get("enemies") != null && !setting.get("enemies").isJsonNull()) {
                 nestedArray = setting.get("enemies").getAsJsonArray();
-                Vape.INSTANCE.getEnemyManager().loadJson(nestedArray);
+                MiukiClient.INSTANCE.getEnemyManager().loadJson(nestedArray);
             }
             if (setting.get("frames") != null && !setting.get("frames").isJsonNull()) {
                 nestedArray = setting.get("frames").getAsJsonArray();
-                if (!Vape.INSTANCE.getPublicProfileSettings().framePositionsPerProfile.getEffectiveValue().booleanValue()) {
+                if (!MiukiClient.INSTANCE.getPublicProfileSettings().framePositionsPerProfile.getEffectiveValue().booleanValue()) {
                     JsonArray wrappedFrameStates = new JsonArray();
                     wrappedFrameStates.add((JsonElement)nestedArray);
                     ClientSettings.INSTANCE.loadFrameStates(wrappedFrameStates);
@@ -62,7 +62,7 @@ public class IndependentSettingsManager {
             }
             if (setting.get("inventoryManager") == null || setting.get("inventoryManager").isJsonNull()) continue;
             JsonObject inventoryManager = setting.get("inventoryManager").getAsJsonObject();
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().loadJson(inventoryManager);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().loadJson(inventoryManager);
         }
     }
 

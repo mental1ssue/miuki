@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -97,7 +97,7 @@ extends Mapping {
             MRenderLivingBase mRenderLivingBase3 = this;
             this.r = this.Y(string3, bl3, clazz4, classArray);
         } else {
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 Class<List> clazz = List.class;
                 boolean bl = true;
                 String string = "layerRenderers";

@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.utils.render.BufferedGuiRenderPrimitives;
 import miuki.su.utils.render.EntityModelRenderBackend;
@@ -123,8 +123,8 @@ implements EntityModelRenderBackend {
             }
         }
         catch (Exception exception) {
-            Vape.debugLog(CAPTURE_ERROR_PREFIX + exception.getMessage());
-            Vape.logThrowable(exception);
+            MiukiClient.debugLog(CAPTURE_ERROR_PREFIX + exception.getMessage());
+            MiukiClient.logThrowable(exception);
         }
     }
 

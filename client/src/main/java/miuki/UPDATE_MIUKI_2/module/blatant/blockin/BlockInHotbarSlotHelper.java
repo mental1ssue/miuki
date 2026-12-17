@@ -1,6 +1,6 @@
 package miuki.su.module.blatant.blockin;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.inventory.InventoryClick;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.combat.AttackPacketTimingTracker;
@@ -40,7 +40,7 @@ public class BlockInHotbarSlotHelper {
         }
         ItemStack heldItem = player.B$src$Lgg_vape_wrapper_impl_ItemStack_$impdvt();
         ItemMappingEntry mlgItem = BlockPlacementUtility.getEmptyBucketItem();
-        boolean alreadyHoldingItem = mlgItem.equals(Vape.INSTANCE.getItemStackResolver().resolve(heldItem));
+        boolean alreadyHoldingItem = mlgItem.equals(MiukiClient.INSTANCE.getItemStackResolver().resolve(heldItem));
         Slot slot = BlockPlacementUtility.findHotbarSlot(mlgItem);
         if (!alreadyHoldingItem) {
             Slot candidateSlot = slot == null || slot.isNull() ? this.findEmptyBucketSlot(mlgItem) : slot;

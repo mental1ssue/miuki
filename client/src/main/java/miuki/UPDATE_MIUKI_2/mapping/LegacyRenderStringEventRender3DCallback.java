@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.EventRender3DCallback;
 import miuki.su.mapping.InsertedCallbackMarker;
 import miuki.su.render.OffscreenRenderContext;
@@ -22,7 +22,7 @@ extends InsertedCallbackMarker {
                 eventRender3DCallback.fire();
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
     }

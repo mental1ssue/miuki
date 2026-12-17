@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventEntityJoinWorld;
 import miuki.su.event.impl.EventPreTick;
@@ -87,8 +87,8 @@ extends Mod {
     private boolean isValidArrowOwner(EntityPlayerSP player, Entity owner) {
         if (owner != null && owner.isNotNull() && owner.isInstance(MappedClasses.Yl)) {
             EntityPlayer ownerPlayer = new EntityPlayer(owner);
-            return !Vape.INSTANCE.getClientSettings().isTeammate(player, ownerPlayer)
-                    && !Vape.INSTANCE.getFriendManager().isFriend(ownerPlayer);
+            return !MiukiClient.INSTANCE.getClientSettings().isTeammate(player, ownerPlayer)
+                    && !MiukiClient.INSTANCE.getFriendManager().isFriend(ownerPlayer);
         }
         return true;
     }
@@ -336,7 +336,7 @@ extends Mod {
         if (Minecraft.currentScreen().isNull()) {
             return false;
         }
-        InvWalk invWalk = Vape.INSTANCE.getModManager().getMod(InvWalk.class);
+        InvWalk invWalk = MiukiClient.INSTANCE.getModManager().getMod(InvWalk.class);
         return invWalk == null || !invWalk.isEnabled() || !invWalk.shouldHandleCurrentScreen();
     }
 

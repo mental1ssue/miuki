@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.wrapper.Wrapper;
 
 public class TooltipFlagBridge
@@ -12,7 +12,7 @@ extends Wrapper {
 
     public static TooltipFlagBridge searchTab() {
         if (ForgeVersion.MC_1_20_6.d()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return new TooltipFlagBridge(TooltipFlagBridge.vapeInstance.getMappings().creativeTabsSearch.getSearchTab());
     }

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.online;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.manager.client.OnlineAccountState;
 import miuki.su.manager.client.OnlineConnectionManager;
 import miuki.su.manager.client.OnlineConnectionState;
@@ -102,7 +102,7 @@ extends SettingsSubpageFrame {
     }
 
     public OnlineConnectionSettingsFrame() {
-        super("vape_online", "Vape Online", false, false);
+        super("miuki_online", "Online", false, false);
         this.xq = new OnlineConnectionRetryPageComponent();
         this.xK = new OnlineAccountLinkCodePageComponent();
         this.xb = new OnlineAccountUnavailablePageComponent();
@@ -130,7 +130,7 @@ extends SettingsSubpageFrame {
             this.x(OnlineConnectionManager.INSTANCE.getConnectionState());
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

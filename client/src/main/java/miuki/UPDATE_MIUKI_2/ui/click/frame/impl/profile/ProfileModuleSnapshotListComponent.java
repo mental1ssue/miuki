@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.config.ProfileModuleSnapshot;
 import miuki.su.config.ProfileSnapshot;
@@ -88,7 +88,7 @@ extends FlowLayoutComponent {
 
     @Override
     public void u() {
-        if (!this.profile.equals(Vape.INSTANCE.getProfilesManager().getActiveProfile())) {
+        if (!this.profile.equals(MiukiClient.INSTANCE.getProfilesManager().getActiveProfile())) {
             return;
         }
         long profileRevision = this.profile.getUpdatedAt();

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.online;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.account.AccountInfo;
 import miuki.su.manager.client.OnlineConnectionManager;
 import miuki.su.manager.client.OnlineSettings;
@@ -92,16 +92,16 @@ extends OnlineConnectionSettingsPageComponent {
     private static void lambda$new$0() {
         String username = currentUsername();
         ClipboardUtil.setText(username);
-        Vape.INSTANCE.getNotificationManager().show("Copied", "Copied " + username, NotificationType.INFO, 5000L);
+        MiukiClient.INSTANCE.getNotificationManager().show("Copied", "Copied " + username, NotificationType.INFO, 5000L);
     }
 
     private static String currentUsername() {
-        AccountInfo accountInfo = Vape.INSTANCE == null ? null : Vape.INSTANCE.getAccountInfo();
+        AccountInfo accountInfo = MiukiClient.INSTANCE == null ? null : MiukiClient.INSTANCE.getAccountInfo();
         return accountInfo == null || accountInfo.getUsername() == null ? "User" : accountInfo.getUsername();
     }
 
     private static long currentUserId() {
-        AccountInfo accountInfo = Vape.INSTANCE == null ? null : Vape.INSTANCE.getAccountInfo();
+        AccountInfo accountInfo = MiukiClient.INSTANCE == null ? null : MiukiClient.INSTANCE.getAccountInfo();
         return accountInfo == null ? -1L : accountInfo.getUserId();
     }
 

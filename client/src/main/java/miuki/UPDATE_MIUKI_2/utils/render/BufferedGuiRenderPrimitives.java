@@ -62,7 +62,7 @@ public class BufferedGuiRenderPrimitives {
         float maxV = 1.0f;
         float textureWidth = texture.width;
         float textureHeight = texture.height;
-        TextureAtlas textureAtlas = TextureAtlasRegistry.getInstance().get("vape_texture");
+        TextureAtlas textureAtlas = TextureAtlasRegistry.getInstance().get("miuki_texture");
         if (textureAtlas.getTexture() != null && texture.textureId == textureAtlas.getTexture().textureId) {
             TextureAtlasRegion textureAtlasRegion = textureAtlas.getRegion(regionName);
             if (textureAtlasRegion == null) {

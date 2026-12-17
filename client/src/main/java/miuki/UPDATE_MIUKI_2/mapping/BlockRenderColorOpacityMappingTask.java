@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventBlockRenderColorOpacity;
 import miuki.su.mapping.EventInjectionSpec;
 import miuki.su.mapping.JavassistMappingTask;
@@ -17,7 +17,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().qZ.b;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().qZ.b;
         EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventBlockRenderColorOpacity.class);
         eventInjectionSpec.setInsertBefore(false);
         eventInjectionSpec.setConstructorArguments(c);

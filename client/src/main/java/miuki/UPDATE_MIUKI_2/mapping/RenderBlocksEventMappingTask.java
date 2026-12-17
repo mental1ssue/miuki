@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventBlockFluidRender;
 import miuki.su.event.impl.EventBlockRenderBounds;
 import miuki.su.event.impl.EventLegacyXRayRenderFaceXNeg;
@@ -22,37 +22,37 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderBlockByRenderTypeMethod;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderBlockByRenderTypeMethod;
         EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventBlockRenderBounds.class);
         eventInjectionSpec.setConstructorArguments("$0, $1");
         eventInjectionSpec.setReturnExpression("false");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderStandardBlockMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderStandardBlockMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventBlockFluidRender.class);
         eventInjectionSpec.setConstructorArguments("$0, $1, $2, $3, $4");
         eventInjectionSpec.setReturnExpression("$event.isResult()");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderFaceXNegMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderFaceXNegMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventLegacyXRayRenderFaceYNeg.class);
         eventInjectionSpec.setConstructorArguments("$1");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderFaceXPosMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderFaceXPosMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventLegacyXRayRenderFaceYPos.class);
         eventInjectionSpec.setConstructorArguments("$1");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderFaceYNegMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderFaceYNegMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventLegacyXRayRenderFaceZNeg.class);
         eventInjectionSpec.setConstructorArguments("$1");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderFaceYPosMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderFaceYPosMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventLegacyXRayRenderFaceZPos.class);
         eventInjectionSpec.setConstructorArguments("$1");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderFaceZNegMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderFaceZNegMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventLegacyXRayRenderFaceXNeg.class);
         eventInjectionSpec.setConstructorArguments("$1");
         this.registerEventInjection(eventInjectionSpec);
-        mappingMethod = Vape.INSTANCE.getMappings().renderBlocks.renderFaceZPosMethod;
+        mappingMethod = MiukiClient.INSTANCE.getMappings().renderBlocks.renderFaceZPosMethod;
         eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventLegacyXRayRenderFaceXPos.class);
         eventInjectionSpec.setConstructorArguments("$1");
         this.registerEventInjection(eventInjectionSpec);

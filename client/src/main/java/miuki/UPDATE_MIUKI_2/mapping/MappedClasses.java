@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.helper.DescUtils;
 import miuki.su.mapping.runtime.RuntimeNameMappingRegistry;
 import miuki.su.runtime.NativeBridge;
@@ -667,7 +667,7 @@ public class MappedClasses {
         lA = MappedClasses.m("java/lang/System");
         lJ = ForgeVersion.MC_1_7_10.Y() ? "net/minecraftforge/" : "cpw/mods/";
         F0 = lJ.replace("/", ".");
-        if (ForgeVersion.MC_1_7_10.L() && !Vape.INSTANCE.isForgeAbsent()) {
+        if (ForgeVersion.MC_1_7_10.L() && !MiukiClient.INSTANCE.isForgeAbsent()) {
             S = MappedClasses.m(lJ + "fml/common/eventhandler/Event");
             x = MappedClasses.m("net/minecraftforge/client/event/RenderLivingEvent$Specials$Pre");
         }
@@ -1427,17 +1427,17 @@ public class MappedClasses {
         if (string3 != null) {
             string = string3;
         }
-        if ((bl2 = Vape.INSTANCE.isForgeAbsent()) && Vape.INSTANCE.isVanillaMinecraftPresent() && ForgeVersion.MC_1_20_6.d()) {
+        if ((bl2 = MiukiClient.INSTANCE.isForgeAbsent()) && MiukiClient.INSTANCE.isVanillaMinecraftPresent() && ForgeVersion.MC_1_20_6.d()) {
             bl2 = false;
         }
-        if (!Vape.INSTANCE.isForgeRemapActive()) {
+        if (!MiukiClient.INSTANCE.isForgeRemapActive()) {
             try {
                 Class<?> clazz = Class.forName(string.replace("/", "."), true, MappedClasses.class.getClassLoader());
                 return clazz;
             }
             catch (ClassNotFoundException classNotFoundException) {
                 if (!bl) {
-                    Vape.debugLog("Failed get class " + string);
+                    MiukiClient.debugLog("Failed get class " + string);
                 }
                 return null;
             }
@@ -1447,7 +1447,7 @@ public class MappedClasses {
             if (string.contains("net/minecraftforge") || string.contains("cpw/mods/")) {
                 return null;
             }
-            if (Vape.mappingsLoaded && Vape.INSTANCE.isVanillaMinecraftPresent() && string.startsWith("net/minecraft") && !string.contains("$")) {
+            if (MiukiClient.mappingsLoaded && MiukiClient.INSTANCE.isVanillaMinecraftPresent() && string.startsWith("net/minecraft") && !string.contains("$")) {
                 try {
                     Class.forName(string.replace("/", "."), true, MappedClasses.class.getClassLoader());
                 }

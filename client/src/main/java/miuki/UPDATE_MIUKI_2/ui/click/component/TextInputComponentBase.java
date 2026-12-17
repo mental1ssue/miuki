@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.KeyboardInput;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.GuiMouseEvent;
@@ -190,7 +190,7 @@ implements FocusableComponent {
                 this.setText(updatedText);
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
     }
@@ -584,7 +584,7 @@ implements FocusableComponent {
     }
 
     private SmoothFontRenderer getTextFontRenderer() {
-        double uiScale = Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+        double uiScale = MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
         if (this.cachedFontRenderer == null || this.cachedUiScale != uiScale) {
             this.cachedFontRenderer = this.alternateFontEnabled ? this.getAlternateFontRenderer(this.fontScale) : this.getFontRenderer((double)this.fontScale);
             this.cachedUiScale = uiScale;

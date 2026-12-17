@@ -1,6 +1,6 @@
 package miuki.su.module.macro;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.input.KeyBindingInputState;
 import miuki.su.mapping.MappedClasses;
@@ -59,7 +59,7 @@ implements MacroAction {
             this.originalHotbarSlot = Minecraft.thePlayer().V$src$Lgg_vape_wrapper_impl_InventoryPlayer_$erqak6().v();
             Minecraft.thePlayer().V$src$Lgg_vape_wrapper_impl_InventoryPlayer_$erqak6().g(targetHotbarSlot);
             this.timer.reset();
-            Animations animations = Vape.INSTANCE.getModManager().getMod(Animations.class);
+            Animations animations = MiukiClient.INSTANCE.getModManager().getMod(Animations.class);
             if (ClientSettings.isUseItemButtonDown()) {
                 if (((Mod)animations).isEnabled() && animations.requiresMouseDown() && ClientSettings.isKeyBindingDown(Minecraft.gameSettings().b$src$Lgg_vape_wrapper_impl_KeyBinding_$1yi3362())) {
                     if (animations.getActiveMode().isBlocking() && !animations.getActiveMode().shouldBlock()) {

@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.GpuVendor;
 import org.lwjgl.opengl.GL11;
 
@@ -31,7 +31,7 @@ public class OpenGlDeviceInfo {
             gpuVendor = OpenGlDeviceInfo.detectGpuVendor(vendor);
         }
         catch (Exception exception) {
-            Vape.debugLog("Error getting OpenGL: " + exception.getMessage());
+            MiukiClient.debugLog("Error getting OpenGL: " + exception.getMessage());
         }
     }
 
@@ -80,26 +80,26 @@ public class OpenGlDeviceInfo {
 
     private static void logCapabilities() {
         try {
-            Vape.debugLog("MAX_TEXTURE_SIZE - " + GL11.glGetInteger((int)3379));
-            Vape.debugLog("MAX_TEXTURE_UNITS - " + GL11.glGetInteger((int)34930));
-            Vape.debugLog("MAX_VERTEX_ATTRIBS - " + GL11.glGetInteger((int)34921));
-            Vape.debugLog("MAX_COLOR_ATTACHMENTS - " + GL11.glGetInteger((int)36063));
-            Vape.debugLog("MAX_VIEWPORT_WIDTH - " + GL11.glGetInteger((int)3386));
-            Vape.debugLog("MAX_VERTEX_UNIFORM_COMPONENTS - " + GL11.glGetInteger((int)35658));
-            Vape.debugLog("MAX_FRAGMENT_UNIFORM_COMPONENTS - " + GL11.glGetInteger((int)35657));
+            MiukiClient.debugLog("MAX_TEXTURE_SIZE - " + GL11.glGetInteger((int)3379));
+            MiukiClient.debugLog("MAX_TEXTURE_UNITS - " + GL11.glGetInteger((int)34930));
+            MiukiClient.debugLog("MAX_VERTEX_ATTRIBS - " + GL11.glGetInteger((int)34921));
+            MiukiClient.debugLog("MAX_COLOR_ATTACHMENTS - " + GL11.glGetInteger((int)36063));
+            MiukiClient.debugLog("MAX_VIEWPORT_WIDTH - " + GL11.glGetInteger((int)3386));
+            MiukiClient.debugLog("MAX_VERTEX_UNIFORM_COMPONENTS - " + GL11.glGetInteger((int)35658));
+            MiukiClient.debugLog("MAX_FRAGMENT_UNIFORM_COMPONENTS - " + GL11.glGetInteger((int)35657));
         }
         catch (Exception exception) {
-            Vape.debugLog("Failed to collect GPU capabilities: " + exception.getMessage());
+            MiukiClient.debugLog("Failed to collect GPU capabilities: " + exception.getMessage());
         }
     }
 
     public static void logDeviceInfo() {
-        Vape.debugLog("===== Graphics Information =====");
-        Vape.debugLog("Vendor: " + gpuVendor.name() + " (" + vendorName + ")");
-        Vape.debugLog("Device Name: " + rendererName);
-        Vape.debugLog("Driver Version: " + versionName);
-        Vape.debugLog("---GPU Capabilities---");
+        MiukiClient.debugLog("===== Graphics Information =====");
+        MiukiClient.debugLog("Vendor: " + gpuVendor.name() + " (" + vendorName + ")");
+        MiukiClient.debugLog("Device Name: " + rendererName);
+        MiukiClient.debugLog("Driver Version: " + versionName);
+        MiukiClient.debugLog("---GPU Capabilities---");
         OpenGlDeviceInfo.logCapabilities();
-        Vape.debugLog("================================");
+        MiukiClient.debugLog("================================");
     }
 }

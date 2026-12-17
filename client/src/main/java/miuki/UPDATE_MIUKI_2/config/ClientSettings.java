@@ -1,6 +1,6 @@
 package miuki.su.config;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.BindSet;
 import miuki.su.input.GlfwToVirtualKeyCodeMap;
 import miuki.su.input.KeyBindingInputState;
@@ -166,11 +166,11 @@ public class ClientSettings {
 
     public MutableColor resolveEntityColor(RenderEntityContext context) {
         String entityName = context.getName();
-        if (Vape.INSTANCE.getFriendManager().isFriend(entityName) && Vape.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
-            return Vape.INSTANCE.getFriendManager().friendColor.getMutableColor();
+        if (MiukiClient.INSTANCE.getFriendManager().isFriend(entityName) && MiukiClient.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
+            return MiukiClient.INSTANCE.getFriendManager().friendColor.getMutableColor();
         }
-        if (Vape.INSTANCE.getEnemyManager().isEnemy(entityName) && Vape.INSTANCE.getEnemyManager().useColor.getEffectiveValue().booleanValue()) {
-            return Vape.INSTANCE.getEnemyManager().enemyColor.getMutableColor();
+        if (MiukiClient.INSTANCE.getEnemyManager().isEnemy(entityName) && MiukiClient.INSTANCE.getEnemyManager().useColor.getEffectiveValue().booleanValue()) {
+            return MiukiClient.INSTANCE.getEnemyManager().enemyColor.getMutableColor();
         }
         return this.resolveTeamColor(context);
     }
@@ -199,7 +199,7 @@ public class ClientSettings {
         if (rejectRotationBlocked && RotationUtil.k(livingEntity)) {
             return false;
         }
-        if (Vape.INSTANCE.getFriendManager().isFriend(livingEntity)) {
+        if (MiukiClient.INSTANCE.getFriendManager().isFriend(livingEntity)) {
             return false;
         }
         if (this.isTeammate(player, entity)) {

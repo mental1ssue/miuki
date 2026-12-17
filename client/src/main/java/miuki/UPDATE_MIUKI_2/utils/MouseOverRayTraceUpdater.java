@@ -1,6 +1,6 @@
 package miuki.su.utils;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.blatant.HitBoxes;
 import miuki.su.module.combat.Reach;
@@ -213,8 +213,8 @@ public class MouseOverRayTraceUpdater {
 
     public static void b(boolean bl) {
         if (t == null) {
-            t = Vape.INSTANCE.getModManager().getMod(Reach.class);
-            s = Vape.INSTANCE.getModManager().getMod(HitBoxes.class);
+            t = MiukiClient.INSTANCE.getModManager().getMod(Reach.class);
+            s = MiukiClient.INSTANCE.getModManager().getMod(HitBoxes.class);
         }
         if (Minecraft.thePlayer().isNull()) {
             return;

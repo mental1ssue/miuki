@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcher;
 import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherGroup;
 import miuki.su.module.utility.inventory.cleaner.InventoryItemMatcherRegistry;
@@ -29,7 +29,7 @@ public class ImageRenderer {
 
     public static double getImageHeight(String resourceName) {
         if (GuiRenderPrimitives.d()) {
-            TextureAtlas textureAtlas = TextureAtlasRegistry.getInstance().get("vape_texture");
+            TextureAtlas textureAtlas = TextureAtlasRegistry.getInstance().get("miuki_texture");
             if (textureAtlas.getRegion(resourceName) == null) {
                 ImageRenderer.loadImage(resourceName);
             }
@@ -88,7 +88,7 @@ public class ImageRenderer {
         }
         try {
             String resourcePath = "textures/" + resourceName + ".png";
-            byte[] resourceData = Vape.readResource(resourcePath);
+            byte[] resourceData = MiukiClient.readResource(resourcePath);
             if (resourceData == null || resourceData.length == 0) {
                 if ("world".equals(resourceName)) {
                     return null;
@@ -108,7 +108,7 @@ public class ImageRenderer {
             return texture;
         }
         catch (IOException exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             return null;
         }
     }
@@ -154,7 +154,7 @@ public class ImageRenderer {
     }
 
     public static void preloadResources() {
-        ImageRenderer.loadResource("vapelogo", true, false);
+        ImageRenderer.loadResource("miukilogo", true, false);
         ImageRenderer.loadResource("v4", true, false);
         ImageRenderer.loadResource("lmb", true, false);
         ImageRenderer.loadResource("rmb", true, false);
@@ -187,7 +187,7 @@ public class ImageRenderer {
 
     public static double getImageWidth(String resourceName) {
         if (GuiRenderPrimitives.d()) {
-            TextureAtlas textureAtlas = TextureAtlasRegistry.getInstance().get("vape_texture");
+            TextureAtlas textureAtlas = TextureAtlasRegistry.getInstance().get("miuki_texture");
             if (textureAtlas.getRegion(resourceName) == null) {
                 ImageRenderer.loadImage(resourceName);
             }

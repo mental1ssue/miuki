@@ -1,6 +1,6 @@
 package miuki.su.manager.client;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.FriendRequestManager;
 import miuki.su.friend.LocalOnlineFriend;
 import miuki.su.friend.OnlineFriendCache;
@@ -67,7 +67,7 @@ public class OnlineManager {
         this.partyManager.clear();
         this.localFriend.setMinecraftUsername("");
         this.localFriend.setMinecraftServer(null);
-        Vape.INSTANCE.getOnlineFriendManager().clearFriends();
+        MiukiClient.INSTANCE.getOnlineFriendManager().clearFriends();
         this.activityManager.resetForWorldChange();
         this.inventoryTracker.reset();
     }

@@ -1,6 +1,6 @@
 package miuki.su.module.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventRenderTracers3D;
 import miuki.su.mapping.MappedClasses;
@@ -82,16 +82,16 @@ extends Mod {
             if (!entity.isInstance(MappedClasses.zm) || entity.equals(player)) continue;
             EntityLivingBase livingEntity = new EntityLivingBase(entity);
             RenderEntityContext context = RenderEntityContextCache.getOrCreate(livingEntity, player);
-            if (context.isSyntheticEntity() || !this.showInvisibles.getEffectiveValue().booleanValue() && context.isInvisibleWithoutEquipment() || context.isBot() || this.enemyOnly.getEffectiveValue().booleanValue() && (this.enemyListOnly.getEffectiveValue() != false ? !context.isEnemy() : !Vape.INSTANCE.getClientSettings().isValidTarget(entity, false))) continue;
+            if (context.isSyntheticEntity() || !this.showInvisibles.getEffectiveValue().booleanValue() && context.isInvisibleWithoutEquipment() || context.isBot() || this.enemyOnly.getEffectiveValue().booleanValue() && (this.enemyListOnly.getEffectiveValue() != false ? !context.isEnemy() : !MiukiClient.INSTANCE.getClientSettings().isValidTarget(entity, false))) continue;
             float distance = (float)context.getDistance();
             if (entity.isInstance(MappedClasses.lG)) {
                 if (!this.renderPlayers.getEffectiveValue().booleanValue() || this.playerDistanceCheck.getEffectiveValue().booleanValue() && ((double)distance < this.playerDistance.getMinimumValue() || (double)distance > this.playerDistance.getMaximumValue())) continue;
-                if (context.isFriend() && Vape.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
-                    this.entries.put(livingEntity, new RenderEntityContextEntry(context, Vape.INSTANCE.getFriendManager().friendColor.getMutableColor()));
+                if (context.isFriend() && MiukiClient.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
+                    this.entries.put(livingEntity, new RenderEntityContextEntry(context, MiukiClient.INSTANCE.getFriendManager().friendColor.getMutableColor()));
                     continue;
                 }
-                if (context.isEnemy() && Vape.INSTANCE.getEnemyManager().useColor.getEffectiveValue().booleanValue()) {
-                    this.entries.put(livingEntity, new RenderEntityContextEntry(context, Vape.INSTANCE.getEnemyManager().enemyColor.getMutableColor()));
+                if (context.isEnemy() && MiukiClient.INSTANCE.getEnemyManager().useColor.getEffectiveValue().booleanValue()) {
+                    this.entries.put(livingEntity, new RenderEntityContextEntry(context, MiukiClient.INSTANCE.getEnemyManager().enemyColor.getMutableColor()));
                     continue;
                 }
                 this.entries.put(livingEntity, new RenderEntityContextEntry(context, this.playerColor.getMutableColor()));

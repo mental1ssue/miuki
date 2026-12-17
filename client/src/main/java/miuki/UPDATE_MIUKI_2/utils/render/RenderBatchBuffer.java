@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.BufferedGuiRenderPrimitives;
 import miuki.su.utils.render.FloatBufferObject;
 import miuki.su.utils.render.GlImageTexture;
@@ -68,7 +68,7 @@ public class RenderBatchBuffer {
             OpenGlBackendHolder.backend.enableCapability(2848);
         }
         if (this.topology == null) {
-            Vape.debugLog("Drawmode null: something fucked up");
+            MiukiClient.debugLog("Drawmode null: something fucked up");
             return;
         }
         int previousTextureId = GL11.glGetInteger((int)32873);

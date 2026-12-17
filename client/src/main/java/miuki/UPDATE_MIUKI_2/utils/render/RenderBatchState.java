@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.blatant.invwalk.InvWalkKeyLayout;
 import miuki.su.utils.render.RenderBatchManager;
 import miuki.su.utils.render.RenderBatchShaderProgram;
@@ -42,7 +42,7 @@ public class RenderBatchState {
         GL15.glDeleteBuffers((int)this.cubeIndexBufferId);
         GL30.glDeleteVertexArrays((int)this.vertexArrayId);
         this.initialized = false;
-        Vape.debugLog("InstancedBlockRenderer cleaned up");
+        MiukiClient.debugLog("InstancedBlockRenderer cleaned up");
     }
 
     private void restoreGlBindings() {
@@ -152,7 +152,7 @@ public class RenderBatchState {
         GL33.glVertexAttribDivisor((int)2, (int)1);
         GL30.glBindVertexArray((int)0);
         this.initialized = true;
-        Vape.debugLog("InstancedBlockRenderer initialized (capacity: " + this.instanceCapacity + " blocks)");
+        MiukiClient.debugLog("InstancedBlockRenderer initialized (capacity: " + this.instanceCapacity + " blocks)");
     }
 
     private void growInstanceCapacity() {

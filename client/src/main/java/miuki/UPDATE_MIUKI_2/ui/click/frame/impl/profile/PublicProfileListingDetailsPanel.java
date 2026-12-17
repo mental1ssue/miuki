@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.profile;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.api.PagedResult;
@@ -166,22 +166,22 @@ extends PublicProfileSnapshotPanelBase {
 
     private void handleDownloadComplete(ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             PublicProfileManager.showWarning("Failed to download profile.");
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to download public profile: " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to download public profile: " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to view public profile: " + apiResponse.getError());
             return;
         }
         RemoteProfileData remoteProfileData = (RemoteProfileData)apiResponse.getData();
         assert remoteProfileData != null;
         JsonObject jsonObject = this.sanitizeRemoteProfileData(remoteProfileData);
-        Profile profile = new Profile(remoteProfileData.getName(), remoteProfileData.getVapeVersion());
+        Profile profile = new Profile(remoteProfileData.getName(), remoteProfileData.getclientVersion());
         profile.loadJson(jsonObject);
         profile.setPublishedData(jsonObject);
-        Vape.INSTANCE.getProfilesManager().addProfile(profile);
+        MiukiClient.INSTANCE.getProfilesManager().addProfile(profile);
         this.setupFooter();
         PublicProfileManager.showInfo("Successfully downloaded " + remoteProfileData.getName());
     }
@@ -252,7 +252,7 @@ extends PublicProfileSnapshotPanelBase {
             ((GuiComponent)object).Y(15.0);
             this.gb.h((GuiComponent)object, new Object[0]);
         }
-        object = Vape.INSTANCE.getProfilesManager().getProfileByPublicProfileId(this.publicProfile.getProfileId());
+        object = MiukiClient.INSTANCE.getProfilesManager().getProfileByPublicProfileId(this.publicProfile.getProfileId());
         if (object == null) {
             this.gb.h(new SpacerComponent(15.0, 0.0), new Object[0]);
             TextButton textButton = new TextButton("Download", 0.8, PublicProfileListingDetailsPanel.J.B, PublicProfileListingDetailsPanel.J.O);
@@ -316,11 +316,11 @@ extends PublicProfileSnapshotPanelBase {
 
     private void handleProfileUpdate(Profile profile, ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to down profile update: " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to down profile update: " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to download profile update: " + apiResponse.getError());
             return;
         }
@@ -425,7 +425,7 @@ extends PublicProfileSnapshotPanelBase {
         if (jsonObject3 == null) {
             return jsonObject;
         }
-        for (Mod mod : Vape.INSTANCE.getModManager().collectMods()) {
+        for (Mod mod : MiukiClient.INSTANCE.getModManager().collectMods()) {
             if (mod.getCategory() != Category.OTHER) continue;
             jsonObject3.remove(mod.getName());
         }

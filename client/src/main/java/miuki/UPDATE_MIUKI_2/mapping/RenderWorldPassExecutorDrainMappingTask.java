@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventRenderWorldPassExecutorDrain;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -10,7 +10,7 @@ extends JavassistMappingTask {
     private static final String c;
 
     void V() {
-        this.c(Vape.INSTANCE.getMappings().RY.J, EventRenderWorldPassExecutorDrain.class, c);
+        this.c(MiukiClient.INSTANCE.getMappings().RY.J, EventRenderWorldPassExecutorDrain.class, c);
     }
 
     public RenderWorldPassExecutorDrainMappingTask() {

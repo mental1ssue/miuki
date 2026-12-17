@@ -1,6 +1,6 @@
 package miuki.su.click;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.impl.EventPreRenderTick;
 import miuki.su.event.impl.EventPreTick;
@@ -80,7 +80,7 @@ public class ClickEngine {
             this.mouseUpMessage = 517;
             this.mouseButtonCode = 2;
         }
-        this.timingState = new AutoClickerTimingState(Vape.INSTANCE.getAccountTier());
+        this.timingState = new AutoClickerTimingState(MiukiClient.INSTANCE.getAccountTier());
     }
 
     public ClickEngine(ClickButton button, RandomValue cpsRange, BooleanValue itemLimitEnabled,

@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.hud;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.GuiMouseEvent;
 import miuki.su.ui.click.component.AnimatedIconButtonComponent;
@@ -135,7 +135,7 @@ implements CollapsibleFrame {
     }
 
     protected boolean isPublicProfilePreview() {
-        return this.isManagedByClickGui() && Vape.INSTANCE.getPublicProfileSettings().centralGuiStyle.isSelected();
+        return this.isManagedByClickGui() && MiukiClient.INSTANCE.getPublicProfileSettings().centralGuiStyle.isSelected();
     }
 
     @Override

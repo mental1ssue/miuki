@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventPacketReceive;
 import miuki.su.event.impl.EventPacketSend;
 import miuki.su.mapping.EventInjectionSpec;
@@ -22,8 +22,8 @@ extends JavassistMappingTask {
 
     private void k() {
         EventInjectionSpec eventInjectionSpec;
-        MappingMethod mappingMethod = Vape.INSTANCE.getMappings().Do.a;
-        MappingMethod mappingMethod2 = Vape.INSTANCE.getMappings().Do.O;
+        MappingMethod mappingMethod = MiukiClient.INSTANCE.getMappings().Do.a;
+        MappingMethod mappingMethod2 = MiukiClient.INSTANCE.getMappings().Do.O;
         if (mappingMethod != null && !mappingMethod.hasResolutionFailed()) {
             eventInjectionSpec = new EventInjectionSpec(mappingMethod, EventPacketReceive.class);
             eventInjectionSpec.setConstructorArguments("$0, $2");

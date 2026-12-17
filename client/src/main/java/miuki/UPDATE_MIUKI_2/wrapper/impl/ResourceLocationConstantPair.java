@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiComponent;
 import miuki.su.wrapper.impl.ResourceLocation;
 
@@ -12,7 +12,7 @@ public class ResourceLocationConstantPair {
     }
 
     public static ResourceLocation getItems() {
-        return new ResourceLocation(Vape.INSTANCE.getMappingsMapperCompat().resourceLocationConstants.getItems());
+        return new ResourceLocation(MiukiClient.INSTANCE.getMappingsMapperCompat().resourceLocationConstants.getItems());
     }
 
     public static GuiComponent[] getControlFlowState() {
@@ -20,7 +20,7 @@ public class ResourceLocationConstantPair {
     }
 
     public static ResourceLocation getGui() {
-        return new ResourceLocation(Vape.INSTANCE.getMappingsMapperCompat().resourceLocationConstants.getGui());
+        return new ResourceLocation(MiukiClient.INSTANCE.getMappingsMapperCompat().resourceLocationConstants.getGui());
     }
 
     static {

@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.module.world.XRay;
@@ -46,14 +46,14 @@ extends Event {
 
     @Override
     public boolean fire() {
-        XRay xRay = Vape.INSTANCE.getModManager().getXRayModule();
+        XRay xRay = MiukiClient.INSTANCE.getModManager().getXRayModule();
         if (xRay == null || !xRay.isEnabled()) {
             return false;
         }
         xRay.onBlockModelRender(this);
         try {
             long positionSeed = ForgeVersion.MC_1_12_2.d() ? MathUtil.S(new BlockPos(this.blockPosHandle)) : 0L;
-            this.result = Vape.INSTANCE.getMappings().hE.renderModelAmbientOcclusion(this.rendererHandle, this.blockAccessHandle, this.modelHandle, new BlockState(this.blockStateHandle).getBlock().getObject(), this.blockStateHandle, this.blockPosHandle, this.bufferHandle, this.checkSides, positionSeed);
+            this.result = MiukiClient.INSTANCE.getMappings().hE.renderModelAmbientOcclusion(this.rendererHandle, this.blockAccessHandle, this.modelHandle, new BlockState(this.blockStateHandle).getBlock().getObject(), this.blockStateHandle, this.blockPosHandle, this.bufferHandle, this.checkSides, positionSeed);
         }
         catch (Exception exception) {
             // empty catch block

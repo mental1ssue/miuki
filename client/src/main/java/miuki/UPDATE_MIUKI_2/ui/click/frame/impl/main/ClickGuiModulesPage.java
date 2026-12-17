@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Category;
 import miuki.su.module.Mod;
 import miuki.su.module.ModuleDisplayScope;
@@ -204,14 +204,14 @@ extends ClickGuiPageBase {
         if (bl2) {
             ArrayList<Mod> arrayList = new ArrayList<>();
             if (bl) {
-                ArrayList<Mod> arrayList2 = Vape.INSTANCE.getModManager().getActiveModuleList();
+                ArrayList<Mod> arrayList2 = MiukiClient.INSTANCE.getModManager().getActiveModuleList();
                 for (Mod object4 : arrayList2) {
                     HudModule hudModule;
                     if (!(object4 instanceof HudModule) || !StringUtils.y((hudModule = (HudModule)object4).getName()).contains(string2)) continue;
                     arrayList.add(hudModule);
                 }
             } else {
-                arrayList = new ArrayList<Mod>(Vape.INSTANCE.getModManager().collectMods());
+                arrayList = new ArrayList<Mod>(MiukiClient.INSTANCE.getModManager().collectMods());
                 arrayList.removeIf(ClickGuiModulesPage::lambda$filterModuleButtons$11);
                 arrayList.removeIf(ClickGuiModulesPage::lambda$filterModuleButtons$12);
                 arrayList.removeIf(arg_0 -> ClickGuiModulesPage.lambda$filterModuleButtons$13(string2, arg_0));
@@ -281,16 +281,16 @@ extends ClickGuiPageBase {
         }
         ArrayList<Mod> arrayList = new ArrayList<>();
         if (bl) {
-            ArrayList<Mod> arrayList3 = Vape.INSTANCE.getModManager().getActiveModuleList();
+            ArrayList<Mod> arrayList3 = MiukiClient.INSTANCE.getModManager().getActiveModuleList();
             for (Mod mod : arrayList3) {
                 if (!(mod instanceof HudModule)) continue;
                 HudModule hudModule = (HudModule)mod;
                 arrayList.add(hudModule);
             }
         } else if (this.selectedCategory == Category.FAVORITES) {
-            arrayList = new ArrayList<Mod>(Vape.INSTANCE.getModuleProfileMetadataCodec().getSelectedModules());
+            arrayList = new ArrayList<Mod>(MiukiClient.INSTANCE.getModuleProfileMetadataCodec().getSelectedModules());
         } else {
-            arrayList = new ArrayList<Mod>(Vape.INSTANCE.getModManager().collectMods());
+            arrayList = new ArrayList<Mod>(MiukiClient.INSTANCE.getModManager().collectMods());
             arrayList.removeIf(ClickGuiModulesPage::lambda$filterModuleButtons$11);
             arrayList.removeIf(ClickGuiModulesPage::lambda$filterModuleButtons$12);
         }
@@ -390,7 +390,7 @@ extends ClickGuiPageBase {
     }
 
     private static Integer lambda$renderCategoryButtons$3(Category category) {
-        return Vape.INSTANCE.getModManager().countEnabledModules(category);
+        return MiukiClient.INSTANCE.getModManager().countEnabledModules(category);
     }
 
     private void lambda$filterModuleButtons$17() {
@@ -509,7 +509,7 @@ extends ClickGuiPageBase {
     }
 
     private static Integer lambda$renderCategoryButtons$2() {
-        return Vape.INSTANCE.getModuleProfileMetadataCodec().getVisibleModuleCount();
+        return MiukiClient.INSTANCE.getModuleProfileMetadataCodec().getVisibleModuleCount();
     }
 
     private void renderNavigation() {

@@ -1,6 +1,6 @@
 package miuki.su.module.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventEntityRenderState;
@@ -464,10 +464,10 @@ extends Mod {
             float f4;
             double d5;
             double d6;
-            FriendEntry friendEntry = Vape.INSTANCE.getFriendManager().findTargetedFriend(renderEntityContext.getName());
+            FriendEntry friendEntry = MiukiClient.INSTANCE.getFriendManager().findTargetedFriend(renderEntityContext.getName());
             if (friendEntry != null) {
                 string2 = friendEntry.getDisplayName();
-                if (!Vape.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue() && !Vape.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
+                if (!MiukiClient.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue() && !MiukiClient.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
                     int n;
                     char[] cArray = string.toCharArray();
                     for (int i = n = string.indexOf(string2); i > 0; --i) {
@@ -578,7 +578,7 @@ extends Mod {
 
     private int computeNameColor(EntityLivingBase entityLivingBase, RenderEntityContext renderEntityContext, MutableColor mutableColor, MutableColor mutableColor2, double d) {
         int n = 0xFFFFFF;
-        if (Vape.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getFriendManager().recolorVisuals.getEffectiveValue().booleanValue()) {
             boolean bl = renderEntityContext.isFriend();
             if (renderEntityContext.isAttackable() || bl) {
                 n = -12417292;
@@ -595,11 +595,11 @@ extends Mod {
                 mutableColor2.withAlpha((int)(128.0 * d));
             }
             if (bl) {
-                n = Vape.INSTANCE.getFriendManager().friendColor.toRgb();
-                mutableColor2.setColor(Vape.INSTANCE.getFriendManager().friendColor.getMutableColor());
+                n = MiukiClient.INSTANCE.getFriendManager().friendColor.toRgb();
+                mutableColor2.setColor(MiukiClient.INSTANCE.getFriendManager().friendColor.getMutableColor());
             }
         }
-        if (Vape.INSTANCE.getModManager().getMod(MurderFinder.class).isMurderer(entityLivingBase)) {
+        if (MiukiClient.INSTANCE.getModManager().getMod(MurderFinder.class).isMurderer(entityLivingBase)) {
             n = -59882;
         }
         if (renderEntityContext.isInvisible()) {

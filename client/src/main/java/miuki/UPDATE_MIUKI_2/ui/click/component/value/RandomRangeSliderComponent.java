@@ -1,7 +1,7 @@
 package miuki.su.ui.click.component.value;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.MouseInput;
 import miuki.su.ui.click.GuiMouseEvent;
 import miuki.su.ui.click.MouseButton;
@@ -194,7 +194,7 @@ extends SliderComponentBase {
 
     private List<String> getWrappedLabelLines() {
         SmoothFontRenderer fontRenderer = this.getFontRenderer(this.fontScale);
-        String sanitizedLabel = Vape.INSTANCE.getFontSelector().W().s(this.getLabel());
+        String sanitizedLabel = MiukiClient.INSTANCE.getFontSelector().W().s(this.getLabel());
         String[] labelWords = sanitizedLabel.split(" ");
         double availableWidth = this.minimumInputHandle.G$src$D$1b2f02a() - this.G$src$D$1b2f02a();
         ArrayList<String> lines = new ArrayList<String>();

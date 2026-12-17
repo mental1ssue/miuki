@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.TextureAtlas;
 import java.util.HashMap;
 import java.util.Map;
@@ -47,7 +47,7 @@ public class TextureAtlasRegistry {
 
     public TextureAtlas get(String atlasId) {
         if (!this.atlases.containsKey(atlasId)) {
-            Vape.debugLog(MISSING_ATLAS_MESSAGE + atlasId);
+            MiukiClient.debugLog(MISSING_ATLAS_MESSAGE + atlasId);
             return null;
         }
         return this.atlases.get(atlasId);

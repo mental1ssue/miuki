@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.account.MinecraftSessionWrapper;
 import miuki.su.mapping.mappings.MMinecraft;
 import miuki.su.wrapper.Wrapper;
@@ -21,7 +21,7 @@ extends Wrapper {
     }
 
     public static NetworkManager x$src$Lgg_vape_wrapper_impl_NetworkManager_$1sglv7v() {
-        return new NetworkManager(MMinecraft.w(Vape.INSTANCE.getMappings().U, Minecraft.i()));
+        return new NetworkManager(MMinecraft.w(MiukiClient.INSTANCE.getMappings().U, Minecraft.i()));
     }
 
     public static boolean V() {
@@ -199,7 +199,7 @@ extends Wrapper {
     }
 
     public static EntityPlayerSP thePlayer() {
-        return new EntityPlayerSP(Vape.INSTANCE.getMappings().U.T(Minecraft.i()));
+        return new EntityPlayerSP(MiukiClient.INSTANCE.getMappings().U.T(Minecraft.i()));
     }
 
     public static int l() {
@@ -231,7 +231,7 @@ extends Wrapper {
     }
 
     public Minecraft() {
-        super(Vape.INSTANCE.getMappings().U.J());
+        super(MiukiClient.INSTANCE.getMappings().U.J());
     }
 
     public static void w(MinecraftSessionWrapper minecraftSessionWrapper) {

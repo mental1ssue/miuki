@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventPreRenderEntity;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -12,10 +12,10 @@ extends JavassistMappingTask {
     @Override
     public void transform() {
         MappingMethod mappingMethod;
-        if (ForgeVersion.MC_1_8_9.L() && !(mappingMethod = Vape.INSTANCE.getMappings().CA.W).hasResolutionFailed()) {
+        if (ForgeVersion.MC_1_8_9.L() && !(mappingMethod = MiukiClient.INSTANCE.getMappings().CA.W).hasResolutionFailed()) {
             this.O(mappingMethod, EventPreRenderEntity.class, "$1", "false");
         }
-        if (ForgeVersion.MC_1_16_5.d() && !(mappingMethod = Vape.INSTANCE.getMappings().CA.W).hasResolutionFailed()) {
+        if (ForgeVersion.MC_1_16_5.d() && !(mappingMethod = MiukiClient.INSTANCE.getMappings().CA.W).hasResolutionFailed()) {
             this.c(mappingMethod, EventPreRenderEntity.class, "$1");
         }
     }

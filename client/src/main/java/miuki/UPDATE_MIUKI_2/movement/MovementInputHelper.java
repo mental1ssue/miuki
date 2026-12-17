@@ -1,6 +1,6 @@
 package miuki.su.movement;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.utils.MathUtil;
 import miuki.su.utils.RotationUtil;
@@ -63,7 +63,7 @@ public class MovementInputHelper {
         };
         double strafeDistance = distanceToTargetAfterMove(player, projectedPosition,
                 strafeDelta, targetOffsetX, targetOffsetZ);
-        Vape.debugLog("Vector " + strafeDelta[0] + " " + strafeDelta[1]
+        MiukiClient.debugLog("Vector " + strafeDelta[0] + " " + strafeDelta[1]
                 + " | Potential Dist: " + strafeDistance + " | Final Dist: " + currentDistance
                 + " | " + relativeYaw + " " + targetYaw + " " + EnumFacing.p(targetYaw)
                 + " " + forwardFactor + " " + strafeFactor);

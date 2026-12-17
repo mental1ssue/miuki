@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPreTick;
 import miuki.su.event.impl.EventRightClickMouse;
@@ -284,7 +284,7 @@ extends Mod {
     }
 
     private void notifyMissingItem(String itemName) {
-        Vape.INSTANCE.getNotificationManager().show("AutoAnchor", itemName + " not in hotbar", NotificationType.WARNING, 3000L);
+        MiukiClient.INSTANCE.getNotificationManager().show("AutoAnchor", itemName + " not in hotbar", NotificationType.WARNING, 3000L);
     }
 
     private boolean isAnchorFullyVisible(Vec3 viewOrigin, BlockData obstruction) {

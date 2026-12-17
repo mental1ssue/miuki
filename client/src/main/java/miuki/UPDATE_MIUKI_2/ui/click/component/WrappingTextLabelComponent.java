@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.SimpleTextLabelComponent;
 import miuki.su.ui.font.SmoothFontRenderer;
 import java.awt.Color;
@@ -48,7 +48,7 @@ extends SimpleTextLabelComponent {
     }
 
     private int renderParagraph(String text, double yOffset) {
-        SmoothFontRenderer fontRenderer = Vape.INSTANCE.getFontManager().W(this.fontScale, false);
+        SmoothFontRenderer fontRenderer = MiukiClient.INSTANCE.getFontManager().W(this.fontScale, false);
         if (text.contains(" ")) {
             String[] words = text.split(" ");
             double currentLineWidth = 0.0;

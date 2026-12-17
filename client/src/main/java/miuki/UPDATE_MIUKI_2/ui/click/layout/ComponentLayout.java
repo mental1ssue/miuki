@@ -2,7 +2,7 @@ package miuki.su.ui.click.layout;
 
 import com.google.common.collect.ImmutableList;
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiComponent;
 import miuki.su.ui.click.layout.LayoutAnchor;
 import miuki.su.ui.click.layout.LayoutConstraints;
@@ -361,7 +361,7 @@ implements LayoutManager {
                 this.J(layoutConstraints, string2.trim());
             }
             catch (LayoutParseException layoutParseException) {
-                Vape.logThrowable(layoutParseException);
+                MiukiClient.logThrowable(layoutParseException);
             }
         }
         return layoutConstraints;

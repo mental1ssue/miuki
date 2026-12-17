@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
@@ -301,7 +301,7 @@ extends Mod {
         if (RotationUtil.a(player, target) > ((Double)this.maxAngle.getValue()).intValue() / 2) {
             return false;
         }
-        if (Vape.INSTANCE.getFriendManager().isFriend(target)) {
+        if (MiukiClient.INSTANCE.getFriendManager().isFriend(target)) {
             return false;
         }
         return !target.equals(player.S$src$Lgg_vape_wrapper_impl_Entity_$dgzs12());

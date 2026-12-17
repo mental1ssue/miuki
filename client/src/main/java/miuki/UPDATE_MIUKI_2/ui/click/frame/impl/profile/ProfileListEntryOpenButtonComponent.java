@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.Profile;
@@ -29,7 +29,7 @@ extends AnimatedIconButtonComponent {
         if (this.profile == null) {
             return;
         }
-        this.selectedProfile = Vape.INSTANCE.getProfilesManager().getActiveProfile().equals(this.profile);
+        this.selectedProfile = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile().equals(this.profile);
         this.publicProfile = this.profile.getPublicProfile();
         boolean nowPublished = this.publicProfile != null;
         if (nowPublished != this.publishedProfile) {
@@ -59,7 +59,7 @@ extends AnimatedIconButtonComponent {
             if (this.selectedProfile) {
                 return;
             }
-            Vape.INSTANCE.getProfilesManager().removeProfile(this.profile);
+            MiukiClient.INSTANCE.getProfilesManager().removeProfile(this.profile);
             if (this.profile.getRemoteMetadata() != null && this.profile.getOnlineId() != null) {
                 ApiServices.getInstance().getUserDataApi().saveProfileData(ProfilesSyncPayloadBuilder.build(null, Collections.singletonList(this.profile.getOnlineId())));
             }
@@ -117,11 +117,11 @@ extends AnimatedIconButtonComponent {
 
     private static void handleProfileResponse(PublicProfilesFrame profilesFrame, ApiResponse response, Throwable error) {
         if (error != null) {
-            Vape.logThrowable(error);
+            MiukiClient.logThrowable(error);
             return;
         }
         if (!response.isSuccessful()) {
-            Vape.debugLog("Failed to load public profile data: " + response.getError());
+            MiukiClient.debugLog("Failed to load public profile data: " + response.getError());
             return;
         }
         assert response.getData() != null;

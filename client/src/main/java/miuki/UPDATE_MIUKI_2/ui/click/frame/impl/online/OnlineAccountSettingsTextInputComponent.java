@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.online;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.ui.UsernameEditorPanel;
 import miuki.su.notification.NotificationType;
 import miuki.su.ui.click.component.input.DebouncedTextInputComponent;
@@ -11,7 +11,7 @@ extends DebouncedTextInputComponent {
     final OnlineAccountSettingsPageComponent settingsPage;
 
     private static void lambda$enterEvent$1(String string) {
-        Vape.INSTANCE.getNotificationManager().show("Username Change", string, NotificationType.WARNING, 5000L);
+        MiukiClient.INSTANCE.getNotificationManager().show("Username Change", string, NotificationType.WARNING, 5000L);
     }
 
     public OnlineAccountSettingsTextInputComponent(OnlineAccountSettingsPageComponent settingsPage, String text, long cooldownMillis) {
@@ -36,12 +36,12 @@ extends DebouncedTextInputComponent {
 
     private void lambda$enterEvent$0(String string) {
         OnlineAccountSettingsPageComponent.H(this.settingsPage);
-        Vape.INSTANCE.getNotificationManager().show("Username Change", "Username changed to " + string, NotificationType.INFO, 5000L);
+        MiukiClient.INSTANCE.getNotificationManager().show("Username Change", "Username changed to " + string, NotificationType.INFO, 5000L);
     }
 
     @Override
     public void handleSubmitCooldown() {
-        Vape.INSTANCE.getNotificationManager().show("Error", "You are on cooldown!", NotificationType.WARNING, 5000L);
+        MiukiClient.INSTANCE.getNotificationManager().show("Error", "You are on cooldown!", NotificationType.WARNING, 5000L);
     }
 
     @Override

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiClickListener;
 import miuki.su.ui.click.frame.impl.ClientSettingsSearchFrameHeader;
 
@@ -10,7 +10,7 @@ implements GuiClickListener {
 
     @Override
     public void onPrimaryClick() {
-        Vape.INSTANCE.getSyncThread().requestSave();
+        MiukiClient.INSTANCE.getSyncThread().requestSave();
         ClientSettingsSearchFrameHeader.F(this.z).setVisible(false);
     }
 

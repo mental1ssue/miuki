@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.LegacyPublicProfile;
 import miuki.su.notification.NotificationType;
 import miuki.su.ui.click.component.LabeledTextInputComponent;
@@ -39,11 +39,11 @@ extends PublicProfileFilterTokenSelectorComponent {
                 }
             }
             if ((string = LegacyPublicProfile.validateTag(string2 = LegacyPublicProfile.normalizeTag(string2))) != null) {
-                Vape.INSTANCE.getNotificationManager().show("Tag Error", string, NotificationType.WARNING, 5000L);
+                MiukiClient.INSTANCE.getNotificationManager().show("Tag Error", string, NotificationType.WARNING, 5000L);
                 return;
             }
             if (this.getTokens().size() >= 5) {
-                Vape.INSTANCE.getNotificationManager().show("Tag Error", "You can only add up to 5 tags", NotificationType.WARNING, 5000L);
+                MiukiClient.INSTANCE.getNotificationManager().show("Tag Error", "You can only add up to 5 tags", NotificationType.WARNING, 5000L);
                 return;
             }
             this.getInput().setText("");

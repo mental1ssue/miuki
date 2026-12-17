@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory.cleaner;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.wrapper.impl.Item;
 import miuki.su.wrapper.impl.ItemStack;
@@ -21,7 +21,7 @@ public class InventoryItemMatchContext {
         if (itemStack == null || itemStack.isNull()) {
             return null;
         }
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         return new InventoryItemMatchContext(itemMappingEntry, itemStack);
     }
 

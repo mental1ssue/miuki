@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.transform.impl.GuiScreenOpenTransformer;
 import miuki.su.asm.transform.impl.MinecraftMouseActionTransformer;
 import miuki.su.asm.transform.impl.PlayerControllerMPTransformer;
@@ -67,7 +67,7 @@ extends MappingTaskSet {
         if (ForgeVersion.MC_1_21_4.v()) {
             this.D.add(new RenderManagerEntityMappingTask());
         }
-        if (ForgeVersion.MC_1_7_10.L() && !Vape.INSTANCE.isForgeAbsent()) {
+        if (ForgeVersion.MC_1_7_10.L() && !MiukiClient.INSTANCE.isForgeAbsent()) {
             this.D.add(new LegacyEntityRenderPreEventMappingTask());
         }
         if (ForgeVersion.MC_1_12_2.B()) {

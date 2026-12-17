@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.wrapper.Wrapper;
 
@@ -16,7 +16,7 @@ extends Wrapper {
     }
 
     public static void H() {
-        Vape.INSTANCE.getMappings().hJ.R();
+        MiukiClient.INSTANCE.getMappings().hJ.R();
     }
 
     public void Z() {

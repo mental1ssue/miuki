@@ -1,6 +1,6 @@
 package miuki.su.utils;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.wrapper.impl.Minecraft;
 import java.awt.GraphicsEnvironment;
 import java.awt.Toolkit;
@@ -29,7 +29,7 @@ public class ClipboardUtil {
             }
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 
@@ -52,7 +52,7 @@ public class ClipboardUtil {
             return "";
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             return "";
         }
     }

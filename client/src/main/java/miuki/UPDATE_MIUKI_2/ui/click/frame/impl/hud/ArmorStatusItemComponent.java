@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.component.GuiComponent;
 import miuki.su.ui.click.frame.impl.hud.ArmorStatusHudFrame;
 import miuki.su.ui.font.SmoothFontRenderer;
@@ -131,7 +131,7 @@ extends GuiComponent {
     }
 
     private void renderDetailed(ItemStack itemStack) {
-        SmoothFontRenderer smoothFontRenderer = Vape.INSTANCE.getFontManager().W(0.85, true);
+        SmoothFontRenderer smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().W(0.85, true);
         if (this.broken) {
             GuiRenderPrimitives.C((float)this.G$src$D$1b2f02a() - 2.0f, (float)this.n(), this.frame.A(), this.L(), this.frame.applyDefaultEditorAlpha(new Color(250, 50, 57, 120)));
             ImageRenderer.drawRes(this.frame.applyDefaultEditorAlpha(ArmorStatusItemComponent.J.d), (float)this.G$src$D$1b2f02a() + 2.0f, (float)this.n() + 3.0f, "armor", 0.45f);
@@ -203,7 +203,7 @@ extends GuiComponent {
                 this.renderDetailed(itemStack);
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
     }

@@ -1,6 +1,6 @@
 package miuki.su.config;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ClientSettings;
 import miuki.su.unmap.BindChangeListener;
 
@@ -14,6 +14,6 @@ implements BindChangeListener {
 
     @Override
     public void onBindChanged() {
-        Vape.INSTANCE.getFriendManager().toggleCrosshairTarget();
+        MiukiClient.INSTANCE.getFriendManager().toggleCrosshairTarget();
     }
 }

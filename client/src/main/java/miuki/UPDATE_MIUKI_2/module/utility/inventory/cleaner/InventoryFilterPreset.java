@@ -3,7 +3,7 @@ package miuki.su.module.utility.inventory.cleaner;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.module.utility.inventory.cleaner.AbstractInventoryFilterPreset;
 import miuki.su.module.utility.inventory.cleaner.InventoryFilterConditionGroup;
@@ -70,9 +70,9 @@ implements Cloneable {
         boolean slotRule = rule instanceof SlotInventoryFilterRule;
         rule.setPreset(sharedPreset);
         if (slotRule) {
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().replace(null, sharedPreset);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().replace(null, sharedPreset);
         } else {
-            Vape.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets().replace(null, sharedPreset);
+            MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets().replace(null, sharedPreset);
         }
         return sharedPreset;
     }
@@ -97,7 +97,7 @@ implements Cloneable {
     public void assignDefaultName(boolean inventoryRule) {
         String prefix = (inventoryRule ? "Inventory Filter " : "Custom ") + "Rule #";
         int suffix = 1;
-        for (InventoryFilterPreset preset : (!inventoryRule ? Vape.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets() : Vape.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets()).getAll()) {
+        for (InventoryFilterPreset preset : (!inventoryRule ? MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets() : MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getItemRulePresets()).getAll()) {
             if (!preset.getName().equalsIgnoreCase(prefix + suffix)) continue;
             ++suffix;
         }

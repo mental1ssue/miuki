@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.ui.click.component.GuiClickListener;
 import miuki.su.ui.click.frame.impl.profile.ProfileListEntryComponent;
@@ -17,7 +17,7 @@ implements GuiClickListener {
 
     @Override
     public void onPrimaryClick() {
-        if (Vape.INSTANCE.getProfilesManager().getActiveProfile().equals(this.profile)) {
+        if (MiukiClient.INSTANCE.getProfilesManager().getActiveProfile().equals(this.profile)) {
             this.profile.captureCurrentState();
         }
         this.entry.openSettings();

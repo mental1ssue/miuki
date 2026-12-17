@@ -1,6 +1,6 @@
 package miuki.su.module.render.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
 import miuki.su.event.impl.EventPostEntityRendererMouseUpdate;
@@ -85,7 +85,7 @@ extends HudModule {
         if (!this.enabled) {
             return;
         }
-        if (RotationManager.INSTANCE.hasAdaptiveController() && Vape.INSTANCE.getClientSettings().thirdPersonAimView.getEffectiveValue().booleanValue()) {
+        if (RotationManager.INSTANCE.hasAdaptiveController() && MiukiClient.INSTANCE.getClientSettings().thirdPersonAimView.getEffectiveValue().booleanValue()) {
             return;
         }
         this.applyCameraRotation();
@@ -198,7 +198,7 @@ extends HudModule {
         if (!this.enabled) {
             return;
         }
-        if (RotationManager.INSTANCE.hasAdaptiveController() && Vape.INSTANCE.getClientSettings().thirdPersonAimView.getEffectiveValue().booleanValue()) {
+        if (RotationManager.INSTANCE.hasAdaptiveController() && MiukiClient.INSTANCE.getClientSettings().thirdPersonAimView.getEffectiveValue().booleanValue()) {
             return;
         }
         this.restorePlayerView();

@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.MouseInput;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.none.ClientSettings;
@@ -605,7 +605,7 @@ extends GuiComponent {
                     guiComponent.c();
                 }
                 catch (Exception exception) {
-                    Vape.logThrowable(exception);
+                    MiukiClient.logThrowable(exception);
                 }
             }
             if (this.J$src$D$hx1pag() != 0.0 && this.NS && this.N5 != null) {
@@ -639,7 +639,7 @@ extends GuiComponent {
             }
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
         if (bl) {
             RenderUtils.T();

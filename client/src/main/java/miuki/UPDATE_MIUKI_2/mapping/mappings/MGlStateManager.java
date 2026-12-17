@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.asm.helper.DescUtils;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
@@ -451,7 +451,7 @@ extends Mapping {
             MGlStateManager mGlStateManager54 = this;
             this.j = this.registerStaticMethod(string54, bl54, clazz54, classArray45);
         } else {
-            if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 Class[] classArray = new Class[]{Float.TYPE, Float.TYPE, Float.TYPE, Float.TYPE};
                 Class<Void> clazz = Void.TYPE;
                 boolean bl = true;

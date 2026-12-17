@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.PublicProfile;
@@ -53,12 +53,12 @@ extends PanelComponent {
     private void handleReportComplete(ApiResponse apiResponse, Throwable throwable) {
         this.closePopup();
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             PublicProfileManager.showWarning("Failed to create report.");
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to create report: " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to create report: " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to create report: " + apiResponse.getError());
             return;
         }

@@ -1,6 +1,6 @@
 package miuki.su.module.world;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventBlockFluidRender;
 import miuki.su.event.impl.EventBlockLayerOverride;
@@ -102,8 +102,8 @@ extends Mod {
         if (Minecraft.thePlayer().isNull()) {
             return;
         }
-        if (!Vape.INSTANCE.getPrimaryMappingTaskSet().Q()) {
-            Vape.INSTANCE.getPrimaryMappingTaskSet().Y();
+        if (!MiukiClient.INSTANCE.getPrimaryMappingTaskSet().Q()) {
+            MiukiClient.INSTANCE.getPrimaryMappingTaskSet().Y();
         }
         this.needsReload = true;
         this.savedGamma = Minecraft.gameSettings().b();

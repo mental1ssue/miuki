@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventScoreboardScores;
 import miuki.su.mapping.EventInjectionSpec;
 import miuki.su.mapping.JavassistMappingTask;
@@ -12,7 +12,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(Vape.INSTANCE.getMappings().scoreboard.listPlayerScoresMethod, EventScoreboardScores.class);
+        EventInjectionSpec eventInjectionSpec = new EventInjectionSpec(MiukiClient.INSTANCE.getMappings().scoreboard.listPlayerScoresMethod, EventScoreboardScores.class);
         eventInjectionSpec.setReturnExpression(SCORES_RETURN_EXPRESSION);
         this.registerEventInjection(eventInjectionSpec);
     }

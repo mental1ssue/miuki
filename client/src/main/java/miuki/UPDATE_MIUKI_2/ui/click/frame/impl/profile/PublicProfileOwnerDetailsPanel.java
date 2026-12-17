@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.profile;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.api.PagedResult;
@@ -111,7 +111,7 @@ implements EventListener {
     private void handleShareCodeRegenerated(ApiResponse<PublicProfileShareInfo> apiResponse, Throwable throwable) {
         if (throwable != null) {
             PublicProfileManager.showWarning("Failed to regenerate share code.");
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -127,7 +127,7 @@ implements EventListener {
 
     private void handleProfileUpdated(ApiResponse<PublicProfile> apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -137,7 +137,7 @@ implements EventListener {
         assert apiResponse.getData() != null;
         this.shareInfo = ((PublicProfile)apiResponse.getData()).getShareInfo();
         PublicProfileManager.showInfo("Successfully updated profile " + this.publicProfile.getName() + "!");
-        Vape.INSTANCE.getPublicProfileManager().replaceProfile(this.publicProfile, (PublicProfile)apiResponse.getData());
+        MiukiClient.INSTANCE.getPublicProfileManager().replaceProfile(this.publicProfile, (PublicProfile)apiResponse.getData());
         this.e();
     }
 
@@ -209,7 +209,7 @@ implements EventListener {
         }
         JsonObject profileData = null;
         if (includeProfileData && this.snapshot.getProfile() != null && (profileData = this.snapshot.getProfile().getData()) == null) {
-            Vape.INSTANCE.getProfilesManager().captureProfileState(this.snapshot.getProfile());
+            MiukiClient.INSTANCE.getProfilesManager().captureProfileState(this.snapshot.getProfile());
         }
         return ApiServices.getInstance().getPublicProfileApi().editProfile(PublicProfilePartialJsonPayloadBuilder.build(this.publicProfile.getProfileId(), sourceProfileId, this.publicProfile.getName(), description, tags, shareCodeOnly != null ? Boolean.valueOf(shareCodeOnly == false) : null, anonymous, friendsOnly, profileData))
                 .whenCompleteAsync(this::handleProfileUpdated, ClientSettings.UI_EXECUTOR)
@@ -236,7 +236,7 @@ implements EventListener {
 
     private void handleReviewsMarkedViewed(List<Long> reviewIds, ApiResponse<Boolean> apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -266,7 +266,7 @@ implements EventListener {
     private void updateUnreadReviewCount(long unreadCount) {
         assert this.shareInfo != null;
         this.shareInfo.setUnreadNotifications(unreadCount);
-        PublicProfile publicProfile = Vape.INSTANCE.getPublicProfileManager().getProfilesById().get(this.publicProfile.getProfileId());
+        PublicProfile publicProfile = MiukiClient.INSTANCE.getPublicProfileManager().getProfilesById().get(this.publicProfile.getProfileId());
         if (publicProfile != null) {
             assert publicProfile.getShareInfo() != null;
             publicProfile.getShareInfo().setUnreadNotifications(unreadCount);
@@ -422,7 +422,7 @@ implements EventListener {
 
     private void handleProfileDeleted(ApiResponse<Boolean> apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -430,7 +430,7 @@ implements EventListener {
             return;
         }
         PublicProfileManager.showInfo("Successfully deleted profile " + this.publicProfile.getName() + "!");
-        Vape.INSTANCE.getPublicProfileManager().removeProfile(this.publicProfile);
+        MiukiClient.INSTANCE.getPublicProfileManager().removeProfile(this.publicProfile);
         this.profilesFrame.O(null);
     }
 
@@ -477,7 +477,7 @@ implements EventListener {
 
     private void handleAllReviewsMarkedRead(ApiResponse<Boolean> apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
@@ -529,9 +529,9 @@ implements EventListener {
         if (this.publicProfile == null || this.shareInfo == null) {
             return;
         }
-        Profile profile = this.shareInfo.getDerivedFrom() != null ? Vape.INSTANCE.getProfilesManager().getProfileByOnlineId(this.shareInfo.getDerivedFrom()) : null;
-        List<Profile> list = Vape.INSTANCE.getPublicProfileManager().getDerivedProfiles();
-        ArrayList<Profile> arrayList = new ArrayList<Profile>(Vape.INSTANCE.getProfilesManager().getProfiles());
+        Profile profile = this.shareInfo.getDerivedFrom() != null ? MiukiClient.INSTANCE.getProfilesManager().getProfileByOnlineId(this.shareInfo.getDerivedFrom()) : null;
+        List<Profile> list = MiukiClient.INSTANCE.getPublicProfileManager().getDerivedProfiles();
+        ArrayList<Profile> arrayList = new ArrayList<Profile>(MiukiClient.INSTANCE.getProfilesManager().getProfiles());
         arrayList.removeIf(list::contains);
         ProfileSelectionPopupComponent profileSelectionPopupComponent = new ProfileSelectionPopupComponent("Derived From", profile, arrayList.toArray(new Profile[0]));
         profileSelectionPopupComponent.Y(6.0);

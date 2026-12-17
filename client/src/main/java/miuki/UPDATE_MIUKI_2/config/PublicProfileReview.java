@@ -2,7 +2,7 @@ package miuki.su.config;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiHttpClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
@@ -135,11 +135,11 @@ public class PublicProfileReview {
 
     private void handleDeleteResponse(PublicProfile publicProfile, Runnable completionCallback, ApiResponse apiResponse, Throwable error) {
         if (error != null) {
-            Vape.logThrowable(error);
+            MiukiClient.logThrowable(error);
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to delete review: " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to delete review: " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to delete review: " + apiResponse.getError());
             return;
         }

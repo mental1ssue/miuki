@@ -3,7 +3,7 @@ package miuki.su.module.combat;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPacketReceive;
@@ -93,7 +93,7 @@ extends Mod {
 
     private SPacketEntityVelocity buildVelocityPacket(SPacketEntityVelocity originalPacket,
                                                        double motionX, double motionY, double motionZ) {
-        Object packetHandle = Vape.INSTANCE.getMappings().s.createPacket(
+        Object packetHandle = MiukiClient.INSTANCE.getMappings().s.createPacket(
                 originalPacket.getEntityId(), motionX, motionY, motionZ);
         return new SPacketEntityVelocity(packetHandle);
     }
@@ -235,7 +235,7 @@ extends Mod {
 
     @Override
     public void loadJson(JsonObject moduleJson) {
-        JsonObject profileJson = Vape.INSTANCE.getProfilesManager().getActiveProfile().getEnabledModuleStates();
+        JsonObject profileJson = MiukiClient.INSTANCE.getProfilesManager().getActiveProfile().getEnabledModuleStates();
         JsonArray values = moduleJson.getAsJsonArray("values");
         if (profileJson != null && profileJson.has("Velocity") && values != null) {
             for (JsonElement valueElement : values) {
@@ -250,7 +250,7 @@ extends Mod {
                     if (this.isEnabled()) {
                         this.setEnabled(false);
                     }
-                    Vape.INSTANCE.getNotificationManager().show("Velocity disabled", "Velocity turned off since JumpReset mode is now a standalone module.", NotificationType.WARNING, 10000L);
+                    MiukiClient.INSTANCE.getNotificationManager().show("Velocity disabled", "Velocity turned off since JumpReset mode is now a standalone module.", NotificationType.WARNING, 10000L);
                 }
                 if (modeName == null || !modeName.contains("Lag")) {
                     continue;
@@ -259,11 +259,11 @@ extends Mod {
                 if (this.isEnabled()) {
                     this.setEnabled(false);
                 }
-                VelocityPacketMode velocityPacketMode = Vape.INSTANCE.getModManager().getMod(VelocityPacketMode.class);
+                VelocityPacketMode velocityPacketMode = MiukiClient.INSTANCE.getModManager().getMod(VelocityPacketMode.class);
                 if (velocityPacketMode != null) {
                     velocityPacketMode.setEnabled(true);
                 }
-                Vape.INSTANCE.getNotificationManager().show("Velocity disabled", "Velocity Lag mode is now KnockbackDelay under Network.\nKnockbackDelay has been enabled.", NotificationType.WARNING, 10000L);
+                MiukiClient.INSTANCE.getNotificationManager().show("Velocity disabled", "Velocity Lag mode is now KnockbackDelay under Network.\nKnockbackDelay has been enabled.", NotificationType.WARNING, 10000L);
             }
         }
         super.loadJson(moduleJson);
@@ -282,7 +282,7 @@ extends Mod {
             Packet.n(packet, resolvedPacket -> this.handlePacket(event, resolvedPacket));
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

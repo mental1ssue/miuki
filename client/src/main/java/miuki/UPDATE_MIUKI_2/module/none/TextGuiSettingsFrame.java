@@ -1,7 +1,7 @@
 package miuki.su.module.none;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.none.TextGuiSettings;
 import miuki.su.ui.click.component.DropdownSelectComponent;
@@ -28,7 +28,7 @@ extends HudSettingsFrameBase {
     private final BooleanToggleComponent smoothFontToggle;
     private final DropdownSelectComponent<ModeSelection> sortModeDropdown;
     private final DropdownSelectComponent<ModeSelection> colorModeDropdown;
-    private final TextGuiSettings settings = Vape.INSTANCE.getModManager().getMod(TextGuiSettings.class);
+    private final TextGuiSettings settings = MiukiClient.INSTANCE.getModManager().getMod(TextGuiSettings.class);
     private final BooleanToggleComponent shadowToggle;
     private double targetX;
     private double savedHeight;
@@ -163,14 +163,14 @@ extends HudSettingsFrameBase {
             return;
         }
         double centerX = this.G$src$D$1b2f02a() + this.A() / 2.0;
-        this.rightAnchored = centerX >= (threshold = (double)Minecraft.J() / 4.0 / Vape.INSTANCE.getClientSettings().getGuiScaleFactor());
+        this.rightAnchored = centerX >= (threshold = (double)Minecraft.J() / 4.0 / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor());
         this.targetX = this.rightAnchored ? this.G$src$D$1b2f02a() + this.A() : Double.NaN;
     }
 
     private boolean isPastMidpoint() {
         double threshold;
         double centerX = this.G$src$D$1b2f02a() + this.A() / 2.0;
-        return centerX >= (threshold = (double)Minecraft.J() / 4.0 / Vape.INSTANCE.getClientSettings().getGuiScaleFactor());
+        return centerX >= (threshold = (double)Minecraft.J() / 4.0 / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor());
     }
 
     @Override

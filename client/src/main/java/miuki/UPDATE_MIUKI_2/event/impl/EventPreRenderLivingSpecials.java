@@ -1,6 +1,6 @@
 package miuki.su.event.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.Event;
 import miuki.su.event.EventListeners;
 import miuki.su.wrapper.impl.ForgeVersion;
@@ -32,7 +32,7 @@ extends Event {
             String resourceName = ForgeVersion.c() == ForgeVersion.MC_1_8_9.i()
                     ? resourceLocationName.getCompleteReport()
                     : resourceLocationName.getFriendlyReport(ResourceLocationKey.L());
-            Vape.logError(resourceName);
+            MiukiClient.logError(resourceName);
         }
         catch (Throwable throwable) {
             // empty catch block

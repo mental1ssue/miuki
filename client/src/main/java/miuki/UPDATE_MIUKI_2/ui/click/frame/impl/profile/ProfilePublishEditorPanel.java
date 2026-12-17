@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.api.PublicProfileJsonPayloadBuilder;
@@ -136,7 +136,7 @@ extends PublicProfileOverlayPanelBase {
 
     private void handlePublishComplete(ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             PublicProfileManager.showWarning("Failed to publish profile.");
             this.profilesFrame.O(null);
             return;
@@ -148,7 +148,7 @@ extends PublicProfileOverlayPanelBase {
         this.profilesFrame.O(null);
         PublicProfile publicProfile = (PublicProfile)apiResponse.getData();
         assert publicProfile != null;
-        Vape.INSTANCE.getPublicProfileManager().addProfile(publicProfile);
+        MiukiClient.INSTANCE.getPublicProfileManager().addProfile(publicProfile);
         this.profilesFrame.N(publicProfile);
     }
 
@@ -265,7 +265,7 @@ extends PublicProfileOverlayPanelBase {
             this.tagSelector.getInput().setText("");
         }
         if ((object = this.sourceProfile.copyPublishedData()) == null) {
-            Vape.INSTANCE.getProfilesManager().captureProfileState(this.sourceProfile);
+            MiukiClient.INSTANCE.getProfilesManager().captureProfileState(this.sourceProfile);
         }
         return ApiServices.getInstance().getPublicProfileApi().createProfile(PublicProfileJsonPayloadBuilder.build(string, "4.21", string2, arrayList, !bl, bl3, bl2, this.sourceProfile.getOnlineId(), (com.google.gson.JsonObject)object)).whenCompleteAsync(this::handlePublishComplete, (Executor)ClientSettings.UI_EXECUTOR).exceptionally(ProfilePublishEditorPanel::ignoreHandledPublishFailure);
     }
@@ -309,8 +309,8 @@ extends PublicProfileOverlayPanelBase {
         panelComponent2.h(panelComponent4, new Object[0]);
         this.getClass();
         panelComponent2.h(new SpacerComponent(0.0, 5.0), new Object[0]);
-        List<Profile> list = Vape.INSTANCE.getPublicProfileManager().getDerivedProfiles();
-        ArrayList<Profile> arrayList = new ArrayList<Profile>(Vape.INSTANCE.getProfilesManager().getProfiles());
+        List<Profile> list = MiukiClient.INSTANCE.getPublicProfileManager().getDerivedProfiles();
+        ArrayList<Profile> arrayList = new ArrayList<Profile>(MiukiClient.INSTANCE.getProfilesManager().getProfiles());
         arrayList.removeIf(list::contains);
         ProfileSelectionPopupComponent profileSelectionPopupComponent = new ProfileSelectionPopupComponent("Derived From", this.sourceProfile, arrayList.toArray(new Profile[0]));
         profileSelectionPopupComponent.Y(6.0);

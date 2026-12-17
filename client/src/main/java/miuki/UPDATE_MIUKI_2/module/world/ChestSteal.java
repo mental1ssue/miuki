@@ -1,6 +1,6 @@
 package miuki.su.module.world;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPrePlayerTick;
 import miuki.su.event.impl.EventWindowClick;
@@ -196,7 +196,7 @@ implements InventoryActionModule {
 
     @EventHandler
     public void onTick(EventPrePlayerTick eventPrePlayerTick) {
-        if (Vape.INSTANCE.getModManager().isOtherInventoryActionActive(ChestSteal.class) || Vape.INSTANCE.getClientSettings().isLobbyCheckActive()) {
+        if (MiukiClient.INSTANCE.getModManager().isOtherInventoryActionActive(ChestSteal.class) || MiukiClient.INSTANCE.getClientSettings().isLobbyCheckActive()) {
             this.stealing = false;
             return;
         }

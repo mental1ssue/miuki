@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -24,7 +24,7 @@ extends Mapping {
 
     private MSEntityPacket(int[] controlFlowState) {
         super(MappedClasses.qz);
-        if (Vape.INSTANCE.isVanillaMinecraftPresent() && ForgeVersion.MC_1_7_10.Y()) {
+        if (MiukiClient.INSTANCE.isVanillaMinecraftPresent() && ForgeVersion.MC_1_7_10.Y()) {
             this.getEntityMethod = this.Y("getEntity", true, MappedClasses.zc, new Class[]{MappedClasses.YU});
         } else {
             this.getEntityMethod = this.Y("func_149065_a", Wrapper.isNativeAvailable, MappedClasses.zc, new Class[]{MappedClasses.YU});

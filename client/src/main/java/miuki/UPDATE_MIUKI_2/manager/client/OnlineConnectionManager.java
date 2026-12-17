@@ -1,6 +1,6 @@
 package miuki.su.manager.client;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.account.AccountEntitlements;
 import miuki.su.api.ApiAccessTokenProvider;
 import miuki.su.config.PublicProfileUser;
@@ -80,7 +80,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendRequestReceived(FriendRequestReceivedEvent friendRequestReceivedEvent) {
-        Vape.INSTANCE.getOnlineManager().getFriendRequestManager().addRequest(new IncomingFriendRequest(friendRequestReceivedEvent.q()));
+        MiukiClient.INSTANCE.getOnlineManager().getFriendRequestManager().addRequest(new IncomingFriendRequest(friendRequestReceivedEvent.q()));
     }
 
     public void setManualDisconnectRequested(boolean manualDisconnectRequested) {
@@ -92,7 +92,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handlePartyLeaderChanged(PartyLeaderChangedEvent partyLeaderChangedEvent) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
@@ -158,7 +158,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendServerAddress(FriendServerAddressEvent friendServerAddressEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineManager().getFriendCache().getFriend(friendServerAddressEvent.a());
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getFriend(friendServerAddressEvent.a());
         if (onlineFriend != null) {
             onlineFriend.setMinecraftServer(friendServerAddressEvent.Z());
         }
@@ -173,7 +173,7 @@ public class OnlineConnectionManager {
                 this.connectionThread = null;
             }
             catch (Throwable throwable) {
-                Vape.logThrowable(throwable);
+                MiukiClient.logThrowable(throwable);
             }
         }
         this.setConnectionState(OnlineConnectionState.OFFLINE);
@@ -184,7 +184,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleGroupInviteSent(GroupInviteSentEvent groupInviteSentEvent) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
@@ -202,12 +202,12 @@ public class OnlineConnectionManager {
     }
 
     private static void handlePartyInviteReceived(PartyInviteReceivedEvent partyInviteReceivedEvent) {
-        PartyInvite partyInvite = new PartyInvite(Vape.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(partyInviteReceivedEvent.R().getId(), () -> OnlineConnectionManager.createFriendFromPartyInvite(partyInviteReceivedEvent)));
-        Vape.INSTANCE.getOnlineManager().getPartyManager().addInvite(partyInvite);
+        PartyInvite partyInvite = new PartyInvite(MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(partyInviteReceivedEvent.R().getId(), () -> OnlineConnectionManager.createFriendFromPartyInvite(partyInviteReceivedEvent)));
+        MiukiClient.INSTANCE.getOnlineManager().getPartyManager().addInvite(partyInvite);
     }
 
     private static void handleGroupOptionUpdated(GroupOptionUpdatedEvent groupOptionUpdatedEvent) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
@@ -222,7 +222,7 @@ public class OnlineConnectionManager {
     }
 
     public boolean isCurrentAccountUser(long userId) {
-        long currentUserId = Vape.INSTANCE.getAccountInfo().getUserId();
+        long currentUserId = MiukiClient.INSTANCE.getAccountInfo().getUserId();
         return currentUserId != -1L && currentUserId == userId;
     }
 
@@ -237,7 +237,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleGroupChatMessage(GroupChatMessageEvent groupChatMessageEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineFriendManager().getByUser(groupChatMessageEvent.V());
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineFriendManager().getByUser(groupChatMessageEvent.V());
         if (onlineFriend == null) {
             return;
         }
@@ -259,7 +259,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handlePartyInviteRemoved(PartyInviteRemovedEvent partyInviteRemovedEvent) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
@@ -267,11 +267,11 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendRequestEvent(FriendRequestEvent friendRequestEvent) {
-        PartyInvite partyInvite = Vape.INSTANCE.getOnlineManager().getPartyManager().getInvite(Vape.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(friendRequestEvent.f().getId(), () -> OnlineConnectionManager.createFriendFromRequestEvent(friendRequestEvent)));
+        PartyInvite partyInvite = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getInvite(MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(friendRequestEvent.f().getId(), () -> OnlineConnectionManager.createFriendFromRequestEvent(friendRequestEvent)));
         if (partyInvite == null) {
             return;
         }
-        Vape.INSTANCE.getOnlineManager().getPartyManager().removeInvite(partyInvite);
+        MiukiClient.INSTANCE.getOnlineManager().getPartyManager().removeInvite(partyInvite);
     }
 
     private static void forwardCreatedParty(Consumer<PartyState> partyConsumer, GroupCreatedEvent groupCreatedEvent) {
@@ -343,10 +343,10 @@ public class OnlineConnectionManager {
     }
 
     private void handleFriendModelUpdate(FriendModelUpdateEvent friendModelUpdateEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(friendModelUpdateEvent.q().getUserId(), () -> OnlineConnectionManager.createFriendFromModelUpdate(friendModelUpdateEvent));
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(friendModelUpdateEvent.q().getUserId(), () -> OnlineConnectionManager.createFriendFromModelUpdate(friendModelUpdateEvent));
         onlineFriend.updateFrom(friendModelUpdateEvent.q());
-        Vape.INSTANCE.getOnlineFriendManager().addFriend(onlineFriend);
-        Vape.INSTANCE.getOnlineManager().getFriendRequestManager().removeRequestsForFriend(onlineFriend);
+        MiukiClient.INSTANCE.getOnlineFriendManager().addFriend(onlineFriend);
+        MiukiClient.INSTANCE.getOnlineManager().getFriendRequestManager().removeRequestsForFriend(onlineFriend);
         Boolean syncWithFriends = this.getSettings().getPayload().getFriendStates().get(onlineFriend.getUser().getId());
         if (syncWithFriends != null) {
             onlineFriend.setSyncWithFriends(syncWithFriends);
@@ -362,7 +362,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendPresenceState(FriendPresenceStateEvent friendPresenceStateEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineFriendManager().getByUser(friendPresenceStateEvent.f());
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineFriendManager().getByUser(friendPresenceStateEvent.f());
         if (onlineFriend == null) {
             return;
         }
@@ -380,13 +380,13 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendRequestRemoved(FriendRequestRemovedEvent friendRequestRemovedEvent) {
-        Vape.INSTANCE.getOnlineManager().getFriendRequestManager().removeRequestById(friendRequestRemovedEvent.v());
+        MiukiClient.INSTANCE.getOnlineManager().getFriendRequestManager().removeRequestById(friendRequestRemovedEvent.v());
     }
 
     private static void handleInitialOnlineFriendState(InitialOnlineFriendStateEvent initialOnlineFriendStateEvent) {
-        Vape.INSTANCE.getOnlineManager().clearOnlineState();
+        MiukiClient.INSTANCE.getOnlineManager().clearOnlineState();
         ZeusClient zeusClient = ZeusConnectionManager.T().u();
-        Vape.INSTANCE.getOnlineManager().getLocalFriend().setDisplayName(zeusClient.i().getDisplayName());
+        MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().setDisplayName(zeusClient.i().getDisplayName());
         for (FriendModel friendModel : initialOnlineFriendStateEvent.q()) {
             new FriendModelUpdateEvent(zeusClient, friendModel).u();
         }
@@ -399,26 +399,26 @@ public class OnlineConnectionManager {
     }
 
     private static void clearPartyState() {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
-        Vape.INSTANCE.getOnlineManager().getPartyManager().setCurrentParty(null);
-        Vape.INSTANCE.getOnlineManager().getLocalFriend().setGroupRole(-1);
-        for (OnlineFriend onlineFriend : Vape.INSTANCE.getOnlineManager().getFriendCache().getFriends()) {
+        MiukiClient.INSTANCE.getOnlineManager().getPartyManager().setCurrentParty(null);
+        MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().setGroupRole(-1);
+        for (OnlineFriend onlineFriend : MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getFriends()) {
             onlineFriend.setGroupRole(-1);
         }
     }
 
     private static void handleFriendVisibilityUpdate(FriendVisibilityUpdateEvent friendVisibilityUpdateEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineManager().getFriendCache().getFriend(friendVisibilityUpdateEvent.N());
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getFriend(friendVisibilityUpdateEvent.N());
         if (onlineFriend != null) {
             onlineFriend.setVisible(friendVisibilityUpdateEvent.q());
         }
     }
 
     private static void handleFriendChatMessage(FriendChatMessageEvent friendChatMessageEvent) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
@@ -427,20 +427,20 @@ public class OnlineConnectionManager {
             return;
         }
         PartyMemberTextStatusComponent partyMemberTextStatusComponent = new PartyMemberTextStatusComponent(friendChatMessageEvent.g());
-        if (friendChatMessageEvent.U().equals(Vape.INSTANCE.getOnlineManager().getLocalFriend().getUser())) {
-            partyState.addChatRow(new PartyMemberRow(Vape.INSTANCE.getOnlineManager().getLocalFriend(), partyMemberTextStatusComponent));
+        if (friendChatMessageEvent.U().equals(MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().getUser())) {
+            partyState.addChatRow(new PartyMemberRow(MiukiClient.INSTANCE.getOnlineManager().getLocalFriend(), partyMemberTextStatusComponent));
         } else {
             partyState.addChatRow(new PartyMemberRow(onlineFriend, partyMemberTextStatusComponent));
         }
     }
 
     private static void handleFriendRemoved(FriendRemovedEvent friendRemovedEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineFriendManager().getByUser(friendRemovedEvent.f());
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineFriendManager().getByUser(friendRemovedEvent.f());
         if (onlineFriend == null) {
             return;
         }
-        Vape.INSTANCE.getFriendManager().removeFriend(onlineFriend.getExternalFriend());
-        Vape.INSTANCE.getOnlineFriendManager().removeFriend(onlineFriend);
+        MiukiClient.INSTANCE.getFriendManager().removeFriend(onlineFriend.getExternalFriend());
+        MiukiClient.INSTANCE.getOnlineFriendManager().removeFriend(onlineFriend);
     }
 
     private static void handleGroupLeft(Runnable clearPartyState, GroupLeftEvent groupLeftEvent) {
@@ -448,7 +448,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendRequestSent(FriendRequestSentEvent friendRequestSentEvent) {
-        Vape.INSTANCE.getOnlineManager().getFriendRequestManager().addRequest(new OutgoingFriendRequest(friendRequestSentEvent.q()));
+        MiukiClient.INSTANCE.getOnlineManager().getFriendRequestManager().addRequest(new OutgoingFriendRequest(friendRequestSentEvent.q()));
     }
 
     public boolean isManualDisconnectRequested() {
@@ -457,10 +457,10 @@ public class OnlineConnectionManager {
 
     private static void handleUserDisplayNameChanged(UserDisplayNameChangedEvent userDisplayNameChangedEvent) {
         OnlineFriend onlineFriend;
-        if (userDisplayNameChangedEvent.R() == Vape.INSTANCE.getOnlineManager().getLocalFriend().getUser().getId()) {
-            Vape.INSTANCE.getOnlineManager().getLocalFriend().setDisplayName(userDisplayNameChangedEvent.v());
+        if (userDisplayNameChangedEvent.R() == MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().getUser().getId()) {
+            MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().setDisplayName(userDisplayNameChangedEvent.v());
         }
-        if ((onlineFriend = Vape.INSTANCE.getOnlineManager().getFriendCache().getFriend(userDisplayNameChangedEvent.R())) != null) {
+        if ((onlineFriend = MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getFriend(userDisplayNameChangedEvent.R())) != null) {
             onlineFriend.setDisplayName(userDisplayNameChangedEvent.v());
         }
     }
@@ -470,7 +470,7 @@ public class OnlineConnectionManager {
     }
 
     private static void handleFriendMinecraftProfileUpdate(FriendMinecraftProfileUpdateEvent friendMinecraftProfileUpdateEvent) {
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineManager().getFriendCache().getFriend(friendMinecraftProfileUpdateEvent.b());
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getFriend(friendMinecraftProfileUpdateEvent.b());
         if (onlineFriend != null) {
             onlineFriend.updateMinecraftProfile(friendMinecraftProfileUpdateEvent.h(), friendMinecraftProfileUpdateEvent.b$src$Ljava_lang_String_$171yzxt());
         }
@@ -492,16 +492,16 @@ public class OnlineConnectionManager {
     }
 
     private static void setCurrentPartyIfAbsent(PartyState partyState) {
-        PartyState currentParty = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState currentParty = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (currentParty != null) {
             return;
         }
-        LocalOnlineFriend localOnlineFriend = Vape.INSTANCE.getOnlineManager().getLocalFriend();
+        LocalOnlineFriend localOnlineFriend = MiukiClient.INSTANCE.getOnlineManager().getLocalFriend();
         OnlineFriend onlineFriend = partyState.findMember(localOnlineFriend.getUser());
         if (onlineFriend != null) {
             localOnlineFriend.setGroupRole(onlineFriend.getGroupRole());
         }
-        Vape.INSTANCE.getOnlineManager().getPartyManager().setCurrentParty(partyState);
+        MiukiClient.INSTANCE.getOnlineManager().getPartyManager().setCurrentParty(partyState);
     }
 
     public void connect() {
@@ -516,7 +516,7 @@ public class OnlineConnectionManager {
                 this.connectionThread = null;
             }
             catch (Throwable throwable) {
-                Vape.logThrowable(throwable);
+                MiukiClient.logThrowable(throwable);
             }
         }
         AtomicReference<Thread> connectionThreadReference = new AtomicReference<Thread>();
@@ -527,18 +527,18 @@ public class OnlineConnectionManager {
     }
 
     private static void handlePartyMemberUpdate(Runnable clearPartyState, PartyMemberUpdateEvent partyMemberUpdateEvent) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState == null) {
             return;
         }
-        OnlineFriend onlineFriend = Vape.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(partyMemberUpdateEvent.S().getUserId(), () -> OnlineConnectionManager.createFriendFromPartyMemberUpdate(partyMemberUpdateEvent));
+        OnlineFriend onlineFriend = MiukiClient.INSTANCE.getOnlineManager().getFriendCache().getOrCreateFriend(partyMemberUpdateEvent.S().getUserId(), () -> OnlineConnectionManager.createFriendFromPartyMemberUpdate(partyMemberUpdateEvent));
         if (partyMemberUpdateEvent.q() == PartyMemberAction.ADD) {
             partyState.removeInvitedUser(onlineFriend);
             partyState.addMember(onlineFriend);
             onlineFriend.setGroupRole(partyMemberUpdateEvent.S().getGroupRole());
-            Vape.INSTANCE.getNotificationManager().show(onlineFriend.getDisplayName() + JOINED_PARTY_SUFFIX, "", NotificationType.FRIENDS_PARTY_GENERAL, 3000L);
+            MiukiClient.INSTANCE.getNotificationManager().show(onlineFriend.getDisplayName() + JOINED_PARTY_SUFFIX, "", NotificationType.FRIENDS_PARTY_GENERAL, 3000L);
         } else {
-            if (onlineFriend.equals(Vape.INSTANCE.getOnlineManager().getLocalFriend())) {
+            if (onlineFriend.equals(MiukiClient.INSTANCE.getOnlineManager().getLocalFriend())) {
                 clearPartyState.run();
             } else {
                 partyState.removeMember(onlineFriend);
@@ -549,7 +549,7 @@ public class OnlineConnectionManager {
 
     public void setConnectionState(OnlineConnectionState onlineConnectionState) {
         if (onlineConnectionState == OnlineConnectionState.OFFLINE && this.connectionState != onlineConnectionState) {
-            Vape.INSTANCE.getOnlineManager().clearOnlineState();
+            MiukiClient.INSTANCE.getOnlineManager().clearOnlineState();
             ClientSettings.getFrame(OnlineFriendsFrame.class).refreshOnlineData();
         }
         this.connectionState = onlineConnectionState;
@@ -566,7 +566,7 @@ public class OnlineConnectionManager {
         Runnable initializationFailureHandler = this::handleInitializationFailure;
         this.globalSettingsController.load();
         try {
-            AccountEntitlements accountEntitlements = Vape.INSTANCE.getAccountInfo().getEntitlements();
+            AccountEntitlements accountEntitlements = MiukiClient.INSTANCE.getAccountInfo().getEntitlements();
             boolean licensed = accountEntitlements.isLicensed();
             boolean registered = accountEntitlements.isRegistered();
             boolean banned = accountEntitlements.isBanned();
@@ -596,7 +596,7 @@ public class OnlineConnectionManager {
     }
 
     public boolean isCurrentUser(@Nullable PublicProfileUser publicProfileUser) {
-        long currentUserId = Vape.INSTANCE.getAccountInfo().getUserId();
+        long currentUserId = MiukiClient.INSTANCE.getAccountInfo().getUserId();
         return publicProfileUser != null && currentUserId != -1L && currentUserId == publicProfileUser.getUserId();
     }
 }

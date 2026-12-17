@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingMethod;
@@ -188,7 +188,7 @@ extends Mapping {
                 String string14 = "resetStyles";
                 MFontRenderer mFontRenderer14 = this;
                 this.i = this.Y(string14, bl14, clazz16, classArray14);
-                if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+                if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                     Class[] classArray15 = new Class[]{String.class, Integer.TYPE, Integer.TYPE, Integer.TYPE};
                     Class<Integer> clazz17 = Integer.TYPE;
                     boolean bl15 = true;

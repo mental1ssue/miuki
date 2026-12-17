@@ -1,6 +1,6 @@
 package miuki.su.module.utility.inventory.cleaner.ui;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfile;
 import miuki.su.module.utility.inventory.cleaner.InventoryCleanerProfileValue;
@@ -124,7 +124,7 @@ extends GuiComponent {
 
     private void addProfile(Runnable refresh) {
         if (this.profileValue.getProfiles().size() >= 10) {
-            Vape.INSTANCE.getNotificationManager().show("Inventory Manager", "You've reached the limit of 10 inventories.", NotificationType.WARNING, 5000L, true);
+            MiukiClient.INSTANCE.getNotificationManager().show("Inventory Manager", "You've reached the limit of 10 inventories.", NotificationType.WARNING, 5000L, true);
             return;
         }
         InventoryCleanerProfile inventoryCleanerProfile = new InventoryCleanerProfile();

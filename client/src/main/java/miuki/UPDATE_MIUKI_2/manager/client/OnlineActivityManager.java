@@ -1,6 +1,6 @@
 package miuki.su.manager.client;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.LocalOnlineFriend;
 import miuki.su.friend.OnlineFriend;
 import miuki.su.friend.OnlineFriendActivityState;
@@ -48,7 +48,7 @@ public class OnlineActivityManager {
      * WARNING - Removed try catching itself - possible behaviour change.
      */
     public void startTracking(OnlineFriend onlineFriend) {
-        if (onlineFriend.getUser().getId() == Vape.INSTANCE.getOnlineManager().getLocalFriend().getUser().getId()) {
+        if (onlineFriend.getUser().getId() == MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().getUser().getId()) {
             return;
         }
         this.nearbySinceByUserId.remove(onlineFriend.getUser().getId());
@@ -66,7 +66,7 @@ public class OnlineActivityManager {
     }
 
     public void tickLocalSnapshot(ActivitySnapshotPayload activitySnapshotPayload) {
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (this.snapshotTick++ % 20 == 19 || activitySnapshotPayload.getHealth().getHurtTime() == 10) {
             if (partyState != null) {
                 ZeusConnectionManager.T().u().V(new ClientActivitySnapshotPacket(activitySnapshotPayload));
@@ -127,9 +127,9 @@ public class OnlineActivityManager {
             ZeusConnectionManager.T().u().h(userIds);
             this.subscriptionFlushTick = 0;
         }
-        OnlineFriendActivityState localActivityState = Vape.INSTANCE.getOnlineManager().getLocalFriend().getActivityState();
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
-        OnlineInventoryTracker onlineInventoryTracker = Vape.INSTANCE.getOnlineManager().getInventoryTracker();
+        OnlineFriendActivityState localActivityState = MiukiClient.INSTANCE.getOnlineManager().getLocalFriend().getActivityState();
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        OnlineInventoryTracker onlineInventoryTracker = MiukiClient.INSTANCE.getOnlineManager().getInventoryTracker();
         if (partyState != null && !this.isEmpty()) {
             boolean initialScan = !onlineInventoryTracker.isInitialized();
             boolean periodicFullScan = onlineInventoryTracker.getUnchangedTickCount() % 20 == 19;
@@ -195,9 +195,9 @@ public class OnlineActivityManager {
         if (world.isNull()) {
             return;
         }
-        LocalOnlineFriend localOnlineFriend = Vape.INSTANCE.getOnlineManager().getLocalFriend();
-        LinkedHashSet<OnlineFriend> relevantFriends = new LinkedHashSet<OnlineFriend>(Vape.INSTANCE.getOnlineFriendManager().getFriends());
-        PartyState partyState = Vape.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
+        LocalOnlineFriend localOnlineFriend = MiukiClient.INSTANCE.getOnlineManager().getLocalFriend();
+        LinkedHashSet<OnlineFriend> relevantFriends = new LinkedHashSet<OnlineFriend>(MiukiClient.INSTANCE.getOnlineFriendManager().getFriends());
+        PartyState partyState = MiukiClient.INSTANCE.getOnlineManager().getPartyManager().getCurrentParty();
         if (partyState != null) {
             relevantFriends.addAll(partyState.getMembers());
         }

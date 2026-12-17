@@ -3,7 +3,7 @@ package miuki.su.manager;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
@@ -282,7 +282,7 @@ implements EventListener {
                         ++enabledCount;
                     }
                     catch (Exception exception) {
-                        Vape.logThrowable(exception);
+                        MiukiClient.logThrowable(exception);
                     }
                     continue;
                 }
@@ -290,14 +290,14 @@ implements EventListener {
                 mod.toggle();
             }
             catch (Exception exception) {
-                Vape.logThrowable(exception);
+                MiukiClient.logThrowable(exception);
             }
         }
         this.suppressStateNotifications = false;
-        if (Vape.INSTANCE.getPublicProfileSettings().profileSwitchNotifications.getEffectiveValue().booleanValue()) {
+        if (MiukiClient.INSTANCE.getPublicProfileSettings().profileSwitchNotifications.getEffectiveValue().booleanValue()) {
             this.profileSwitchNotification.withTitle("Profile swap to " + miuki.su.config.ClientSettings.FORMAT_CODE + "6" + profile.getName())
                     .withMessage(enabledCount + " modules enabled").reset();
-            Vape.INSTANCE.getNotificationManager().show(this.profileSwitchNotification);
+            MiukiClient.INSTANCE.getNotificationManager().show(this.profileSwitchNotification);
         }
     }
 
@@ -372,7 +372,7 @@ implements EventListener {
             mod.onFinishModuleInitialization();
         }
         if (ForgeVersion.MC_1_8_9.L()) {
-            if (Vape.INSTANCE.isOnlineConnected()) {
+            if (MiukiClient.INSTANCE.isOnlineConnected()) {
                 this.getMod(NoClickDelayHudModule.class).setEnabled(true);
                 this.getMod(MouseDelayFix.class).setEnabled(true);
             }
@@ -423,7 +423,7 @@ implements EventListener {
         for (Mod mod2 : this.getMods()) {
             mod2.U(mod);
         }
-        if (ClientSettings.INSTANCE.isInputEnabled() && mod.q$src$Z$12h8h4c() && Vape.INSTANCE.getPublicProfileSettings().toggleAlerts.getEffectiveValue().booleanValue() && !this.suppressStateNotifications) {
+        if (ClientSettings.INSTANCE.isInputEnabled() && mod.q$src$Z$12h8h4c() && MiukiClient.INSTANCE.getPublicProfileSettings().toggleAlerts.getEffectiveValue().booleanValue() && !this.suppressStateNotifications) {
             mod.showToggleNotification();
         }
     }
@@ -580,8 +580,8 @@ implements EventListener {
                     mod.loadJson(serializedModule);
                 }
                 catch (Exception exception) {
-                    Vape.debugLog(mod.getName());
-                    Vape.logThrowable(exception);
+                    MiukiClient.debugLog(mod.getName());
+                    MiukiClient.logThrowable(exception);
                 }
             }
         }
@@ -595,7 +595,7 @@ implements EventListener {
             mod.toggle();
         }
         if (disabledCount > 0) {
-            Vape.INSTANCE.getNotificationManager().show("Hidden Disabled", disabledCount + " module(s) have been disabled!", NotificationType.WARNING, 2500L);
+            MiukiClient.INSTANCE.getNotificationManager().show("Hidden Disabled", disabledCount + " module(s) have been disabled!", NotificationType.WARNING, 2500L);
         }
     }
 

@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.profile;
 
 import com.google.gson.JsonArray;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiHttpClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
@@ -132,7 +132,7 @@ implements EventListener {
             this.profileListPanel.T(true);
             this.profileListPanel.l$src$Lmiuki_su_ui_click_layout_ComponentLayout_$di1tij().M("wrap");
             panelComponent4.h(this.profileListPanel, new Object[0]);
-            for (PublicProfile publicProfile : Vape.INSTANCE.getPublicProfileManager().getProfilesById().values()) {
+            for (PublicProfile publicProfile : MiukiClient.INSTANCE.getPublicProfileManager().getProfilesById().values()) {
                 this.e(publicProfile);
             }
         }
@@ -169,12 +169,12 @@ implements EventListener {
         }
         publicProfileOwnerDetailsPanel.T((CompletableFuture<?>)null);
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             publicProfilesFrame.D(publicProfileOwnerDetailsPanel.E());
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to load public profile data: " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to load public profile data: " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to view profile: " + apiResponse.getError());
             publicProfilesFrame.D(publicProfileOwnerDetailsPanel.E());
             return;
@@ -198,7 +198,7 @@ implements EventListener {
         for (PublicProfileSummary publicProfileSummary : summaries) {
             PaddedComponent paddedComponent = function.apply(publicProfileSummary);
             arrayList.add(paddedComponent);
-            Vape.INSTANCE.getPublicProfileManager().addSummaryTags(publicProfileSummary);
+            MiukiClient.INSTANCE.getPublicProfileManager().addSummaryTags(publicProfileSummary);
             PublicProfileListingResultCardComponent publicProfileListingResultCardComponent = paddedComponent.t(PublicProfileListingResultCardComponent.class);
             AtomicBoolean atomicBoolean = new AtomicBoolean(true);
             publicProfileListingResultCardComponent.addMouseListener(new PublicProfileListingResultOpenClickHandler(this, atomicBoolean, publicProfileSummary));
@@ -423,7 +423,7 @@ implements EventListener {
         for (GuiComponent guiComponent : arrayList) {
             this.profileListPanel.removeChild(guiComponent);
         }
-        Vape.INSTANCE.getProfilesManager().updatePublicProfileLinks();
+        MiukiClient.INSTANCE.getProfilesManager().updatePublicProfileLinks();
     }
 
     private static PaddedComponent lambda$createRightContainer$5(PublicProfileSummary publicProfileSummary) {
@@ -515,7 +515,7 @@ implements EventListener {
     }
 
     public void C(PopupFrame popupFrame) {
-        Vape.debugLog("addPopup(" + popupFrame + ")");
+        MiukiClient.debugLog("addPopup(" + popupFrame + ")");
         PopupFrame popupFrame2 = this.activePopup;
     }
 
@@ -567,11 +567,11 @@ implements EventListener {
 
     private static void lambda$openWithPublicListing$18(ApiResponse apiResponse, Throwable throwable) {
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
             return;
         }
         if (!apiResponse.isSuccessful()) {
-            Vape.debugLog("Failed to load public profile data: " + apiResponse.getError());
+            MiukiClient.debugLog("Failed to load public profile data: " + apiResponse.getError());
             PublicProfileManager.showWarning("Failed to view profile: " + apiResponse.getError());
             return;
         }
@@ -672,6 +672,6 @@ implements EventListener {
 
     private void lambda$onPublicProfileCreate$13(PublicProfileCreatedEvent publicProfileCreatedEvent) {
         this.e(publicProfileCreatedEvent.getProfile());
-        Vape.INSTANCE.getProfilesManager().updatePublicProfileLinks();
+        MiukiClient.INSTANCE.getProfilesManager().updatePublicProfileLinks();
     }
 }

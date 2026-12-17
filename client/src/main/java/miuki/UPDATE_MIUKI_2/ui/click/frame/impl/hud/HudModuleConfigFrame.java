@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl.hud;
 
 import func.skidline.RectData;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.module.render.hud.HudModule;
 import miuki.su.ui.click.GuiMouseEvent;
@@ -26,7 +26,7 @@ extends Frame {
         if (this.selectedModule == null) {
             return null;
         }
-        return (HudModule)Vape.INSTANCE.getModManager().getMod(this.selectedModule.getClass());
+        return (HudModule)MiukiClient.INSTANCE.getModManager().getMod(this.selectedModule.getClass());
     }
 
     @Override

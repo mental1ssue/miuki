@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.BindCaptureTask;
 import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
 import miuki.su.unmap.Bendable;
@@ -22,7 +22,7 @@ extends BindCaptureTask {
         } else {
             this.settingsPanel.updateViewVisibility();
         }
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
     }
 
     @Override

@@ -1,6 +1,6 @@
 package miuki.su.notification;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventListener;
 import miuki.su.manager.client.OnlineConnectionManager;
@@ -168,14 +168,14 @@ implements EventListener {
         if (!this.isAllowedByFriendSettings(notification)) {
             return;
         }
-        if (!Vape.INSTANCE.getPublicProfileSettings().notifications.getEffectiveValue().booleanValue() && !force) {
+        if (!MiukiClient.INSTANCE.getPublicProfileSettings().notifications.getEffectiveValue().booleanValue() && !force) {
             return;
         }
         if (!this.isGroupEnabled(notification.getType().getGroup())) {
             return;
         }
         if (this.notificationSounds.containsKey(notification.getType())) {
-            Vape.INSTANCE.getNotificationSoundPlayer().queue(this.notificationSounds.get(notification.getType()));
+            MiukiClient.INSTANCE.getNotificationSoundPlayer().queue(this.notificationSounds.get(notification.getType()));
         }
         double initialY = notification.getHeight() + 16.0;
         for (INotification queuedNotification : this.notifications) {
@@ -196,7 +196,7 @@ implements EventListener {
         this.groupSettings = new HashMap<NotificationGroup, BooleanValue>();
         this.notificationSounds.put(NotificationType.FRIENDS_NEW_CHAT, NotificationSounds.MESSAGE_RECEIVED);
         this.notificationSounds.put(NotificationType.FRIENDS_PARTY_INVITE, NotificationSounds.PARTY_INVITE);
-        this.groupSettings.put(NotificationGroup.FRIENDS, Vape.INSTANCE.getPublicProfileSettings().friendNotifications);
+        this.groupSettings.put(NotificationGroup.FRIENDS, MiukiClient.INSTANCE.getPublicProfileSettings().friendNotifications);
     }
 }
 

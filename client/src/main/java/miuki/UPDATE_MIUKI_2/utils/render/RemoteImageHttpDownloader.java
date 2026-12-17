@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
@@ -26,7 +26,7 @@ public class RemoteImageHttpDownloader {
             return imageData;
         }
         catch (IOException exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             imageCache.put(imageName, null);
             return null;
         }
@@ -42,7 +42,7 @@ public class RemoteImageHttpDownloader {
 
     static {
         RemoteImageHttpDownloader.setEnabled(true);
-        CACHE_DIRECTORY = System.getProperty("user.home") + File.separator + "vapeTextures" + File.separator;
+        CACHE_DIRECTORY = System.getProperty("user.home") + File.separator + "miukiTextures" + File.separator;
         imageCache = new LinkedHashMap<String, byte[]>();
     }
 

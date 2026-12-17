@@ -1,6 +1,6 @@
 package miuki.su.module.blatant.blockin;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.utility.clutch.PlacementTarget;
 import miuki.su.utils.datas.BlockData;
 import miuki.su.wrapper.impl.BlockPos;
@@ -50,7 +50,7 @@ public class BlockPlacementPathSegmentState {
     }
 
     public boolean isComplete() {
-        Vape.debugLog(DEBUG_PREFIX + this.pendingTargets.size() + " " + this.expectedCount);
+        MiukiClient.debugLog(DEBUG_PREFIX + this.pendingTargets.size() + " " + this.expectedCount);
         return this.pendingTargets.size() == this.expectedCount;
     }
 

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.value;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.animation.ColorAnimation;
 import miuki.su.ui.click.animation.DoubleAnimation;
@@ -107,7 +107,7 @@ implements BooleanStateAdapter<BooleanToggleComponent> {
         }
         this.renderLabel();
         GuiRenderPrimitives.j(switchX - 1.0, switchY - 0.5, 12.5, 7.0, switchColor);
-        GuiRenderPrimitives.V((float)switchX + 1.0f + (float)this.knobPositionAnimation.getInterpolatedValue().doubleValue(), (float)switchY + 1.0f, 4.0, (float)(0.8 / Vape.INSTANCE.getClientSettings().getGuiScaleFactor()), BooleanToggleComponent.J.i);
+        GuiRenderPrimitives.V((float)switchX + 1.0f + (float)this.knobPositionAnimation.getInterpolatedValue().doubleValue(), (float)switchY + 1.0f, 4.0, (float)(0.8 / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor()), BooleanToggleComponent.J.i);
         if (this.getBoundValue() != null && this.getBoundValue() instanceof ConditionalValue && !((ConditionalValue)this.getBoundValue()).getDependentValues().isEmpty() && ((ConditionalValue)this.getBoundValue()).hasActiveDependentBranch() && this.getParentFrameComponent() != null) {
             FrameComponent parentFrame = this.getParentFrameComponent();
             List<Value> childValues = ((ConditionalValue)this.getBoundValue()).getDependentValues();
@@ -217,7 +217,7 @@ implements BooleanStateAdapter<BooleanToggleComponent> {
             return this.wrappedLabelLines;
         }
         SmoothFontRenderer fontRenderer = this.getFontRenderer(this.fontScale);
-        String sanitizedLabel = Vape.INSTANCE.getFontSelector().W().s(this.getLabel());
+        String sanitizedLabel = MiukiClient.INSTANCE.getFontSelector().W().s(this.getLabel());
         String[] labelWords = sanitizedLabel.split(" ");
         double availableWidth = this.A() - 20.0;
         ArrayList<String> lines = new ArrayList<String>();

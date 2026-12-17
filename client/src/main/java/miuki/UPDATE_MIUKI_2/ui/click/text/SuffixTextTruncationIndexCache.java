@@ -1,6 +1,6 @@
 package miuki.su.ui.click.text;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.text.SuffixTextTruncationIndexLruCache;
 import miuki.su.ui.click.text.TruncatedTextSpec;
 import miuki.su.ui.font.SmoothFontRenderer;
@@ -17,7 +17,7 @@ public class SuffixTextTruncationIndexCache {
         if (cachedIndex != null) {
             return cachedIndex;
         }
-        SmoothFontRenderer fontRenderer = textSpec.isBold() ? Vape.INSTANCE.getFontManager().W(textSpec.getFontScale(), false) : Vape.INSTANCE.getFontManager().Y(textSpec.getFontScale());
+        SmoothFontRenderer fontRenderer = textSpec.isBold() ? MiukiClient.INSTANCE.getFontManager().W(textSpec.getFontScale(), false) : MiukiClient.INSTANCE.getFontManager().Y(textSpec.getFontScale());
         int truncationIndex = -1;
         if (fontRenderer.N(textSpec.getText()) <= textSpec.getMaxWidth()) {
             truncationIndex = textSpec.getText().length() - 1;

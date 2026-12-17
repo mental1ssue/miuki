@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Mod;
 import miuki.su.module.ModuleDisplayInfo;
 import miuki.su.module.none.ClientSettings;
@@ -91,15 +91,15 @@ extends Frame {
         SmoothFontRenderer smoothFontRenderer = null;
         FontRenderer fontRenderer = null;
         if (ForgeVersion.MC_26_1.d()) {
-            smoothFontRenderer = Vape.INSTANCE.getFontManager().p(1.0);
+            smoothFontRenderer = MiukiClient.INSTANCE.getFontManager().p(1.0);
         } else {
             fontRenderer = Minecraft.getFontRenderer();
         }
         if (ForgeVersion.MC_26_1.d() || ForgeVersion.MC_1_21_4.v()) {
             centerX = (float)Minecraft.J() / 4.0f;
             centerY = Minecraft.h() / 4;
-            centerX /= Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
-            centerY /= Vape.INSTANCE.getClientSettings().getGuiScaleFactor();
+            centerX /= MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
+            centerY /= MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor();
             centerY += 10.0;
         } else {
             centerX = (float)scaledResolution.getScaledWidth() / 2.0f;

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.input.BindCaptureTask;
 import miuki.su.ui.click.frame.impl.main.ClickGuiMacrosSettingsPanel;
 import miuki.su.unmap.Bendable;
@@ -11,7 +11,7 @@ extends BindCaptureTask {
 
     private void completeCapture() {
         this.settingsPanel.setBindCaptureTask(null);
-        Vape.INSTANCE.saveAndStop();
+        MiukiClient.INSTANCE.saveAndStop();
     }
 
     @Override

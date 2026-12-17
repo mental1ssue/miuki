@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.main;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.Macro;
 import miuki.su.ui.click.animation.ColorAnimation;
 import miuki.su.ui.click.component.GlyphIconComponent;
@@ -41,7 +41,7 @@ public class ClickGuiMacrosController {
             Runtime.getRuntime().exec(new String[]{"cmd", "/c", "start", "https://miuki.su"});
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 
@@ -65,7 +65,7 @@ public class ClickGuiMacrosController {
     }
 
     private void deleteMacro(Macro macro) {
-        Vape.INSTANCE.getMacrosManager().removeMacro(macro);
+        MiukiClient.INSTANCE.getMacrosManager().removeMacro(macro);
         this.modulesPage.mainFrame.closeActiveOverlay();
         this.rebuildMacroCards();
     }
@@ -180,7 +180,7 @@ public class ClickGuiMacrosController {
         String normalizedQuery = searchText == null ? "" : searchText.trim().toLowerCase();
         boolean hasSearchQuery = !normalizedQuery.isEmpty();
         if (hasSearchQuery) {
-            for (Macro macro : Vape.INSTANCE.getMacrosManager().getMacros()) {
+            for (Macro macro : MiukiClient.INSTANCE.getMacrosManager().getMacros()) {
                 if (!macro.getName().toLowerCase().contains(normalizedQuery)) continue;
                 MacroCardComponent macroCardComponent = new MacroCardComponent(macro);
                 macroCardComponent.o(this.macroContent.A());
@@ -194,7 +194,7 @@ public class ClickGuiMacrosController {
             this.macroContent.H(true);
             return;
         }
-        for (Macro macro : Vape.INSTANCE.getMacrosManager().getMacros()) {
+        for (Macro macro : MiukiClient.INSTANCE.getMacrosManager().getMacros()) {
             MacroCardComponent macroCardComponent = new MacroCardComponent(macro);
             macroCardComponent.o(this.macroContent.A());
             macroCardComponent.setSettingsAction(() -> this.handleMacroCard(macroCardComponent));

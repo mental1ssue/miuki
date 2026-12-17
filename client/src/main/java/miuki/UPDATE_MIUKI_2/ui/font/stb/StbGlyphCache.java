@@ -1,6 +1,6 @@
 package miuki.su.ui.font.stb;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.font.SmoothFontGlyph;
 import miuki.su.ui.font.stb.StbGlyphCacheEntry;
 import miuki.su.wrapper.impl.FontManager;
@@ -32,14 +32,14 @@ public class StbGlyphCache {
 
     public void U(FontSet fontSet) {
         if (fontSet.isNull()) {
-            Vape.debugLog("[MCFontSetup] Failed to initialize - FontSet is null");
+            MiukiClient.debugLog("[MCFontSetup] Failed to initialize - FontSet is null");
             return;
         }
         this.V = fontSet;
         this.U = true;
         this.I.clear();
         this.h.clear();
-        Vape.debugLog("[MCFontSetup] Initialized with FontSet");
+        MiukiClient.debugLog("[MCFontSetup] Initialized with FontSet");
     }
 
     public float D(String string) {
@@ -87,7 +87,7 @@ public class StbGlyphCache {
             GL11.glBindTexture((int)3553, (int)n2);
         }
         catch (Exception exception) {
-            Vape.debugLog("[MCFontSetup] Error detecting texture format for ID " + n + ": " + exception.getMessage());
+            MiukiClient.debugLog("[MCFontSetup] Error detecting texture format for ID " + n + ": " + exception.getMessage());
         }
         this.h.put(n, bl2);
         return bl2;
@@ -108,7 +108,7 @@ public class StbGlyphCache {
             }
             int n2 = glyphInfo.q();
             if (n2 <= 0) {
-                Vape.debugLog("[MCFontSetup] Invalid texture ID for codepoint " + n);
+                MiukiClient.debugLog("[MCFontSetup] Invalid texture ID for codepoint " + n);
                 return null;
             }
             boolean bl = this.l(n2);
@@ -125,7 +125,7 @@ public class StbGlyphCache {
             return new StbGlyphCacheEntry(smoothFontGlyph, n2, f9, bl);
         }
         catch (Exception exception) {
-            Vape.debugLog("[MCFontSetup] Error extracting glyph for codepoint " + n + ": " + exception.getMessage());
+            MiukiClient.debugLog("[MCFontSetup] Error extracting glyph for codepoint " + n + ": " + exception.getMessage());
             return null;
         }
     }
@@ -136,25 +136,25 @@ public class StbGlyphCache {
 
     public boolean l() {
         if (!ForgeVersion.MC_1_21_10.d()) {
-            Vape.debugLog("[MCFontSetup] Minecraft font bridge requires 1.21.10+");
+            MiukiClient.debugLog("[MCFontSetup] Minecraft font bridge requires 1.21.10+");
             return false;
         }
         try {
             FontManager fontManager = Minecraft.q();
             if (fontManager == null) {
-                Vape.debugLog("[MCFontSetup] FontManager is null");
+                MiukiClient.debugLog("[MCFontSetup] FontManager is null");
                 return false;
             }
             FontSet fontSet = fontManager.h();
             if (fontSet == null || fontSet.getObject() == null) {
-                Vape.debugLog("[MCFontSetup] Default FontSet is null");
+                MiukiClient.debugLog("[MCFontSetup] Default FontSet is null");
                 return false;
             }
             this.U(fontSet);
             return true;
         }
         catch (Exception exception) {
-            Vape.debugLog("[MCFontSetup] Error initializing from Minecraft: " + exception.getMessage());
+            MiukiClient.debugLog("[MCFontSetup] Error initializing from Minecraft: " + exception.getMessage());
             exception.printStackTrace();
             return false;
         }

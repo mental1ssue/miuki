@@ -1,6 +1,6 @@
 package miuki.su.ui.theme;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.unmap.ColorUtil;
 import java.awt.Color;
@@ -108,7 +108,7 @@ public class ThemeColors {
     }
 
     public Color B() {
-        if (Vape.INSTANCE.getClientSettings().guiColor.isRainbowEnabled()) {
+        if (MiukiClient.INSTANCE.getClientSettings().guiColor.isRainbowEnabled()) {
             return new Color(45, 45, 45);
         }
         if (this.z().equals(this.x)) {

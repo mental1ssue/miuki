@@ -1,7 +1,7 @@
 package miuki.su.module.utility.inventory.cleaner;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.utility.inventory.cleaner.AbstractInventoryFilterRule;
 import miuki.su.module.utility.inventory.cleaner.InventoryFilterPreset;
 import java.util.UUID;
@@ -31,7 +31,7 @@ extends AbstractInventoryFilterRule {
     public InventoryFilterPreset resolvePreset() {
         UUID sharedPresetId = this.getSharedPresetId();
         if (sharedPresetId != null) {
-            return Vape.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().getById(sharedPresetId);
+            return MiukiClient.INSTANCE.getInventoryFilterPresetRegistry().getSlotRulePresets().getById(sharedPresetId);
         }
         return this.getInlinePreset();
     }

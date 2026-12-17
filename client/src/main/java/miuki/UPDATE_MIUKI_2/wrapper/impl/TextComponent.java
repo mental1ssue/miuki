@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.mappings.MTextComponent;
 
 public class TextComponent
@@ -22,6 +22,6 @@ extends ITextComponent {
     }
 
     public TextComponent(ScorePlayerTeam team, String playerName) {
-        super(new TextComponent(Vape.INSTANCE.getMappingsMapperCompat().scorePlayerTeam.formatPlayerNameComponent(team.getObject(), ScorePlayerTeamTextComponent.B(playerName).getObject())).getObject());
+        super(new TextComponent(MiukiClient.INSTANCE.getMappingsMapperCompat().scorePlayerTeam.formatPlayerNameComponent(team.getObject(), ScorePlayerTeamTextComponent.B(playerName).getObject())).getObject());
     }
 }

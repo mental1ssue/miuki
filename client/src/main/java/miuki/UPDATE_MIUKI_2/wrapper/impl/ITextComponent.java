@@ -1,6 +1,6 @@
 package miuki.su.wrapper.impl;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.mappings.MITextComponent;
 import miuki.su.ui.click.component.GuiComponent;
 import miuki.su.unmap.TextComponentBase;
@@ -48,7 +48,7 @@ extends Wrapper {
 
     public String a() {
         if (ForgeVersion.MC_1_20_6.d()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return MITextComponent.A(ITextComponent.vapeInstance.getMappings().RL, this.I);
     }
@@ -63,21 +63,21 @@ extends Wrapper {
 
     public StringTextComponentBase F() {
         if (ForgeVersion.MC_1_20_6.v()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return new StringTextComponentBase(MITextComponent.r(ITextComponent.vapeInstance.getMappings().RL, this.getObject()));
     }
 
     public static TextComponentBaseBridge a(String string) {
         if (ForgeVersion.MC_1_20_6.v()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return new TextComponentBaseBridge(MITextComponent.f(ITextComponent.vapeInstance.getMappings().RL, string));
     }
 
     public TextComponentBase J() {
         if (ForgeVersion.MC_1_20_6.v()) {
-            Vape.notifyNativeStackTrace();
+            MiukiClient.notifyNativeStackTrace();
         }
         return new TextComponentBase(MITextComponent.e(ITextComponent.vapeInstance.getMappings().RL, this.getObject()));
     }

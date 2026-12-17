@@ -1,6 +1,6 @@
 package miuki.su.mapping.mappings;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.mapping.Mapping;
 import miuki.su.mapping.MappingField;
@@ -44,7 +44,7 @@ extends Mapping {
                 String string3 = "field_234597_c_";
                 MEntityPlayerMacroBridge mEntityPlayerMacroBridge2 = this;
                 this.z = this.J(string3, bl2, clazz2);
-            } else if (Vape.INSTANCE.isVanillaMinecraftPresent()) {
+            } else if (MiukiClient.INSTANCE.isVanillaMinecraftPresent()) {
                 Class clazz = MappedClasses.zc;
                 boolean bl = true;
                 String string4 = "caughtEntity";

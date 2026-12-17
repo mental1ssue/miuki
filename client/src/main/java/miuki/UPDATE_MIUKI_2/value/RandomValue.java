@@ -1,7 +1,7 @@
 package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.utils.MathUtil;
 import miuki.su.utils.StringUtils;
@@ -72,7 +72,7 @@ extends Value<double[], RandomValue> {
             decimalFormat = new DecimalFormat(this.formatPattern);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
             decimalFormat = new DecimalFormat("#.##");
         }
         decimalFormat.setMinimumIntegerDigits(1);

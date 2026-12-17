@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.EventPriority;
 import miuki.su.event.impl.EventClickMouse;
@@ -670,7 +670,7 @@ extends Mod {
             this.failNotification.setDuration(3500L);
         }
         if (shouldEnqueue) {
-            Vape.INSTANCE.getNotificationManager().enqueue(this.failNotification, false);
+            MiukiClient.INSTANCE.getNotificationManager().enqueue(this.failNotification, false);
         }
     }
 
@@ -892,7 +892,7 @@ extends Mod {
                 break;
             }
         } catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
         for (Map.Entry<BlockData, BlockState> entry : replacedStates.entrySet()) {
             BlockUtil.z(world, BlockPos.d(entry.getKey()), entry.getValue());

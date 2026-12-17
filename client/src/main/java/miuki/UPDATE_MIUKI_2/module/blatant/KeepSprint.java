@@ -1,6 +1,6 @@
 package miuki.su.module.blatant;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventPostAttack;
 import miuki.su.event.impl.EventPreAttack;
@@ -72,7 +72,7 @@ extends Mod {
     public void onPreAttack(EventPreAttack event) {
         EntityPlayerSP player = Minecraft.thePlayer();
         if (this.scaffold == null) {
-            this.scaffold = Vape.INSTANCE.getModManager().getMod(Scaffold.class);
+            this.scaffold = MiukiClient.INSTANCE.getModManager().getMod(Scaffold.class);
         }
         if (this.scaffold.isActivelyScaffolding()) {
             return;
@@ -91,7 +91,7 @@ extends Mod {
     public void onPostAttack(EventPostAttack event) {
         EntityPlayerSP player = Minecraft.thePlayer();
         if (this.scaffold == null) {
-            this.scaffold = Vape.INSTANCE.getModManager().getMod(Scaffold.class);
+            this.scaffold = MiukiClient.INSTANCE.getModManager().getMod(Scaffold.class);
         }
         if (this.scaffold.isActivelyScaffolding()) {
             return;

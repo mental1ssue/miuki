@@ -1,6 +1,6 @@
 package miuki.su.module.combat;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.mapping.ItemMappingEntry;
 import miuki.su.mapping.MappedClasses;
 import miuki.su.module.Category;
@@ -66,7 +66,7 @@ extends Mod {
 
     public boolean shouldPause() {
         if (freecam == null) {
-            freecam = Vape.INSTANCE.getModManager().getMod(Freecam.class);
+            freecam = MiukiClient.INSTANCE.getModManager().getMod(Freecam.class);
         }
         return freecam != null && freecam.isEnabled() || this.rotationClaim.isBlockedFor(this) && !this.rotationClaim.acquire(this, true);
     }
@@ -102,7 +102,7 @@ extends Mod {
         if (itemStack.isNull()) {
             return false;
         }
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         if (itemMappingEntry != null) {
             return "minecraft:end_crystal".equals(itemMappingEntry.getResourceKey()) || "end_crystal".equals(itemMappingEntry.getModernId());
         }
@@ -293,7 +293,7 @@ extends Mod {
         if (itemStack.isNull() || !itemStack.getItem().isInstance(MappedClasses.Vw)) {
             return false;
         }
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(itemStack);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(itemStack);
         if (itemMappingEntry != null) {
             return "minecraft:obsidian".equals(itemMappingEntry.getResourceKey()) || "obsidian".equals(itemMappingEntry.getModernId());
         }

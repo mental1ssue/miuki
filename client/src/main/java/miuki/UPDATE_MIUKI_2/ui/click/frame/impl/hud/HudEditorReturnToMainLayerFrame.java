@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.frame.Frame;
 import miuki.su.ui.click.frame.impl.hud.HudEditorReturnToMainLayerHeaderComponent;
@@ -29,7 +29,7 @@ extends Frame {
     }
 
     public void centerAtTop() {
-        this.M((double)Minecraft.J() / 4.0 / Vape.INSTANCE.getClientSettings().getGuiScaleFactor() - this.A() / 2.0, 7.0);
+        this.M((double)Minecraft.J() / 4.0 / MiukiClient.INSTANCE.getClientSettings().getGuiScaleFactor() - this.A() / 2.0, 7.0);
     }
 
     @Override

@@ -1,6 +1,6 @@
 package miuki.su.utils.render;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.utils.render.GuiRenderPrimitives;
 import miuki.su.utils.render.PotionEffectIcon;
 import miuki.su.utils.render.PotionEffectIconKey;
@@ -20,7 +20,7 @@ public class PotionEffectIconRenderer {
             cache.get(cacheKey).renderQueued(x, y, width, height, opacity, worldSpace);
         }
         catch (Exception exception) {
-            Vape.logThrowable(exception);
+            MiukiClient.logThrowable(exception);
         }
     }
 

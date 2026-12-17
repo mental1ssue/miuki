@@ -1,6 +1,6 @@
 package miuki.su.notification;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import java.awt.Color;
 
 public abstract class AbstractNotification implements INotification {
@@ -71,7 +71,7 @@ public abstract class AbstractNotification implements INotification {
 
     @Override
     public double getWidth() {
-        double titleWidth = Vape.INSTANCE.getFontManager().Y().N(this.title) + 2.0;
+        double titleWidth = MiukiClient.INSTANCE.getFontManager().Y().N(this.title) + 2.0;
         return Math.max(titleWidth, this.content.getWidth());
     }
 

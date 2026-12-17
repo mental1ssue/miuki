@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventKeyBindingState;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -17,7 +17,7 @@ extends JavassistMappingTask {
     @Override
     public void transform() {
         if (ForgeVersion.MC_1_16_5.d()) {
-            this.O(Vape.INSTANCE.getMappings().hJ.s, EventKeyBindingState.class, c, "");
+            this.O(MiukiClient.INSTANCE.getMappings().hJ.s, EventKeyBindingState.class, c, "");
             return;
         }
     }

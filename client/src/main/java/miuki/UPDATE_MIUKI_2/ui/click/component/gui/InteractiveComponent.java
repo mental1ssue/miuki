@@ -1,6 +1,6 @@
 package miuki.su.ui.click.component.gui;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.ui.click.GuiMouseEvent;
 import miuki.su.ui.click.MouseButton;
 import miuki.su.ui.click.component.ClickCooldownState;
@@ -89,7 +89,7 @@ extends GuiComponent {
     private static void handleFutureCompletion(AtomicBoolean ready, Object result, Throwable throwable) {
         ready.set(true);
         if (throwable != null) {
-            Vape.logThrowable(throwable);
+            MiukiClient.logThrowable(throwable);
         }
     }
 

@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.hud;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.friend.ui.OnlineActivitySettingsFrame;
 import miuki.su.friend.ui.OnlineCombatStatsSettingsFrame;
 import miuki.su.friend.ui.OnlinePlayerPreviewSettingsFrame;
@@ -119,7 +119,7 @@ extends Frame {
     private static List<HudOverlayEntrySpec> getHudModuleEntries() {
         ArrayList<HudOverlayEntrySpec> arrayList = new ArrayList<HudOverlayEntrySpec>();
         try {
-            ModManager modManager = Vape.INSTANCE.getModManager();
+            ModManager modManager = MiukiClient.INSTANCE.getModManager();
             for (Mod mod : new ArrayList<Mod>(modManager.getActiveModuleList())) {
                 Class clazz;
                 HudModule hudModule;

@@ -1,6 +1,6 @@
 package miuki.su.module.render.esp;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.EventHandler;
 import miuki.su.event.impl.EventRender3D;
 import miuki.su.module.Mod;
@@ -39,12 +39,12 @@ extends SubModule<ESP> {
         double cameraY = RenderManager.getInterpolatedRenderPosY();
         double cameraZ = RenderManager.getInterpolatedRenderPosZ();
         if (this.hitBoxes == null) {
-            this.hitBoxes = Vape.INSTANCE.getModManager().getMod(HitBoxes.class);
+            this.hitBoxes = MiukiClient.INSTANCE.getModManager().getMod(HitBoxes.class);
         }
         for (Object entityHandle : event.getWorld().z()) {
             Entity entity = new Entity(entityHandle);
             MutableColor color = this.parentEsp.resolveEntityColor(event.getThePlayer(), entityHandle);
-            if (Vape.INSTANCE.getClientSettings().isBot(entity) && this.parentEsp.hideBots.getEffectiveValue().booleanValue() || color == null) {
+            if (MiukiClient.INSTANCE.getClientSettings().isBot(entity) && this.parentEsp.hideBots.getEffectiveValue().booleanValue() || color == null) {
                 continue;
             }
             double previousX = entity.M();

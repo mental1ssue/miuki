@@ -1,7 +1,7 @@
 package miuki.su.value;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.ConfigJsonUtils;
 import miuki.su.config.PublicProfileSettings;
 import miuki.su.module.Mod;
@@ -200,9 +200,9 @@ implements INamed {
                 return;
             }
             if (owner instanceof PublicProfileSettings) {
-                Vape.INSTANCE.getSettingsManager().registerValue(this);
+                MiukiClient.INSTANCE.getSettingsManager().registerValue(this);
             } else if (!(owner instanceof Mod)) {
-                Vape.INSTANCE.getValueManager().registerValue(this);
+                MiukiClient.INSTANCE.getValueManager().registerValue(this);
             }
         }
     }
@@ -303,7 +303,7 @@ implements INamed {
 
     public void notifyChanged() {
         if (!this.suppressPersistence) {
-            Vape.INSTANCE.saveAndStop();
+            MiukiClient.INSTANCE.saveAndStop();
         }
         for (ValueChangeListener<T> valueChangeListener : this.changeListeners) {
             valueChangeListener.onValueChanged((T)this);

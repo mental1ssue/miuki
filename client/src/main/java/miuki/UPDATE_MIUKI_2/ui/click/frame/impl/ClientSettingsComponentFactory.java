@@ -1,7 +1,7 @@
 package miuki.su.ui.click.frame.impl;
 
 import com.google.gson.JsonObject;
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.api.ApiResponse;
 import miuki.su.api.ApiServices;
 import miuki.su.config.PublicProfileSettings;
@@ -51,13 +51,13 @@ public final class ClientSettingsComponentFactory {
         for (int i = 0; i < 45; ++i) {
             ItemStack itemStack = Minecraft.thePlayer().V$src$Lgg_vape_wrapper_impl_InventoryPlayer_$erqak6().c(i);
             if (itemStack.isNull()) continue;
-            Vape.debugLog("Display Name: " + itemStack.x() + " ID: " + Item.f(itemStack.getItem()) + " Slot: " + i);
+            MiukiClient.debugLog("Display Name: " + itemStack.x() + " ID: " + Item.f(itemStack.getItem()) + " Slot: " + i);
         }
     }
 
     private static void lambda$createMainChildren$9() {
-        Vape.debugLog("Saving settings...");
-        JsonObject jsonObject = Vape.INSTANCE.getSyncThread().buildSettingsPayload(true);
+        MiukiClient.debugLog("Saving settings...");
+        JsonObject jsonObject = MiukiClient.INSTANCE.getSyncThread().buildSettingsPayload(true);
         ApiServices.getInstance().getUserDataApi().saveUserData(jsonObject).thenAccept(ClientSettingsComponentFactory::lambda$null$7).exceptionally(ClientSettingsComponentFactory::lambda$null$8);
     }
 
@@ -70,11 +70,11 @@ public final class ClientSettingsComponentFactory {
             arrayList.add(new BooleanToggleComponent(clientSettings.showLegitMode));
         }
         arrayList.add(new NumberSliderComponent(clientSettings.rainbowSpeed));
-        arrayList.add(new DropdownSelectComponent(Vape.INSTANCE.getPublicProfileSettings().guiStyle));
+        arrayList.add(new DropdownSelectComponent(MiukiClient.INSTANCE.getPublicProfileSettings().guiStyle));
         if (bl) {
             arrayList.add(new BooleanToggleComponent(clientSettings.showEnabledCount));
         }
-        arrayList.add(new DropdownSelectComponent(Vape.INSTANCE.getClientSettings().guiScale));
+        arrayList.add(new DropdownSelectComponent(MiukiClient.INSTANCE.getClientSettings().guiScale));
         if (!bl) {
             arrayList.add(new DropdownSelectComponent(ClientSettings.INSTANCE.searchBarStyle));
         }
@@ -82,12 +82,12 @@ public final class ClientSettingsComponentFactory {
     }
 
     private static Void lambda$null$8(Throwable throwable) {
-        Vape.logThrowable(throwable);
+        MiukiClient.logThrowable(throwable);
         return null;
     }
 
     private static Void lambda$null$5(Throwable throwable) {
-        Vape.logThrowable(throwable);
+        MiukiClient.logThrowable(throwable);
         return null;
     }
 
@@ -101,13 +101,13 @@ public final class ClientSettingsComponentFactory {
     }
 
     private static void lambda$createSubmenuComponents$13() {
-        Vape.INSTANCE.getProfilesManager().resetAllSettings();
+        MiukiClient.INSTANCE.getProfilesManager().resetAllSettings();
     }
 
     private static void lambda$createSubmenuComponents$16() {
         int n = 0;
-        Vape.debugLog("Potion Data Dump Version: " + ForgeVersion.c());
-        Vape.debugLog("__________________________________________________________");
+        MiukiClient.debugLog("Potion Data Dump Version: " + ForgeVersion.c());
+        MiukiClient.debugLog("__________________________________________________________");
         while (true) {
             Wrapper wrapper;
             if (ForgeVersion.MC_1_16_5.d()) {
@@ -117,7 +117,7 @@ public final class ClientSettingsComponentFactory {
                     ++n;
                     continue;
                 }
-                Vape.debugLog(n + " -> Display Name: " + ((StatusEffect)wrapper).d());
+                MiukiClient.debugLog(n + " -> Display Name: " + ((StatusEffect)wrapper).d());
             } else {
                 wrapper = Potion.getPotionById(n);
                 if (wrapper.isNull()) {
@@ -125,15 +125,15 @@ public final class ClientSettingsComponentFactory {
                     ++n;
                     continue;
                 }
-                Vape.debugLog(n + " -> Translation Key: " + ((Potion)wrapper).y$src$Ljava_lang_String_$yl6pfj() + " Display Name: " + I18n.format(((Potion)wrapper).y$src$Ljava_lang_String_$yl6pfj(), new Object[0]));
+                MiukiClient.debugLog(n + " -> Translation Key: " + ((Potion)wrapper).y$src$Ljava_lang_String_$yl6pfj() + " Display Name: " + I18n.format(((Potion)wrapper).y$src$Ljava_lang_String_$yl6pfj(), new Object[0]));
             }
             ++n;
         }
-        Vape.debugLog("__________________________________________________________");
+        MiukiClient.debugLog("__________________________________________________________");
     }
 
     private static void lambda$createSubmenuComponents$17() {
-        Vape.INSTANCE.getFontManager().U();
+        MiukiClient.INSTANCE.getFontManager().U();
     }
 
     private static void lambda$createMainChildren$1() {
@@ -143,12 +143,12 @@ public final class ClientSettingsComponentFactory {
         catch (Exception exception) {
             // empty catch block
         }
-        Vape.INSTANCE.getNotificationManager().showInfo("Cleared", "Cleared ItemStack Cache", 3000L);
+        MiukiClient.INSTANCE.getNotificationManager().showInfo("Cleared", "Cleared ItemStack Cache", 3000L);
     }
 
     private static void lambda$createMainChildren$12() {
         if (OnlineConnectionManager.INSTANCE.getConnectionState() != OnlineConnectionState.ONLINE) {
-            Vape.INSTANCE.getNotificationManager().showInfo("Vape Online", "You must be logged in to perform this action!", 3000L);
+            MiukiClient.INSTANCE.getNotificationManager().showInfo("Online", "You must be logged in to perform this action!", 3000L);
             return;
         }
         ZeusConnectionManager.T().u().w(ClientSettingsComponentFactory::lambda$null$10, ClientSettingsComponentFactory::lambda$null$11);
@@ -163,20 +163,20 @@ public final class ClientSettingsComponentFactory {
 
     private static void lambda$null$10(GroupCreateResponsePacket groupCreateResponsePacket) {
         if (groupCreateResponsePacket.getStatus() == GroupCreateStatus.SUCCESS) {
-            Vape.INSTANCE.getNotificationManager().showInfo("Vape Online", "Party created", 3000L);
+            MiukiClient.INSTANCE.getNotificationManager().showInfo("Online", "Party created", 3000L);
         } else {
-            Vape.INSTANCE.getNotificationManager().showInfo("Vape Online", "Party creation error: " + (Object)((Object)groupCreateResponsePacket.getStatus()), 3000L);
+            MiukiClient.INSTANCE.getNotificationManager().showInfo("Online", "Party creation error: " + (Object)((Object)groupCreateResponsePacket.getStatus()), 3000L);
         }
     }
 
     private static void lambda$createMainChildren$3() {
-        Vape.debugLog("Reloading settings...");
-        Vape.INSTANCE.getSyncThread().loadConfig();
+        MiukiClient.debugLog("Reloading settings...");
+        MiukiClient.INSTANCE.getSyncThread().loadConfig();
     }
 
     private static void lambda$createMainChildren$2() {
-        ItemMappingEntry itemMappingEntry = Vape.INSTANCE.getItemStackResolver().resolve(Minecraft.thePlayer().B$src$Lgg_vape_wrapper_impl_ItemStack_$impdvt());
-        Vape.INSTANCE.getNotificationManager().showInfo("Universal Item", "You're holding: " + (itemMappingEntry != null ? itemMappingEntry.getResourceKey() : null), 3000L);
+        ItemMappingEntry itemMappingEntry = MiukiClient.INSTANCE.getItemStackResolver().resolve(Minecraft.thePlayer().B$src$Lgg_vape_wrapper_impl_ItemStack_$impdvt());
+        MiukiClient.INSTANCE.getNotificationManager().showInfo("Universal Item", "You're holding: " + (itemMappingEntry != null ? itemMappingEntry.getResourceKey() : null), 3000L);
     }
 
     private static void lambda$createSubmenuComponents$15() {
@@ -194,7 +194,7 @@ public final class ClientSettingsComponentFactory {
     }
 
     private static void lambda$null$4(ApiResponse apiResponse) {
-        Vape.debugLog("response = " + apiResponse);
+        MiukiClient.debugLog("response = " + apiResponse);
     }
 
 
@@ -202,9 +202,9 @@ public final class ClientSettingsComponentFactory {
     }
 
     public static Map<ThemeComponentGroupKey, GuiComponent[]> d(ThemeColors themeColors, miuki.su.config.ClientSettings clientSettings, ClientSettings clientSettings2, boolean bl) {
-        PublicProfileSettings publicProfileSettings = Vape.INSTANCE.getPublicProfileSettings();
+        PublicProfileSettings publicProfileSettings = MiukiClient.INSTANCE.getPublicProfileSettings();
         LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]> linkedHashMap = new LinkedHashMap<ThemeComponentGroupKey, GuiComponent[]>();
-        linkedHashMap.put(new ThemeComponentGroupKey("General", null), new GuiComponent[]{new BooleanToggleComponent(clientSettings2.multiKeybinding), new BooleanToggleComponent(publicProfileSettings.autoSave), new BooleanToggleComponent(OnlineConnectionManager.INSTANCE.getGlobalSettingsController().getCacheData()), new PublicProfileModeDropdownComponent(publicProfileSettings.language), new ClientSettingsActionButtonRowComponent("Reset current profile", ClientSettingsComponentFactory::lambda$createSubmenuComponents$13).w("This will set your current profile to the default settings of Vape")});
+        linkedHashMap.put(new ThemeComponentGroupKey("General", null), new GuiComponent[]{new BooleanToggleComponent(clientSettings2.multiKeybinding), new BooleanToggleComponent(publicProfileSettings.autoSave), new BooleanToggleComponent(OnlineConnectionManager.INSTANCE.getGlobalSettingsController().getCacheData()), new PublicProfileModeDropdownComponent(publicProfileSettings.language), new ClientSettingsActionButtonRowComponent("Reset current profile", ClientSettingsComponentFactory::lambda$createSubmenuComponents$13).w("This will set your current profile to the default profile settings")});
         linkedHashMap.put(new ThemeComponentGroupKey("Modules", null), new GuiComponent[]{new ColorDividerComponent(themeColors.l), new BooleanToggleComponent(clientSettings.lobbyCheck), new BooleanToggleComponent(clientSettings.sanityCheck), new BooleanToggleComponent(clientSettings.showNbtTags), new BooleanToggleComponent(clientSettings.healthPrediction), new ClientSettingsEntityCheckDependentToggleComponent(clientSettings.estimateFoodHealing, clientSettings), new ClientSettingsThemeBooleanToggle(clientSettings.estimateFallDamage, clientSettings)});
         linkedHashMap.put(new ThemeComponentGroupKey("Silent Aim", null), new GuiComponent[]{new DropdownSelectComponent(clientSettings.movementCorrection), new BooleanToggleComponent(clientSettings.thirdPersonAimView), new BooleanToggleComponent(clientSettings.aimIndicator), new BooleanToggleComponent(clientSettings.useReach), new BooleanToggleComponent(clientSettings.useHitboxes)});
         linkedHashMap.put(new ThemeComponentGroupKey("GUI", "newgui"), ClientSettingsComponentFactory.W(clientSettings2, bl));
@@ -214,19 +214,19 @@ public final class ClientSettingsComponentFactory {
     }
 
     private static void lambda$createMainChildren$0() {
-        Vape.INSTANCE.getNotificationManager().showInfo("Test header", "test body", 500000L);
+        MiukiClient.INSTANCE.getNotificationManager().showInfo("Test header", "test body", 500000L);
     }
 
     private static void lambda$null$7(ApiResponse apiResponse) {
-        Vape.debugLog("response = " + apiResponse);
+        MiukiClient.debugLog("response = " + apiResponse);
     }
 
     private static void x() {
-        Vape.debugLog("=== Cache Sizes ===");
-        Vape.debugLog("CutoffLabelManager: " + SuffixTextTruncationIndexCache.INSTANCE.getCacheSize());
-        Vape.debugLog("SmoothCutoffLabelManager: " + TextTruncationIndexCache.INSTANCE.getCacheSize());
-        Vape.debugLog("--- FontRenderers ---");
-        FontManager fontManager = Vape.INSTANCE.getFontManager();
+        MiukiClient.debugLog("=== Cache Sizes ===");
+        MiukiClient.debugLog("CutoffLabelManager: " + SuffixTextTruncationIndexCache.INSTANCE.getCacheSize());
+        MiukiClient.debugLog("SmoothCutoffLabelManager: " + TextTruncationIndexCache.INSTANCE.getCacheSize());
+        MiukiClient.debugLog("--- FontRenderers ---");
+        FontManager fontManager = MiukiClient.INSTANCE.getFontManager();
         Map<String, Map<Integer, SmoothFontRenderer>> map = fontManager.n();
         for (Map.Entry<String, Map<Integer, SmoothFontRenderer>> entry : map.entrySet()) {
             String string = entry.getKey();
@@ -234,9 +234,9 @@ public final class ClientSettingsComponentFactory {
             for (Map.Entry<Integer, SmoothFontRenderer> entry2 : map2.entrySet()) {
                 int n = entry2.getKey();
                 SmoothFontRenderer smoothFontRenderer = entry2.getValue();
-                Vape.debugLog(string + "[" + n + "] cachedWidths=" + smoothFontRenderer.b() + " cachedStripped=" + smoothFontRenderer.R());
+                MiukiClient.debugLog(string + "[" + n + "] cachedWidths=" + smoothFontRenderer.b() + " cachedStripped=" + smoothFontRenderer.R());
             }
         }
-        Vape.debugLog("===================");
+        MiukiClient.debugLog("===================");
     }
 }

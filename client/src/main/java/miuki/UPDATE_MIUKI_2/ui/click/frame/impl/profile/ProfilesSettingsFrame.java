@@ -1,6 +1,6 @@
 package miuki.su.ui.click.frame.impl.profile;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.config.Profile;
 import miuki.su.module.none.ClientSettings;
 import miuki.su.ui.click.GuiMouseEvent;
@@ -39,7 +39,7 @@ extends SettingsSubpageFrame {
             this.activePopup = null;
         }
         if (this.createPanel.getPendingProfile() != null) {
-            Vape.INSTANCE.getProfilesManager().setActiveProfile(this.createPanel.getPendingProfile());
+            MiukiClient.INSTANCE.getProfilesManager().setActiveProfile(this.createPanel.getPendingProfile());
             this.createPanel.setPendingProfile(null);
         }
     }
@@ -112,7 +112,7 @@ extends SettingsSubpageFrame {
     @Override
     public void c() {
         int hiddenProfileCount = 0;
-        for (Profile profile : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+        for (Profile profile : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
             if (!profile.isVisible()) {
                 ++hiddenProfileCount;
             }
@@ -169,7 +169,7 @@ extends SettingsSubpageFrame {
     public static void refreshProfileList() {
         ProfilesSettingsFrame frame = ClientSettings.getFrame(ProfilesSettingsFrame.class);
         frame.profileList.removeMarkedChildren();
-        for (Profile profile : Vape.INSTANCE.getProfilesManager().getProfiles()) {
+        for (Profile profile : MiukiClient.INSTANCE.getProfilesManager().getProfiles()) {
             frame.addProfile(profile);
         }
         frame.contentLayout.l$src$V$1mibm4x();
@@ -199,7 +199,7 @@ extends SettingsSubpageFrame {
         for (GuiComponent guiComponent : ProfilesSettingsFrameState.F(false)) {
             BooleanToggleComponent booleanToggleComponent;
             this.n(guiComponent);
-            if (!(guiComponent instanceof BooleanToggleComponent) || !(booleanToggleComponent = (BooleanToggleComponent)guiComponent).getBoundValue().equals(Vape.INSTANCE.getPublicProfileSettings().autoLoadModuleStates)) continue;
+            if (!(guiComponent instanceof BooleanToggleComponent) || !(booleanToggleComponent = (BooleanToggleComponent)guiComponent).getBoundValue().equals(MiukiClient.INSTANCE.getPublicProfileSettings().autoLoadModuleStates)) continue;
             this.autoEnableModulesToggle = booleanToggleComponent;
         }
         this.contentLayout = new FlowLayoutComponent(this.A());

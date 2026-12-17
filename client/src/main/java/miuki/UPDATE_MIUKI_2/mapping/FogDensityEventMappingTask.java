@@ -1,6 +1,6 @@
 package miuki.su.mapping;
 
-import miuki.su.Vape;
+import miuki.su.MiukiClient;
 import miuki.su.event.impl.EventFogDensity;
 import miuki.su.mapping.JavassistMappingTask;
 import miuki.su.mapping.MappedClasses;
@@ -12,7 +12,7 @@ extends JavassistMappingTask {
 
     @Override
     public void transform() {
-        CtBehavior ctBehavior = this.F(Vape.INSTANCE.getMappings().fogRenderer.setupFogMethod);
+        CtBehavior ctBehavior = this.F(MiukiClient.INSTANCE.getMappings().fogRenderer.setupFogMethod);
         this.H(ctBehavior, EventFogDensity.class, c, "", "");
     }
 
